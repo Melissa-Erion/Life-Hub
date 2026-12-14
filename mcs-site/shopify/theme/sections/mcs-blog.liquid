@@ -1,0 +1,91 @@
+{%- assign s = section.settings -%}
+<section class="sec bl-head-sec"><div class="wrap">
+  {% render 'mcs-crumbs', current: blog.title %}
+  <div class="head bl-head">
+    {%- if s.script != blank -%}<p class="script dark-ink">{{ s.script }}</p>{%- endif -%}
+    {%- if s.label != blank -%}<p class="lbl">{{ s.label }}</p>{%- endif -%}
+    <h1>{{ s.heading | default: blog.title }}</h1>
+    {%- if s.intro != blank -%}<p>{{ s.intro }}</p>{%- endif -%}
+  </div>
+  {%- if s.show_tags and blog.all_tags.size > 0 -%}
+  <nav class="toggles center bl-tags" aria-label="Topics">
+    <a href="{{ blog.url }}"{% unless current_tags %} class="on" aria-current="page"{% endunless %}>All articles</a>
+    {%- assign hidden = s.hide_tags | downcase | split: ',' -%}
+    {%- for tag in blog.all_tags -%}{%- assign tl = tag | downcase | strip -%}{%- assign skip = false -%}{%- for h in hidden -%}{%- assign hs = h | strip -%}{%- if hs == tl -%}{%- assign skip = true -%}{%- endif -%}{%- endfor -%}
+      {%- unless skip -%}<a href="{{ blog.url }}/tagged/{{ tag | handleize }}"{% if current_tags contains tag %} class="on" aria-current="page"{% endif %}>{{ tag }}</a>{%- endunless -%}
+    {%- endfor -%}
+  </nav>
+  {%- endif -%}
+  {%- paginate blog.articles by 12 -%}
+  <div class="bl-grid">
+    {%- for a in blog.articles -%}
+    <a class="bl-card" href="{{ a.url }}">
+      <div class="bl-img">{%- if a.image -%}{{ a.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 990px) 400px, 100vw', alt: a.image.alt | default: a.title }}{%- endif -%}</div>
+      <div class="bl-txt">
+        <p class="bl-meta"><time datetime="{{ a.published_at | date: '%Y-%m-%d' }}">{{ a.published_at | date: '%B %-d, %Y' }}</time>{%- if a.tags.size > 0 -%}<i aria-hidden="true">/</i>{{ a.tags | where_exp: 't', 't != "Alberta"' | where_exp: 't', 't != "Canada"' | first | default: a.tags.first }}{%- endif -%}</p>
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.excerpt_or_content | strip_html | truncatewords: 26 }}</p>
+        <span class="bl-more">Read the article</span>
+      </div>
+    </a>
+    {%- else -%}<p class="bl-empty">New articles are on the way.</p>
+    {%- endfor -%}
+  </div>
+  {%- if paginate.pages > 1 -%}
+  <nav class="bl-pages" aria-label="Pages">
+    {%- if paginate.previous -%}<a class="btn outline sm" href="{{ paginate.previous.url }}">Newer articles</a>{%- endif -%}
+    <span>Page {{ paginate.current_page }} of {{ paginate.pages }}</span>
+    {%- if paginate.next -%}<a class="btn outline sm" href="{{ paginate.next.url }}">Older articles</a>{%- endif -%}
+  </nav>
+  {%- endif -%}
+  {%- endpaginate -%}
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS blog",
+  "settings": [
+    {
+      "type": "text",
+      "id": "script",
+      "label": "Script word",
+      "default": "insights"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": "The journal"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "NOTES ON SHOPIFY, CATALOGUES AND SEARCH"
+    },
+    {
+      "type": "textarea",
+      "id": "intro",
+      "label": "Introduction",
+      "default": "Practical guides for product businesses: store structure, product data, search visibility and the day-to-day running of a Shopify store."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tags",
+      "label": "Show topic buttons",
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "hide_tags",
+      "label": "Topics to hide, separated by commas",
+      "default": "Alberta, Canada, Edmonton"
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS blog"
+    }
+  ]
+}
+{% endschema %}

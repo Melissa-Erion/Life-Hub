@@ -4,12 +4,14 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, copyFileSy
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SERVICES } from '../src/data.js';
-import { SECTIONS } from './sections.mjs';
+import { SECTIONS as BASE } from './sections.mjs';
+import { BLOG_SECTIONS } from './blog-sections.mjs';
+const SECTIONS = { ...BASE, ...BLOG_SECTIONS };
 
 const here = dirname(fileURLToPath(import.meta.url));
 const out = join(here, 'theme');
 rmSync(out, { recursive: true, force: true });
-for (const d of ['sections', 'snippets', 'assets', 'templates']) mkdirSync(join(out, d), { recursive: true });
+for (const d of ['sections', 'snippets', 'assets', 'templates', 'config']) mkdirSync(join(out, d), { recursive: true });
 
 /* ---------- Sections and snippets ---------- */
 for (const [name, { liquid, schema }] of Object.entries(SECTIONS)) {
@@ -155,4 +157,31 @@ tpl('page.contact.json', [
 /* ---------- Default page (any page without its own template) ---------- */
 tpl('page.json', [sec('mcs-page', {})]);
 
-console.log('Theme files:', ['sections', 'snippets', 'assets', 'templates'].map((d) => `${d} ${readdirSync(join(out, d)).length}`).join(', '));
+/* ---------- Blog ---------- */
+tpl('blog.json', [sec('mcs-blog', {}), cta('NEED A HAND WITH YOUR STORE?', 'If an article describes a problem you are facing, tell us about it. We respond to every inquiry within two business days.')]);
+tpl('article.json', [sec('mcs-article', {}), cta('WANT THIS DONE FOR YOUR STORE?', 'Tell us about your store and what you need completed. We respond to every inquiry within two business days.')]);
+
+/* ---------- Theme settings: brand colours and fonts for every Dawn page (cart, products, search) ---------- */
+const scheme = (background, text, button, button_label, secondary_button_label) => ({ settings: { background, background_gradient: '', text, button, button_label, secondary_button_label, shadow: '#22282C' } });
+const base = JSON.parse(readFileSync(join(here, 'src/settings_base.json'), 'utf8'));
+base.current = {
+  ...base.presets.Dawn,
+  favicon: 'shopify://shop_images/favicon-512.png',
+  type_header_font: 'montserrat_n4', type_body_font: 'raleway_n4', page_width: 1400,
+  variant_pills_radius: 0, badge_corner_radius: 0, buttons_radius: 0, inputs_radius: 0,
+  social_facebook_link: 'https://www.facebook.com/profile.php?id=61574715098345',
+  social_instagram_link: 'https://www.instagram.com/mcreative.studio_/',
+  social_tiktok_link: 'https://www.tiktok.com/@mcreative.studio?is_from_webapp=1&sender_device=pc',
+  social_pinterest_link: 'https://ca.pinterest.com/MCDigitalAgency/',
+  color_schemes: {
+    'scheme-1': scheme('#EDF0F2', '#22282C', '#22282C', '#FFFFFF', '#22282C'),
+    'scheme-2': scheme('#FFFFFF', '#22282C', '#22282C', '#FFFFFF', '#22282C'),
+    'scheme-3': scheme('#22282C', '#FFFFFF', '#BCCFDD', '#22282C', '#FFFFFF'),
+    'scheme-4': scheme('#46494D', '#FFFFFF', '#BCCFDD', '#22282C', '#FFFFFF'),
+    'scheme-5': scheme('#E0E6EA', '#22282C', '#22282C', '#FFFFFF', '#22282C'),
+  },
+  blog_card_color_scheme: 'scheme-2', card_color_scheme: 'scheme-2', collection_card_color_scheme: 'scheme-2',
+};
+writeFileSync(join(out, 'config/settings_data.json'), JSON.stringify(base, null, 2));
+
+console.log('Theme files:', ['sections', 'snippets', 'assets', 'templates', 'config'].map((d) => `${d} ${readdirSync(join(out, d)).length}`).join(', '));

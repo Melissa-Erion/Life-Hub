@@ -1,0 +1,22 @@
+{
+  "sections": {
+    "blog_1": {
+      "type": "mcs-blog",
+      "settings": {}
+    },
+    "band_2": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "NEED A HAND WITH YOUR STORE?",
+        "text": "If an article describes a problem you are facing, tell us about it. We respond to every inquiry within two business days.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "blog_1",
+    "band_2"
+  ]
+}

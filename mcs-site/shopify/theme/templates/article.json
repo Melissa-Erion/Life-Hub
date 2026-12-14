@@ -1,0 +1,22 @@
+{
+  "sections": {
+    "article_1": {
+      "type": "mcs-article",
+      "settings": {}
+    },
+    "band_2": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "WANT THIS DONE FOR YOUR STORE?",
+        "text": "Tell us about your store and what you need completed. We respond to every inquiry within two business days.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "article_1",
+    "band_2"
+  ]
+}

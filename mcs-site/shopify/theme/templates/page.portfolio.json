@@ -1,0 +1,172 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Start a project",
+        "btn1_link": "/pages/contact",
+        "btn2_label": "See services",
+        "btn2_link": "/pages/services",
+        "tone": "ocean",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "",
+        "crumb_parent_link": "",
+        "crumb_current": "Portfolio",
+        "image": "shopify://shop_images/mcs-stock-laptop-latte.jpg",
+        "label": "Portfolio",
+        "heading": "OUR WORK",
+        "text": "Shopify stores, custom websites and web apps for distributors, contractors, service businesses and product brands. Every project starts with how the business actually sells."
+      }
+    },
+    "portfolio_2": {
+      "type": "mcs-portfolio",
+      "settings": {
+        "label": "Selected work",
+        "heading": "RECENT PROJECTS",
+        "intro": "A selection of builds and ongoing client work. Each one links to the live site.",
+        "show_index": true
+      },
+      "blocks": {
+        "project_170": {
+          "type": "project",
+          "settings": {
+            "title": "Flash Wildfire Services",
+            "anchor": "flash-wildfire-services",
+            "category": "Wildland fire equipment · Full Shopify build & management",
+            "summary": "<p>Designed and developed end to end, including site architecture, all product imagery and the full catalogue build. Ongoing store management and optimization.</p>",
+            "built": "3,000+ products managed, 1,700+ on Shopify, kept in sync with SOS Inventory\nStore available in English, French and Spanish\nTechnical and on-page SEO, including schema and internal linking\nGoogle Ads and Google Shopping campaigns\nEmail campaigns and social media content",
+            "tags": "Shopify, Store management, SEO, Paid ads, Email",
+            "link_label": "View live site",
+            "link_url": "https://www.flashwildfireservices.ca/",
+            "image": "shopify://shop_images/mcs-portfolio-flash.jpg"
+          }
+        },
+        "project_171": {
+          "type": "project",
+          "settings": {
+            "title": "Wildfire Learning Centre",
+            "anchor": "learning-centre",
+            "category": "Educational platform · Custom build",
+            "summary": "<p>A custom learning platform built for Flash Wildfire Services that helps Canadian homeowners understand wildfire risk, protect their homes and prepare to evacuate, with source-cited guidance that links into the equipment catalogue.</p>",
+            "built": "Organized as a step-by-step preparedness journey\nInteractive tools and printable resources\nCanadian research and government guidance cited throughout",
+            "tags": "Custom development, Content strategy, Education",
+            "link_label": "View live site",
+            "link_url": "https://flashws-learning.netlify.app/index.html",
+            "image": "shopify://shop_images/mcs-portfolio-learning.jpg"
+          }
+        },
+        "project_172": {
+          "type": "project",
+          "settings": {
+            "title": "Enviroquip",
+            "anchor": "enviroquip",
+            "category": "Equipment distributor · Website rebuild",
+            "summary": "<p>A full redesign and rebuild of a national equipment distributor’s website, with new product and sales documents, an SEO foundation and lead capture built to support dealer and vendor recruitment.</p>",
+            "built": "New site architecture, content and conversion paths\nRebuilt product, service and sales PDFs\nSEO strategy with Google Analytics and Search Console tracking\nLanding pages, lead forms and CRM workflows for trade shows and dealer recruitment\nGoogle Business Profile setup and optimization",
+            "tags": "Shopify, Website build, SEO, Lead capture, Analytics",
+            "link_label": "View live site",
+            "link_url": "https://www.enviroquip.ca/",
+            "image": "shopify://shop_images/mcs-portfolio-enviroquip.jpg"
+          }
+        },
+        "project_173": {
+          "type": "project",
+          "settings": {
+            "title": "RB Drilling",
+            "anchor": "rb-drilling",
+            "category": "Foundation contractor · Website & local SEO",
+            "summary": "<p>A complete website, brand foundation and local search strategy for a family-owned screw pile and post-hole drilling contractor in the Edmonton region, built around a clear path from search result to quote request.</p>",
+            "built": "Single-page conversion flow with About and Contact pages\nSeven service lines, each written as its own search entry point\nLocal SEO across Edmonton, St. Albert, Sherwood Park, Leduc and surrounding areas\nCertifications, equipment and safety sections that build trust\nDescriptive alt text on every project and equipment image",
+            "tags": "Website build, Brand foundation, Local SEO, Copywriting",
+            "link_label": "View live site",
+            "link_url": "https://www.rbdrilling.ca/",
+            "image": "shopify://shop_images/mcs-portfolio-rbdrilling.jpg"
+          }
+        },
+        "project_174": {
+          "type": "project",
+          "settings": {
+            "title": "Black Stone Security Group",
+            "anchor": "black-stone-security-group",
+            "category": "Security & risk management · Brand & website",
+            "summary": "<p>A website and search foundation built from the ground up for an Alberta security and risk management firm, designed to earn trust with commercial, industrial and institutional clients.</p>",
+            "built": "Visual identity system in obsidian, bone white and steel\nFive purpose-built service pages, each with its own conversion path\nOn-page SEO for every service line\nPrivacy Policy written to Alberta’s PIPA, plus Terms of Service",
+            "tags": "Brand identity, Website build, SEO, Legal pages",
+            "link_label": "View live site",
+            "link_url": "https://www.blackstone-ab.ca/",
+            "image": "shopify://shop_images/mcs-portfolio-blackstone.jpg"
+          }
+        },
+        "project_175": {
+          "type": "project",
+          "settings": {
+            "title": "Regimen",
+            "anchor": "regimen",
+            "category": "Fitness & nutrition web app · Product build",
+            "summary": "<p>A subscription fitness and nutrition web app, designed, built and launched by the studio. It turns a user’s body metrics, goal and training schedule into calorie and macro targets, meal portions and the weights and reps for their next session.</p>",
+            "built": "17 screens running on one calculation engine, checked by automated tests\nCustom Postgres database of 30+ tables, with every account locked to its own data\nSubscription billing, secure accounts and cloud sync across devices\nLive food search, barcode lookup and calendar feeds\nSearch-optimized marketing site",
+            "tags": "Product design, Full-stack development, Payments, SEO",
+            "link_label": "View the app",
+            "link_url": "https://regimenfit.ca/",
+            "image": "shopify://shop_images/mcs-portfolio-regimen.jpg"
+          }
+        },
+        "project_176": {
+          "type": "project",
+          "settings": {
+            "title": "VALOR Collective",
+            "anchor": "valor-collective",
+            "category": "Protective services · Website & launch",
+            "summary": "<p>Strategy, design and launch of the website for an Edmonton protective services brand serving REALTORS® and other professionals, written to feel discreet and concierge-like rather than like conventional security.</p>",
+            "built": "Nine service lines organized into four clear categories\nConcierge-style enquiry process\nBuilt on Squarespace so the owner can manage it herself\nPrivacy Policy, Terms of Service, domain connection and a written handoff guide",
+            "tags": "Squarespace, Website build, Brand application, Launch",
+            "link_label": "View live site",
+            "link_url": "https://www.valorcollective.ca/",
+            "image": "shopify://shop_images/mcs-portfolio-valor.jpg"
+          }
+        },
+        "project_177": {
+          "type": "project",
+          "settings": {
+            "title": "Digital Wedding Invitation & RSVP System",
+            "anchor": "wedding-invitation-rsvp",
+            "category": "Private event · Custom-coded build",
+            "summary": "<p>A hand-coded digital invitation and RSVP system for a private wedding. No template, page builder or platform, so every detail was designed for this couple and their guests.</p>",
+            "built": "Two connected sites: the invitation and the RSVP\nResponses flow into a spreadsheet with timestamps and a live guest count\nDesigned for phones first\nOwned outright by the couple, with no platform fees",
+            "tags": "Custom code, HTML/CSS/JS, Forms & data",
+            "link_label": "",
+            "link_url": "",
+            "image": "shopify://shop_images/mcs-portfolio-wedding.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "project_170",
+        "project_171",
+        "project_172",
+        "project_173",
+        "project_174",
+        "project_175",
+        "project_176",
+        "project_177"
+      ]
+    },
+    "band_3": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Get in touch",
+        "heading": "DISCUSS A PROJECT",
+        "text": "Tell us about your products, your current site and what you need it to do.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "portfolio_2",
+    "band_3"
+  ]
+}

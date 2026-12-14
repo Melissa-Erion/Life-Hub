@@ -701,3 +701,25 @@ h1, h2, h3 { overflow-wrap: normal; word-break: normal; hyphens: manual; }
   .chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 420px) { .chips { grid-template-columns: 1fr; } }
+
+/* ---------- Portfolio rows: full screenshots (10:7), card beside rather than over the image ---------- */
+.pf .feats { margin-top: clamp(40px, 5vw, 64px); }
+.pf .feat { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: stretch; }
+.pf .feat.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+.pf-ph { aspect-ratio: 10 / 7; height: 100%; }
+.pf .feat-box, .pf .feat.flip .feat-box { margin: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.pf .feat-box h2 { font-size: clamp(1.35rem, 1.1rem + .9vw, 1.9rem); margin-bottom: .9rem; }
+.pf-sum p { color: var(--ink-2); margin: 0 0 1rem; }
+.pf-h { font: 500 .75rem var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--ocean); margin: .4rem 0 .6rem; }
+.pf-tags { list-style: none; padding: 0; margin: 1.2rem 0 1.6rem; display: flex; flex-wrap: wrap; gap: 6px; }
+.pf-tags li { font: 500 .6875rem var(--sans); letter-spacing: .12em; text-transform: uppercase; padding: 6px 10px; border: 1px solid var(--line); color: var(--ink-2); }
+@media (max-width: 860px) {
+  .pf .feat, .pf .feat.flip { grid-template-columns: 1fr; }
+  .pf .feat.flip .feat-art { order: 0; }
+  .pf-ph { height: auto; }
+  .pf .feat-box, .pf .feat.flip .feat-box { max-width: none; border-top: 0; }
+}
+/* Wide tables in articles and pages scroll sideways on phones instead of spilling off the page */
+.mcs-rte table { display: block; max-width: 100%; overflow-x: auto; }
+/* Plain pages use the same uppercase headings as the rest of the site */
+.mcs-page .head h1 { text-transform: uppercase; }

@@ -111,4 +111,48 @@ export const BLOG_SECTIONS = {
       presets: [{ name: 'MCS article' }],
     },
   },
+  /* ---------- Portfolio: project rows in the same photo + card style as the services page ---------- */
+  'mcs-portfolio': {
+    liquid: `{%- assign s = section.settings -%}
+<section class="sec pf"><div class="wrap">
+  <div class="head center">
+    {%- if s.label != blank -%}<p class="lbl">{{ s.label }}</p>{%- endif -%}
+    <h2>{{ s.heading }}</h2>
+    {%- if s.intro != blank -%}<p class="intro">{{ s.intro }}</p>{%- endif -%}
+  </div>
+  {%- if s.show_index -%}<nav class="toggles center" aria-label="Jump to a project">{%- for b in section.blocks -%}<a href="#{{ b.settings.anchor | default: b.id }}">{{ b.settings.title }}</a>{%- endfor -%}</nav>{%- endif -%}
+  <div class="feats">
+  {%- for b in section.blocks -%}{%- assign bs = b.settings -%}
+    <article class="feat{% cycle '', ' flip' %}" id="{{ bs.anchor | default: b.id }}" {{ b.shopify_attributes }}>
+      <div class="feat-art">{% render 'mcs-photo', image: bs.image, tone: 'dust', class: 'feat-ph pf-ph' %}</div>
+      <div class="feat-box">
+        <p class="lbl">{{ bs.category }}</p>
+        <h2>{{ bs.title | upcase }}</h2>
+        <div class="pf-sum">{{ bs.summary }}</div>
+        <p class="pf-h">What we did</p>
+        <ul class="dash">{% assign lines = bs.built | newline_to_br | split: '<br />' %}{% for l in lines %}{% assign x = l | strip %}{% if x != blank %}<li>{{ x }}</li>{% endif %}{% endfor %}</ul>
+        {%- if bs.tags != blank -%}<ul class="pf-tags">{% assign tg = bs.tags | split: ',' %}{% for x in tg %}<li>{{ x | strip }}</li>{% endfor %}</ul>{%- endif -%}
+        {%- if bs.link_url != blank -%}<a class="btn dark" href="{{ bs.link_url }}" target="_blank" rel="noopener">{{ bs.link_label | default: 'View live site' }}</a>{%- endif -%}
+      </div>
+    </article>
+  {%- endfor -%}
+  </div>
+</div></section>`,
+    schema: {
+      name: 'MCS portfolio',
+      settings: [
+        t('label', 'Small label', 'Selected work'), t('heading', 'Heading', 'RECENT PROJECTS'),
+        ta('intro', 'Introduction', 'A selection of builds and ongoing client work.'),
+        { type: 'checkbox', id: 'show_index', label: 'Show jump links', default: true },
+      ],
+      blocks: [{ type: 'project', name: 'Project', settings: [
+        t('title', 'Project name', 'Project'), t('anchor', 'Link anchor (no spaces)'), t('category', 'Category line'),
+        { type: 'richtext', id: 'summary', label: 'Summary' },
+        ta('built', 'What we did (one per line)'), t('tags', 'Tags, separated by commas'),
+        t('link_label', 'Link label', 'View live site'), { type: 'url', id: 'link_url', label: 'Link' },
+        { type: 'image_picker', id: 'image', label: 'Screenshot' },
+      ] }],
+      presets: [{ name: 'MCS portfolio' }],
+    },
+  },
 };

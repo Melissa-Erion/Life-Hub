@@ -292,6 +292,8 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--n
 .chk { position: relative; cursor: pointer; }
 .chk input { position: absolute; opacity: 0; width: 1px; height: 1px; min-height: 0; }
 .chk span { display: inline-flex; align-items: center; min-height: 46px; padding: .5rem 1.1rem; border: 1px solid var(--line); background: #fff; font-size: .95rem; }
+.field .chk { margin: 0; padding: 0; font: inherit; letter-spacing: 0; text-transform: none; }
+.chk span { text-transform: none; letter-spacing: .01em; font: 400 .95rem var(--sans); }
 .chk input:checked + span { background: var(--night); color: #fff; border-color: var(--night); }
 .chk input:focus-visible + span { outline: 2px solid var(--ocean); outline-offset: 2px; }
 
@@ -498,3 +500,56 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--n
 .facts { display: flex; flex-wrap: wrap; gap: 14px 56px; margin: 2rem 0 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
 .facts dt { font: 500 .75rem var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--ocean); }
 .facts dd { margin: .3rem 0 0; font: 400 1.35rem var(--serif); }
+
+/* ---------- Phone refinements: wider text columns, no nested frames, editorial left alignment ---------- */
+@media (max-width: 760px) {
+  h1 { font-size: 2.15rem; letter-spacing: .03em; line-height: 1.14; }
+  h2 { font-size: 1.75rem; letter-spacing: .04em; }
+  .btn { padding-inline: 1.5rem; letter-spacing: .18em; white-space: nowrap; }
+  .btns { gap: 18px 24px; }
+
+  /* Hero: edge to edge, photo as a short banner, no inner frame */
+  .hero { padding: 0; }
+  .hero-ph { min-height: 0; aspect-ratio: 16 / 10; }
+  .hero-pn { padding: 0; }
+  .hero-box { border: 0; padding: 48px var(--gut) 56px; align-items: flex-start; text-align: left; }
+  .hero h1 { max-width: none; }
+  .hero .crumbs, .hero .btns { justify-content: flex-start; }
+  .hero .sub { font-size: 1rem; max-width: none; }
+
+  /* Dark panels: drop the inset outline so text gets the full width */
+  .svc-pn, .ct-pn { padding: 0; }
+  .svc-frame, .ct-frame { border: 0; padding: 48px var(--gut); align-items: flex-start; text-align: left; }
+  .optin { padding-block: 64px; }
+  .optin-frame { border: 0; padding: 0; text-align: left; }
+  .optin h2, .optin .intro { margin-inline: 0; }
+  .optin .pill { margin-left: 0; }
+
+  /* Bands and columns read left aligned */
+  .band { padding-block: 72px; text-align: left; }
+  .band p:not(.lbl) { margin-inline: 0; }
+  .col { text-align: left; padding-inline: 0; }
+  .cols3-in { gap: 32px; }
+
+  /* Service and value cards: left aligned, tighter */
+  .svc { align-items: flex-start; text-align: left; padding: 30px 24px; }
+  .svc .ic { margin-bottom: .9rem; }
+
+  /* "If you've ever thought" box sits flush instead of floating narrow */
+  .thought-box { margin: -48px 12px 0; padding: 36px 24px; }
+  .thought-ph { min-height: 240px; }
+
+  /* Footer email on one line */
+  .ft-mid a[href^="mailto"] { white-space: nowrap; font-size: .75rem; }
+
+  /* Centred section heads, checklists and the newsletter also read left aligned */
+  .head.center { text-align: left; }
+  .head.center h2, .head.center .intro { margin-inline: 0; }
+  .head.center::after { margin: 1.6rem 0 0; }
+  .checks-list { flex-direction: column; justify-content: flex-start; margin: 1.4rem 0 2rem; }
+  .ft-news { text-align: left; }
+
+  /* Shop filters as a tidy two-by-two grid */
+  .toggles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .toggles a, .toggles button { justify-content: center; padding: 0 .6rem; font-size: .6875rem; letter-spacing: .1em; }
+}

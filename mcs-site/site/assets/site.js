@@ -77,7 +77,7 @@
     const box = $('[data-cart-items]');
     if (!box) return;
     if (!cart.length) {
-      box.innerHTML = `<div class="cart-empty"><p>Your cart is empty. Website templates, social media kits and client documents are in the shop.</p></div>`;
+      box.innerHTML = `<div class="cart-empty"><p>Your cart is currently empty. Explore website templates, social media kits and client experience suites in the shop.</p></div>`;
     } else {
       box.innerHTML = cart.map((i) => {
         const p = P[i.sku];
@@ -91,7 +91,7 @@
     $('[data-checkout-note]').hidden = true;
     $$('[data-add]').forEach((b) => {
       const inCart = cart.some((i) => i.sku === b.dataset.add);
-      b.textContent = inCart ? 'In your cart' : 'Add to cart';
+      b.textContent = inCart ? 'Added to cart' : 'Add to cart';
       b.classList.toggle('added', inCart);
     });
   };
@@ -112,7 +112,7 @@
       const url = CONFIG.checkoutUrl(cart);
       if (url) { location.href = url; return; }
       const note = $('[data-checkout-note]');
-      note.textContent = `Online checkout is being set up. To buy now, email ${CONFIG.email} with the templates you want and we will send a secure payment link.`;
+      note.textContent = `Online checkout is launching soon. To purchase today, email ${CONFIG.email} with your selection and we will send a secure payment link.`;
       note.hidden = false;
     }
   });
@@ -152,7 +152,7 @@
     });
     if (bad) {
       msg.classList.add('err');
-      msg.textContent = bad.type === 'email' ? 'Enter an email address like name@business.com.' : 'Fill in the highlighted fields to continue.';
+      msg.textContent = bad.type === 'email' ? 'Please enter a valid email address, such as name@business.com.' : 'Please complete the highlighted fields.';
       bad.focus();
       return;
     }
@@ -161,12 +161,12 @@
     const btn = $('button[type=submit]', form);
     if (!endpoint) {
       msg.classList.add('err');
-      msg.textContent = `This form is not connected yet. Email ${CONFIG.email} and we will reply within two business days.`;
+      msg.textContent = `Online submissions are not yet available. Please email ${CONFIG.email} and we will respond within two business days.`;
       return;
     }
     btn.disabled = true;
     const label = btn.textContent;
-    btn.textContent = 'Sending';
+    btn.textContent = 'Sending…';
     try {
       const data = new FormData(form);
       data.append('form', kind);
@@ -175,13 +175,13 @@
       form.reset();
       msg.classList.add('ok');
       msg.textContent = {
-        enquiry: 'Enquiry sent. We will reply within two business days.',
-        guide: 'Check your inbox: the Visibility Audit is on its way.',
-        newsletter: 'Subscribed. The next Notes from the studio will arrive at the start of the month.',
+        enquiry: 'Thank you. Your inquiry has been received and we will be in touch within two business days.',
+        guide: 'Thank you. The Visibility Audit is on its way to your inbox.',
+        newsletter: 'Thank you for subscribing. Your first Arden Letter arrives at the start of next month.',
       }[kind];
     } catch (err) {
       msg.classList.add('err');
-      msg.textContent = `That did not send. Check your connection and try again, or email ${CONFIG.email}.`;
+      msg.textContent = `Your submission could not be sent. Please check your connection and try again, or email ${CONFIG.email}.`;
     } finally {
       btn.disabled = false;
       btn.textContent = label;

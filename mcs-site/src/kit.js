@@ -73,7 +73,7 @@ function header(r, active) {
   </nav>
   ${logo(r)}
   <nav class="nav r" aria-label="Secondary">
-    <a href="${r}free-guide.html"${a('guide')}>Free guide</a>
+    <a href="${r}free-guide.html"${a('guide')}>Free Audit</a>
     <a href="${r}contact.html"${a('contact')}>Contact</a>
     <button class="cart-btn" data-cart-open aria-label="Open cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span class="cart-n" data-cart-count>0</span></button>
   </nav>
@@ -81,8 +81,8 @@ function header(r, active) {
 </div>
 <nav class="mnav" id="mnav" aria-label="Mobile">
   <a href="${r}services.html">Services</a>${SERVICES.map((s) => `<a class="sub" href="${r}services/${s.slug}.html">${s.full}</a>`).join('')}
-  <a href="${r}shop.html">Shop</a><a href="${r}about.html">About</a><a href="${r}free-guide.html">Free guide</a><a href="${r}contact.html">Contact</a>
-  <a class="btn" href="${r}contact.html">Start a project</a>
+  <a href="${r}shop.html">Shop</a><a href="${r}about.html">About</a><a href="${r}free-guide.html">Free Audit</a><a href="${r}contact.html">Contact</a>
+  <a class="btn" href="${r}contact.html">Book a consultation</a>
 </nav></header>`;
 }
 
@@ -93,8 +93,8 @@ function cartDrawer(r) {
   <div class="cart-body" data-cart-items></div>
   <div class="cart-ft">
     <div class="cart-sum"><span>Subtotal</span><b data-cart-total>$0</b></div>
-    <p class="fine">Prices in Canadian dollars. Taxes are added at checkout. Files arrive by email.</p>
-    <button class="btn dark wide" data-checkout>Check out</button>
+    <p class="fine">All prices in Canadian dollars. Applicable taxes are calculated at checkout. Templates are delivered instantly by email.</p>
+    <button class="btn dark wide" data-checkout>Proceed to checkout</button>
     <p class="note" data-checkout-note hidden></p>
   </div>
 </aside>`;
@@ -104,8 +104,8 @@ function footer(r) {
   return `<footer class="ft"><div class="wrap">
   <div class="ft-news">
     <p class="lbl">The newsletter</p>
-    <h2>NOTES FROM THE STUDIO</h2>
-    <p>One email a month on what is changing in web design, search and social, and what to do about it.</p>
+    <h2>THE ARDEN LETTER</h2>
+    <p>A monthly letter on brand, search and social strategy for business owners who want to grow with intention. Thoughtful, practical and never more than once a month.</p>
     <form class="row-form" data-form="newsletter" novalidate>
       <label class="sr" for="nl-email">Email address</label>
       <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="Email address" required>
@@ -115,8 +115,8 @@ function footer(r) {
   </div>
   <div class="ft-mid">
     <div><h3>Services</h3>${SERVICES.map((s) => `<a href="${r}services/${s.slug}.html">${s.full}</a>`).join('')}</div>
-    <div class="ft-logo">${logo(r)}<p>Design and marketing for service businesses.</p></div>
-    <div><h3>Studio</h3><a href="${r}about.html">About</a><a href="${r}shop.html">Template shop</a><a href="${r}free-guide.html">Free guide</a><a href="${r}contact.html">Contact</a><a href="mailto:${SITE.email}">${SITE.email}</a></div>
+    <div class="ft-logo">${logo(r)}<p>A brand and digital marketing studio for service-based businesses.</p></div>
+    <div><h3>Studio</h3><a href="${r}about.html">About Arden</a><a href="${r}shop.html">Template Shop</a><a href="${r}free-guide.html">The Visibility Audit</a><a href="${r}contact.html">Contact</a><a href="mailto:${SITE.email}">${SITE.email}</a></div>
   </div>
   <p class="ft-base">&copy; <span data-year>2026</span> ${SITE.name}. All rights reserved.</p>
 </div></footer>`;
@@ -162,24 +162,24 @@ ${cartDrawer(r)}
 /* ---------- Sections ---------- */
 export const head = (lbl, title, intro = '', cls = '') => `<div class="head ${cls}">${lbl ? `<p class="lbl">${lbl}</p>` : ''}<h2>${title}</h2>${intro ? `<p class="intro">${intro}</p>` : ''}</div>`;
 
-export const ctaBand = (r, title = 'READY WHEN YOU ARE', text = 'Tell us about your business and where you want it to be in a year. We reply within two business days.') => `
+export const ctaBand = (r, title = 'READY TO ELEVATE YOUR BRAND?', text = 'Tell us about your business and where you would like it to be a year from now. We respond to every inquiry within two business days.') => `
 <section class="band grey"><div class="wrap band-in">
-  <p class="lbl">Start a project</p>
+  <p class="lbl">Let’s begin</p>
   <h2>${title}</h2>
   <p>${text}</p>
-  <a class="btn outline-light" href="${r}contact.html">Get in touch</a>
+  <a class="btn outline-light" href="${r}contact.html">Book a consultation</a>
 </div></section>`;
 
 export const optIn = (r, id = 'a') => `
 <section class="optin"><div class="wrap"><div class="optin-frame">
-  <p class="pill">Free guide</p>
-  <h2>WHY THE RIGHT CLIENTS AREN&#39;T FINDING YOU</h2>
-  <p class="intro">The Visibility Audit is a free 27-point checklist for your website, search and AI visibility, and social channels. Work through it in an afternoon and know exactly what to fix first.</p>
-  <ul class="checks-list"><li>9 checks for your website</li><li>9 checks for Google and AI search</li><li>9 checks for your social channels</li></ul>
+  <p class="pill">Free resource</p>
+  <h2>IS YOUR BRAND BEING OVERLOOKED ONLINE?</h2>
+  <p class="intro">The Visibility Audit is a 27-point checklist that pinpoints exactly what is keeping your ideal clients from finding, trusting and booking you, across your website, search and social media.</p>
+  <ul class="checks-list"><li>9 website checkpoints</li><li>9 search &amp; AI checkpoints</li><li>9 social media checkpoints</li></ul>
   <form class="row-form" data-form="guide" novalidate>
     <label class="sr" for="oi-n-${id}">First name</label><input id="oi-n-${id}" name="first_name" autocomplete="given-name" placeholder="First name" required>
     <label class="sr" for="oi-e-${id}">Email address</label><input id="oi-e-${id}" name="email" type="email" autocomplete="email" placeholder="Email address" required>
-    <button class="btn light" type="submit">Send me the guide</button>
+    <button class="btn light" type="submit">Send me the audit</button>
     <p class="form-msg" role="status"></p>
   </form>
 </div></div></section>`;

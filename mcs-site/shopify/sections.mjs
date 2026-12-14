@@ -11,18 +11,19 @@ const ICONS = [
   ['content', 'Camera'], ['local-seo', 'Map pin'], ['mail', 'Mail'], ['doc', 'Document'], ['chat', 'Chat'], ['spark', 'Spark'], ['none', 'No icon'],
 ].map(([value, label]) => ({ value, label }));
 const BGS = [
-  { value: '', label: 'Grey-white' },
+  { value: 'plain', label: 'Grey-white' },
   { value: 'white', label: 'White' },
   { value: 'dust', label: 'Soft grey' },
 ];
 
-const t = (id, label, def, extra = {}) => ({ type: 'text', id, label, ...(def !== undefined ? { default: def } : {}), ...extra });
-const ta = (id, label, def, extra = {}) => ({ type: 'textarea', id, label, ...(def !== undefined ? { default: def } : {}), ...extra });
+// Shopify rejects empty defaults, so a blank default is left out.
+const t = (id, label, def, extra = {}) => ({ type: 'text', id, label, ...(def ? { default: def } : {}), ...extra });
+const ta = (id, label, def, extra = {}) => ({ type: 'textarea', id, label, ...(def ? { default: def } : {}), ...extra });
 const link = (id, label, def) => t(id, label, def, { info: 'A path such as /pages/contact, or a full web address.' });
 const tone = (id = 'tone', label = 'Panel colour', def = 'dust') => ({ type: 'select', id, label, options: TONES, default: def });
 const img = (id = 'image', label = 'Photo (optional)') => ({ type: 'image_picker', id, label, info: 'Leave empty to use the soft shadow panel.' });
 const icon = (id = 'icon', def = 'spark') => ({ type: 'select', id, label: 'Icon', options: ICONS, default: def });
-const bg = (def = '') => ({ type: 'select', id: 'bg', label: 'Background', options: BGS, default: def });
+const bg = (def = 'plain') => ({ type: 'select', id: 'bg', label: 'Background', options: BGS, default: def });
 const head = (lbl = 'Label', title = 'Heading', intro = '') => [t('label', 'Small label', lbl), t('heading', 'Heading', title), ta('intro', 'Introduction', intro)];
 
 // Shared heading markup (label, heading, intro)
@@ -323,7 +324,7 @@ export const SECTIONS = {
 </div></section>`,
     schema: {
       name: 'MCS packages',
-      settings: [...head('Investment', 'PACKAGES', 'All prices in Canadian dollars. Every engagement begins with a consultation and a fixed, written proposal.'), bg(''),
+      settings: [...head('Investment', 'PACKAGES', 'All prices in Canadian dollars. Every engagement begins with a consultation and a fixed, written proposal.'), bg('plain'),
         t('btn_label', 'Button label', 'Inquire now'), link('link', 'Default button link', '/pages/contact')],
       blocks: [{ type: 'pkg', name: 'Package', settings: [t('tag', 'Small label', 'Essential'), t('name', 'Name', 'PACKAGE'), t('price', 'Price', 'From $0'), ta('text', 'Description', ''), ta('items', 'Included, one per line', ''), { type: 'checkbox', id: 'highlight', label: 'Highlight', default: false }, link('link', 'Button link (optional)', '')] }],
       max_blocks: 3,
@@ -421,7 +422,8 @@ export const SECTIONS = {
   'mcs-contact': {
     liquid: `{%- assign s = section.settings -%}
 <section class="sec ct"><div class="wrap">
-  {% render 'mcs-crumbs', current: page.title | default: 'Contact' %}
+  {%- assign crumb_title = page.title | default: 'Contact' -%}
+  {% render 'mcs-crumbs', current: crumb_title %}
   <div class="ct-in">
     <aside class="ct-pn"><div class="ct-frame">
       {%- if s.script != blank -%}<p class="script">{{ s.script }}</p>{%- endif -%}

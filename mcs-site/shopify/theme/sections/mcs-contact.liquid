@@ -1,6 +1,7 @@
 {%- assign s = section.settings -%}
 <section class="sec ct"><div class="wrap">
-  {% render 'mcs-crumbs', current: page.title | default: 'Contact' %}
+  {%- assign crumb_title = page.title | default: 'Contact' -%}
+  {% render 'mcs-crumbs', current: crumb_title %}
   <div class="ct-in">
     <aside class="ct-pn"><div class="ct-frame">
       {%- if s.script != blank -%}<p class="script">{{ s.script }}</p>{%- endif -%}
@@ -53,8 +54,7 @@
     {
       "type": "textarea",
       "id": "text",
-      "label": "Text",
-      "default": ""
+      "label": "Text"
     },
     {
       "type": "text",
@@ -95,8 +95,7 @@
         {
           "type": "textarea",
           "id": "text",
-          "label": "Text",
-          "default": ""
+          "label": "Text"
         }
       ]
     }

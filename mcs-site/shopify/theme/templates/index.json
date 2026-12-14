@@ -251,7 +251,7 @@
         "label": "FAQ",
         "heading": "FREQUENTLY ASKED QUESTIONS",
         "intro": "",
-        "bg": ""
+        "bg": "plain"
       },
       "blocks": {
         "qa_15": {

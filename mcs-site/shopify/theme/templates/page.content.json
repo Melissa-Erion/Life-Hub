@@ -196,7 +196,7 @@
         "label": "Investment",
         "heading": "PACKAGES",
         "intro": "All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.",
-        "bg": "",
+        "bg": "plain",
         "btn_label": "Inquire now",
         "link": "/pages/contact?service=content"
       },

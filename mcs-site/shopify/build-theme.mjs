@@ -85,7 +85,7 @@ tpl('index.json', [
   ]),
   sec('mcs-optin', { pill: 'Free resource', heading: 'THE SHOPIFY CATALOGUE CHECKLIST', intro: 'A practical checklist for Shopify stores with large, technical or B2B catalogues. Work through it before a redesign, a migration or a push on Google Shopping.', checks: lines(['8 sections, from product data to B2B readiness', 'Free, 6 pages, printable', 'No sign-up needed']), btn_label: 'Get the checklist', btn_link: CHECKLIST, tag: 'newsletter', success: '', anchor: 'checklist' }),
   sec('mcs-columns', {}, WAYS),
-  sec('mcs-faq', { label: 'FAQ', heading: 'FREQUENTLY ASKED QUESTIONS', intro: '', bg: '' }, [
+  sec('mcs-faq', { label: 'FAQ', heading: 'FREQUENTLY ASKED QUESTIONS', intro: '', bg: 'plain' }, [
     ['qa', { q: 'Do I need to hire you for every service?', a: 'Not at all. Each service stands on its own, and many clients begin with one. When you are ready to expand, the work already done is designed to fit with the rest.' }],
     ['qa', { q: 'What types of businesses do you work with?', a: 'Product businesses on Shopify, especially equipment distributors, specialist manufacturers, technical suppliers and B2B sellers with large or detailed catalogues. Local SEO & Website Care is also available for clinics, studios and service providers.' }],
     ['qa', { q: 'What is the typical investment?', a: 'Projects begin at $1,500 and monthly plans at $450 per month. Starting prices are listed on every service page, and you receive a written proposal before any work begins.' }],
@@ -113,7 +113,7 @@ SERVICES.forEach((s, k) => {
     ]),
     sec('mcs-boxes', { label: 'What’s included', heading: 'THE DELIVERABLES', intro: 'Every engagement includes the following. Your package determines the scope and volume.', bg: 'dust', columns: '3' }, s.included.map(([title, text]) => ['box', { icon: 'none', title: title.toUpperCase(), text, items: '', note: '', link: '' }])),
     sec('mcs-process', { label: 'The process', heading: 'HOW WE WORK TOGETHER', intro: '', bg: 'white' }, s.process.map(([title, when, text]) => ['step', { when, title: title.toUpperCase(), text }])),
-    sec('mcs-packages', { label: 'Investment', heading: 'PACKAGES', intro: 'All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.', bg: '', btn_label: 'Inquire now', link: `${P('contact')}?service=${s.slug}` },
+    sec('mcs-packages', { label: 'Investment', heading: 'PACKAGES', intro: 'All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.', bg: 'plain', btn_label: 'Inquire now', link: `${P('contact')}?service=${s.slug}` },
       s.packages.map(([name, price, text, list, tag], i) => ['pkg', { tag: tag || ['Essential', 'Most popular', 'Comprehensive'][i], name: name.toUpperCase(), price, text, items: lines(list), highlight: !tag && i === 1, link: '' }])),
     sec('mcs-faq', { label: 'FAQ', heading: 'COMMON QUESTIONS', intro: '', bg: 'white' }, s.faq.map(([q, a]) => ['qa', { q, a }])),
     sec('mcs-boxes', { label: 'Explore more', heading: 'COMPLEMENTARY SERVICES', intro: '', bg: 'dust', columns: '3' }, RELATED[s.slug].map((slug) => {

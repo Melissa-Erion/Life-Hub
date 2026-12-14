@@ -2,9 +2,9 @@
 // Prices are placeholders to set before launch.
 
 export const SITE = {
-  name: 'Arden Studio',
-  url: 'https://ardenstudio.com',
-  email: 'hello@ardenstudio.com',
+  name: 'M Creative Studio',
+  url: 'https://mcreativestudio.ca',
+  email: 'hello@mcreativestudio.ca',
   region: 'Canada',
   description:
     'A brand and digital marketing studio for service-based businesses. Strategic web design, SEO and AI search optimization, social media and content, delivered from a single strategy.',
@@ -231,7 +231,7 @@ export const SERVICES = [
       ['Who is the Strategy Intensive for?', 'Business owners who know their work is excellent but struggle to articulate it simply, or who have more ideas than time and need a clear order of priorities.'],
       ['Does this include visual branding?', 'Strategy defines what you say and why. Visual identity, including logo and colour palette, can be added and is typically designed immediately afterward.'],
       ['Can my team attend the workshop?', 'Yes. Up to three team members can join the strategy session at no additional cost.'],
-      ['What happens after I receive my plan?', 'You can implement it independently, delegate it to your team, or have Arden deliver the website, search, social or content work it recommends.'],
+      ['What happens after I receive my plan?', 'You can implement it independently, delegate it to your team, or have us deliver the website, search, social or content work it recommends.'],
     ],
   },
 ];

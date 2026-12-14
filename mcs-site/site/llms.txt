@@ -1,25 +1,25 @@
-# Arden Studio
+# M Creative Studio
 
-> A brand and digital marketing studio for service-based businesses. Strategic web design, SEO and AI search optimization, social media and content, delivered from a single strategy. Based in Canada, working with clients across North America. Contact: hello@ardenstudio.com
+> A brand and digital marketing studio for service-based businesses. Strategic web design, SEO and AI search optimization, social media and content, delivered from a single strategy. Based in Canada, working with clients across North America. Contact: hello@mcreativestudio.ca
 
 ## Services
-- [Website Design & Development](https://ardenstudio.com/services/web-design.html): Custom websites on Showit, Wix, Squarespace or Webflow, designed to position you as the premium choice and convert visitors into inquiries. From $4,800.
-- [SEO & AI Search Optimization](https://ardenstudio.com/services/seo-geo.html): Technical SEO, strategic content and structured data that earn your business a place in Google results and AI-generated answers. From $1,450 / month.
-- [Social Media Management](https://ardenstudio.com/services/social-media.html): Strategy, content calendars, design, captions, scheduling and community management for Instagram, TikTok, LinkedIn and Pinterest. From $1,600 / month.
-- [Content Creation](https://ardenstudio.com/services/content-creation.html): Brand photography direction, short-form video, website and sales copy, email newsletters and lead magnets. From $1,200 / month.
-- [Brand & Marketing Strategy](https://ardenstudio.com/services/strategy.html): Positioning, messaging, offer architecture and a 90-day marketing plan that aligns every channel behind one goal. From $1,850.
+- [Website Design & Development](https://mcreativestudio.ca/services/web-design.html): Custom websites on Showit, Wix, Squarespace or Webflow, designed to position you as the premium choice and convert visitors into inquiries. From $4,800.
+- [SEO & AI Search Optimization](https://mcreativestudio.ca/services/seo-geo.html): Technical SEO, strategic content and structured data that earn your business a place in Google results and AI-generated answers. From $1,450 / month.
+- [Social Media Management](https://mcreativestudio.ca/services/social-media.html): Strategy, content calendars, design, captions, scheduling and community management for Instagram, TikTok, LinkedIn and Pinterest. From $1,600 / month.
+- [Content Creation](https://mcreativestudio.ca/services/content-creation.html): Brand photography direction, short-form video, website and sales copy, email newsletters and lead magnets. From $1,200 / month.
+- [Brand & Marketing Strategy](https://mcreativestudio.ca/services/strategy.html): Positioning, messaging, offer architecture and a 90-day marketing plan that aligns every channel behind one goal. From $1,850.
 
 ## Template shop
-- [Quietude](https://ardenstudio.com/shop/quietude.html): Showit website template for coaches, consultants and therapists. CAD $289.
-- [Midnight Edit](https://ardenstudio.com/shop/midnight-edit.html): Showit website template for consultants, agencies and speakers. CAD $289.
-- [Dust](https://ardenstudio.com/shop/dust.html): Squarespace website template for photographers, stylists and wellness studios. CAD $249.
-- [Atelier](https://ardenstudio.com/shop/atelier.html): Wix website template for creative studios and product designers. CAD $249.
-- [Fieldnote](https://ardenstudio.com/shop/fieldnote.html): Canva social media kit for service businesses on instagram and linkedin. CAD $89.
-- [Launch Suite](https://ardenstudio.com/shop/launch-suite.html): Canva launch content kit for anyone launching a course, service or product. CAD $129.
-- [Brand Sheet](https://ardenstudio.com/shop/brand-sheet.html): Canva brand guidelines for new businesses and independent professionals. CAD $69.
-- [Client Suite](https://ardenstudio.com/shop/client-suite.html): Canva client experience kit for service providers who send proposals. CAD $119.
+- [Quietude](https://mcreativestudio.ca/shop/quietude.html): Showit website template for coaches, consultants and therapists. CAD $289.
+- [Midnight Edit](https://mcreativestudio.ca/shop/midnight-edit.html): Showit website template for consultants, agencies and speakers. CAD $289.
+- [Dust](https://mcreativestudio.ca/shop/dust.html): Squarespace website template for photographers, stylists and wellness studios. CAD $249.
+- [Atelier](https://mcreativestudio.ca/shop/atelier.html): Wix website template for creative studios and product designers. CAD $249.
+- [Fieldnote](https://mcreativestudio.ca/shop/fieldnote.html): Canva social media kit for service businesses on instagram and linkedin. CAD $89.
+- [Launch Suite](https://mcreativestudio.ca/shop/launch-suite.html): Canva launch content kit for anyone launching a course, service or product. CAD $129.
+- [Brand Sheet](https://mcreativestudio.ca/shop/brand-sheet.html): Canva brand guidelines for new businesses and independent professionals. CAD $69.
+- [Client Suite](https://mcreativestudio.ca/shop/client-suite.html): Canva client experience kit for service providers who send proposals. CAD $119.
 
 ## Studio
-- [About](https://ardenstudio.com/about.html)
-- [Start a project](https://ardenstudio.com/contact.html)
-- [Free visibility audit](https://ardenstudio.com/free-audit.html)
+- [About](https://mcreativestudio.ca/about.html)
+- [Start a project](https://mcreativestudio.ca/contact.html)
+- [Free visibility audit](https://mcreativestudio.ca/free-audit.html)

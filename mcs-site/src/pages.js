@@ -31,14 +31,14 @@ const HOME_FAQ = [
   ['Do I need to hire you for every service?', 'Not at all. Each service is designed to stand on its own, and many clients begin with just one. When you are ready to expand, everything we have built is already designed to work together.'],
   ['What types of businesses do you work with?', 'We partner with service-based businesses and founders, including coaches, consultants, wellness practitioners, creative studios, professional firms and local businesses.'],
   ['What is the typical investment?', 'Projects begin at $1,500 and retainers at $850 per month. Starting prices are listed on every service page, and you receive a fixed, written proposal before any work begins.'],
-  ['Where are you based?', 'Arden is a Canadian studio working remotely with clients across North America. All meetings take place by video at times that suit your schedule.'],
+  ['Where are you based?', 'M Creative Studio is a Canadian studio working remotely with clients across North America. All meetings take place by video at times that suit your schedule.'],
   ['How soon can we begin?', 'We accept a limited number of new clients each month to protect the quality of our work. Your start date is confirmed during your consultation.'],
 ];
 
 const home = () => layout({
   path: 'index.html',
-  title: 'Arden Studio | Brand & Digital Marketing Studio for Service Businesses',
-  desc: 'Arden Studio is a brand and digital marketing studio offering strategic web design, SEO and AI search optimization, social media management and content creation for service businesses.',
+  title: 'M Creative Studio | Brand & Digital Marketing Studio for Service Businesses',
+  desc: 'M Creative Studio is a brand and digital marketing studio offering strategic web design, SEO and AI search optimization, social media management and content creation for service businesses.',
   schema: [faqSchema(HOME_FAQ)],
   body: (r) => `
 ${splitHero({ script: 'welcome', lbl: 'Brand & digital marketing studio', title: 'THE DIGITAL PRESENCE YOUR WORK DESERVES', text: 'Strategic web design, search visibility and social content for service businesses ready to be recognized as the authority in their field.', btns: `${book(r)}<a class="link-light" href="${r}services.html">Explore services</a>` })}
@@ -47,7 +47,7 @@ ${splitHero({ script: 'welcome', lbl: 'Brand & digital marketing studio', title:
   <div class="intro-tx">
     <p class="script dark-ink">hello there</p>
     <h2>YOUR WORK IS EXCEPTIONAL. YOUR BRAND SHOULD SAY SO.</h2>
-    <p class="lead">Arden partners with founders and service businesses to close the gap between the quality of their work and the way it is perceived online.</p>
+    <p class="lead">M Creative Studio partners with founders and service businesses to close the gap between the quality of their work and the way it is perceived online.</p>
     <p>We bring strategy, design and marketing under one roof, so your website, search presence and social channels share one clear message, and every one of them moves the right people toward working with you.</p>
     <a class="btn dark" href="${r}about.html">Our story</a>
   </div>
@@ -55,7 +55,7 @@ ${splitHero({ script: 'welcome', lbl: 'Brand & digital marketing studio', title:
 </div></section>
 
 <section class="band grey"><div class="wrap band-in">
-  <p class="lbl">The Arden approach</p>
+  <p class="lbl">Our approach</p>
   <h2>ONE PARTNER FOR YOUR ENTIRE DIGITAL PRESENCE</h2>
   <p>Most businesses piece their marketing together from separate freelancers, and it shows: a website that says one thing, social media that says another, and no one accountable for the results. We plan, build and grow every channel from a single strategy, with one report that shows exactly what is working.</p>
   <a class="btn outline-light" href="${r}services.html">How we work</a>
@@ -282,16 +282,16 @@ const product = (p) => {
 /* ================= About ================= */
 const about = () => layout({
   path: 'about.html', active: 'about', title: 'About',
-  desc: 'Arden Studio is a boutique brand and digital marketing studio helping service businesses close the gap between the quality of their work and how it is perceived online.',
+  desc: 'M Creative Studio is a boutique brand and digital marketing studio helping service businesses close the gap between the quality of their work and how it is perceived online.',
   body: (r) => `
-${splitHero({ tone: 'ocean', script: 'our story', crumb: crumbs(r, [['Home', 'index.html'], ['About', '']]), lbl: 'About Arden', title: 'A BOUTIQUE STUDIO WITH A CLEAR PURPOSE', text: 'We help service businesses close the gap between the quality of their work and the way it is perceived online.', btns: book(r, 'Work with us') })}
+${splitHero({ tone: 'ocean', script: 'our story', crumb: crumbs(r, [['Home', 'index.html'], ['About', '']]), lbl: 'About the studio', title: 'A BOUTIQUE STUDIO WITH A CLEAR PURPOSE', text: 'We help service businesses close the gap between the quality of their work and the way it is perceived online.', btns: book(r, 'Work with us') })}
 
 <section class="intro-sec"><div class="wrap intro-in">
   <div class="intro-tx">
     <p class="lbl ink">Our story</p>
-    <h2>WHY ARDEN EXISTS</h2>
+    <h2>WHY THE STUDIO EXISTS</h2>
     <p class="lead">Too many exceptional businesses lose clients to less qualified competitors. Not because their work is weaker, but because their online presence does not do it justice.</p>
-    <p>Arden was founded to change that. Rather than selling a website, then a separate SEO package, then a social media plan, we begin with how your ideal clients discover, evaluate and choose a business like yours, and we design every touchpoint around that journey.</p>
+    <p>M Creative Studio was founded to change that. Rather than selling a website, then a separate SEO package, then a social media plan, we begin with how your ideal clients discover, evaluate and choose a business like yours, and we design every touchpoint around that journey.</p>
     <p>We intentionally keep our client roster small. You work directly with the people doing the work, with full visibility into what we are doing and why.</p>
   </div>
   <div class="intro-art">${photo('dust', 'intro-ph')}<div class="offset-box"><p class="lbl">Our mission</p><p class="quote">To make exceptional businesses easier to find, trust and choose.</p></div></div>
@@ -319,7 +319,7 @@ ${ctaBand(r, 'LET’S BUILD SOMETHING EXCEPTIONAL', 'Tell us about your business
 /* ================= Contact ================= */
 const contact = () => layout({
   path: 'contact.html', active: 'contact', title: 'Contact',
-  desc: 'Start your project with Arden Studio. Share your goals and book a complimentary consultation. We respond to every inquiry within two business days.',
+  desc: 'Start your project with M Creative Studio. Share your goals and book a complimentary consultation. We respond to every inquiry within two business days.',
   body: (r) => `
 <section class="sec ct"><div class="wrap">
   ${crumbs(r, [['Home', 'index.html'], ['Contact', '']])}

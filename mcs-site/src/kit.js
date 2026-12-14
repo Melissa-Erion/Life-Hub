@@ -59,7 +59,7 @@ export function preview(p, view = 'main') {
 }
 
 /* ---------- Chrome ---------- */
-const logo = (r) => `<a class="logo" href="${r}index.html" aria-label="${SITE.name}, home"><b>ARDEN</b><span>STUDIO</span></a>`;
+const logo = (r) => `<a class="logo" href="${r}index.html" aria-label="${SITE.name}, home"><b>M</b><i aria-hidden="true"></i><span>CREATIVE STUDIO</span></a>`;
 
 function header(r, active) {
   const a = (k) => (active === k ? ' aria-current="page"' : '');
@@ -104,7 +104,7 @@ function footer(r) {
   return `<footer class="ft"><div class="wrap">
   <div class="ft-news">
     <p class="lbl">The newsletter</p>
-    <h2>THE ARDEN LETTER</h2>
+    <h2>THE STUDIO LETTER</h2>
     <p>A monthly letter on brand, search and social strategy for business owners who want to grow with intention. Thoughtful, practical and never more than once a month.</p>
     <form class="row-form" data-form="newsletter" novalidate>
       <label class="sr" for="nl-email">Email address</label>
@@ -116,7 +116,7 @@ function footer(r) {
   <div class="ft-mid">
     <div><h3>Services</h3>${SERVICES.map((s) => `<a href="${r}services/${s.slug}.html">${s.full}</a>`).join('')}</div>
     <div class="ft-logo">${logo(r)}<p>A brand and digital marketing studio for service-based businesses.</p></div>
-    <div><h3>Studio</h3><a href="${r}about.html">About Arden</a><a href="${r}shop.html">Template Shop</a><a href="${r}free-guide.html">The Visibility Audit</a><a href="${r}contact.html">Contact</a><a href="mailto:${SITE.email}">${SITE.email}</a></div>
+    <div><h3>Studio</h3><a href="${r}about.html">About the studio</a><a href="${r}shop.html">Template Shop</a><a href="${r}free-guide.html">The Visibility Audit</a><a href="${r}contact.html">Contact</a><a href="mailto:${SITE.email}">${SITE.email}</a></div>
   </div>
   <p class="ft-base">&copy; <span data-year>2026</span> ${SITE.name}. All rights reserved.</p>
 </div></footer>`;

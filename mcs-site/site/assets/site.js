@@ -1,4 +1,4 @@
-/* Arden Studio: navigation, cart, shop filters and forms. */
+/* M Creative Studio: navigation, cart, shop filters and forms. */
 {
   // ---- Connect services here (see README) ----
   const CONFIG = {
@@ -8,7 +8,7 @@
     listEndpoint: '',
     // Checkout: a function that receives [{sku, qty}] and returns a URL, or '' while the store is not connected.
     checkoutUrl: (items) => '',
-    email: 'hello@ardenstudio.com',
+    email: 'hello@mcreativestudio.ca',
   };
 
   const P = window.MCS_PRODUCTS || {};
@@ -177,7 +177,7 @@
       msg.textContent = {
         enquiry: 'Thank you. Your inquiry has been received and we will be in touch within two business days.',
         guide: 'Thank you. The Visibility Audit is on its way to your inbox.',
-        newsletter: 'Thank you for subscribing. Your first Arden Letter arrives at the start of next month.',
+        newsletter: 'Thank you for subscribing. Your first Studio Letter arrives at the start of next month.',
       }[kind];
     } catch (err) {
       msg.classList.add('err');

@@ -16,7 +16,7 @@ pages.forEach((p) => put(p.path, p.html));
 
 put('assets/products.js', `window.MCS_PRODUCTS=${JSON.stringify(Object.fromEntries(PRODUCTS.map((p) => [p.sku, { name: p.name, price: p.price, kind: p.platform + ' ' + p.type.toLowerCase(), c: p.c }])))};\n`);
 
-put('assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#BCCFDD"/><text x="20" y="28.5" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="24" fill="#22282C">M</text></svg>\n`);
+put('assets/favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#BCCFDD"/><text x="20" y="28.5" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="24" fill="#22282C">M</text></svg>\n`);
 
 const today = new Date().toLocaleDateString('en-CA');
 put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.filter((p) => p.path !== '404.html').map((p) => `  <url><loc>${SITE.url}/${p.path === 'index.html' ? '' : p.path}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);

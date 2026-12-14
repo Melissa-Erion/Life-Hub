@@ -647,7 +647,8 @@ h1, h2, h3 { overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .hero h1 { font-size: min(clamp(2rem, 1.4rem + 2.2vw, 3.3rem), 10.5cqi); }
 @media (max-width: 1100px) {
   .faq-wrap { grid-template-columns: 1fr; }
-  .ft-mid { grid-template-columns: 1fr 1fr; }
+  /* Footer: logo centred, the two link columns centred together beneath it */
+  .ft-mid { grid-template-columns: repeat(2, auto); justify-content: center; gap: 40px clamp(56px, 10vw, 120px); }
   .ft-logo { grid-column: 1 / -1; order: -1; }
   .ft-mid > div:last-child { text-align: left; }
 }
@@ -666,9 +667,15 @@ h1, h2, h3 { overflow-wrap: normal; word-break: normal; hyphens: manual; }
 @media (max-width: 760px) { .hero-ph { aspect-ratio: 16 / 10; } .intro-art, .feat-box, .feat.flip .feat-box { max-width: none; } }
 /* Phone footer: smaller links that fit on one line */
 @media (max-width: 600px) {
-  .ft-mid { gap: 32px 20px; }
-  .ft-mid a { font-size: .875rem; padding-block: 4px; overflow-wrap: normal; }
+  .ft-mid { grid-template-columns: 1fr; justify-content: stretch; gap: 36px; text-align: left; }
+  .ft-logo, .ft-mid > div:last-child { text-align: left; }
+  .ft-logo .mlogo, .ft-logo .logo { justify-content: flex-start; }
+  .ft-mid a[href^="mailto"] { font-size: .9375rem; }
+  .ft-mid a { font-size: .9375rem; padding-block: 4px; overflow-wrap: normal; }
 }
+/* One divider style: full width lines above and below the footer links at every size */
+.ft-news { border-bottom: 0; }
+.ft-mid { border-top: 1px solid rgba(188, 207, 221, .2); }
 
 /* Contact page: stacked below 1200px so neither the panel nor the form is squeezed */
 .chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }

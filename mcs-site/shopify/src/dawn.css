@@ -18,3 +18,7 @@ body { letter-spacing: normal; }
 .mcs-rte img { max-width: 100%; height: auto; }
 .mcs-rte a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .optin .center-btn { margin-top: 28px; }
+
+/* Dawn hides empty divs; photo panels are intentionally empty */
+.photo:empty{display:block}
+.dd-btn{flex:none;padding:0}

@@ -744,3 +744,5 @@ body { letter-spacing: normal; }
 .mcs-rte .mcs-ck ul.ck-list li::before { border-radius: 0; }
 .mcs-rte .mcs-ck .ck-end { background: var(--night); color: rgba(255, 255, 255, .85); border-radius: 0; border-left: 2px solid var(--milk); }
 .mcs-rte .mcs-ck .ck-end a { color: var(--milk); }
+.art-body table { background: #fff; }
+.bl-meta { font-size: 11px; letter-spacing: .16em; }

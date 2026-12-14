@@ -7,7 +7,7 @@ const ta = (id, label, def) => ({ type: 'textarea', id, label, ...(def ? { defau
 const CARD = `<a class="bl-card" href="{{ a.url }}">
       <div class="bl-img">{%- if a.image -%}{{ a.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 990px) 400px, 100vw', alt: a.image.alt | default: a.title }}{%- endif -%}</div>
       <div class="bl-txt">
-        <p class="bl-meta"><time datetime="{{ a.published_at | date: '%Y-%m-%d' }}">{{ a.published_at | date: '%B %-d, %Y' }}</time>{%- if a.tags.size > 0 -%}<i aria-hidden="true">/</i>{{ a.tags | where_exp: 't', 't != "Alberta"' | where_exp: 't', 't != "Canada"' | first | default: a.tags.first }}{%- endif -%}</p>
+        {%- assign topic = '' -%}{%- for tg in a.tags -%}{%- unless tg == 'Alberta' or tg == 'Canada' or tg == 'Edmonton' -%}{%- if topic == '' -%}{%- assign topic = tg -%}{%- endif -%}{%- endunless -%}{%- endfor -%}<p class="bl-meta"><time datetime="{{ a.published_at | date: '%Y-%m-%d' }}">{{ a.published_at | date: '%b %-d, %Y' }}</time>{%- if topic != '' -%}<i aria-hidden="true">/</i>{{ topic }}{%- endif -%}</p>
         <h3>{{ a.title }}</h3>
         <p>{{ a.excerpt_or_content | strip_html | truncatewords: 26 }}</p>
         <span class="bl-more">Read the article</span>
@@ -25,13 +25,13 @@ export const BLOG_SECTIONS = {
     <h1>{{ s.heading | default: blog.title }}</h1>
     {%- if s.intro != blank -%}<p>{{ s.intro }}</p>{%- endif -%}
   </div>
-  {%- if s.show_tags and blog.all_tags.size > 0 -%}
+  {%- if s.show_tags and s.topics != blank -%}
   <nav class="toggles center bl-tags" aria-label="Topics">
     <a href="{{ blog.url }}"{% unless current_tags %} class="on" aria-current="page"{% endunless %}>All articles</a>
-    {%- assign hidden = s.hide_tags | downcase | split: ',' -%}
-    {%- for tag in blog.all_tags -%}{%- assign tl = tag | downcase | strip -%}{%- assign skip = false -%}{%- for h in hidden -%}{%- assign hs = h | strip -%}{%- if hs == tl -%}{%- assign skip = true -%}{%- endif -%}{%- endfor -%}
-      {%- unless skip -%}<a href="{{ blog.url }}/tagged/{{ tag | handleize }}"{% if current_tags contains tag %} class="on" aria-current="page"{% endif %}>{{ tag }}</a>{%- endunless -%}
-    {%- endfor -%}
+    {%- assign shown_tags = s.topics | split: ',' -%}
+    {%- for raw in shown_tags -%}{%- assign tag = raw | strip -%}{%- if blog.all_tags contains tag -%}
+      <a href="{{ blog.url }}/tagged/{{ tag | handleize }}"{% if current_tags contains tag %} class="on" aria-current="page"{% endif %}>{{ tag }}</a>
+    {%- endif -%}{%- endfor -%}
   </nav>
   {%- endif -%}
   {%- paginate blog.articles by 12 -%}
@@ -56,7 +56,7 @@ export const BLOG_SECTIONS = {
         t('script', 'Script word', 'insights'), t('label', 'Small label', 'The journal'), t('heading', 'Heading', 'NOTES ON SHOPIFY, CATALOGUES AND SEARCH'),
         ta('intro', 'Introduction', 'Practical guides for product businesses: store structure, product data, search visibility and the day-to-day running of a Shopify store.'),
         { type: 'checkbox', id: 'show_tags', label: 'Show topic buttons', default: true },
-        ta('hide_tags', 'Topics to hide, separated by commas', 'Alberta, Canada, Edmonton'),
+        ta('topics', 'Topic buttons, separated by commas (must match post tags exactly)', 'Shopify SEO, AI Search, Product Catalogue, B2B, Google Shopping, Store Management, Conversion Rate'),
       ],
       presets: [{ name: 'MCS blog' }],
     },
@@ -68,7 +68,7 @@ export const BLOG_SECTIONS = {
 <article class="mcs-art">
   <header class="sec art-head"><div class="wrap art-narrow">
     {% render 'mcs-crumbs', parent_label: blog.title, parent_link: blog.url, current: article.title %}
-    <p class="lbl">{{ article.tags | where_exp: 't', 't != "Alberta"' | where_exp: 't', 't != "Canada"' | first | default: s.label }}</p>
+    {%- assign topic = '' -%}{%- for tg in article.tags -%}{%- unless tg == 'Alberta' or tg == 'Canada' or tg == 'Edmonton' -%}{%- if topic == '' -%}{%- assign topic = tg -%}{%- endif -%}{%- endunless -%}{%- endfor -%}<p class="lbl">{%- if topic != '' -%}{{ topic }}{%- else -%}{{ s.label }}{%- endif -%}</p>
     <h1>{{ article.title }}</h1>
     <p class="art-meta"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%B %-d, %Y' }}</time><i aria-hidden="true">/</i>{{ mins }} min read</p>
   </div></header>

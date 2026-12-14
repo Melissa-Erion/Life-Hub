@@ -105,3 +105,6 @@ body { letter-spacing: normal; }
 .mcs-rte .mcs-ck .ck-end a { color: var(--milk); }
 .art-body table { background: #fff; }
 .bl-meta { font-size: 11px; letter-spacing: .16em; }
+
+/* Service rows with the photo on the right: keep the name tag clear of the text box */
+.feat.flip .feat-tag { left: auto; right: 24px; }

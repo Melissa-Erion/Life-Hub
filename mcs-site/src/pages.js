@@ -22,7 +22,7 @@ const splitHero = ({ crumb, lbl, title, text, btns, tone = 'dust', side = 'BRAND
 const WAYS = [
   ['One-time', 'PROJECTS', 'A defined scope, a written proposal and a clear launch date. For Shopify builds, migrations and catalogue work.', 'From $1,500'],
   ['Ongoing', 'MONTHLY PLANS', 'Retained work with set hours or deliverables and monthly reporting. For SEO, store management, content and local SEO.', 'From $450 / month'],
-  ['Fixed-price', 'PACKAGES', 'Focused setups with a set scope, such as Google Shopping, B2B wholesale, spec sheets and catalogue SEO.', 'From $650'],
+  ['Combined', 'ONE SCOPE', 'Where the work overlaps, such as a new build with catalogue structure, services are planned and quoted together.', 'One proposal'],
 ];
 const ways = () => `<section class="cols3 char"><div class="wrap cols3-in">${WAYS.map(([l, t, d, p]) => `<div class="col"><p class="lbl">${l}</p><h3>${t}</h3><p>${d}</p><b>${p}</b></div>`).join('')}</div></section>`;
 

@@ -282,14 +282,14 @@ const product = (p) => {
 /* ================= About ================= */
 const about = () => layout({
   path: 'about.html', active: 'about', title: 'About',
-  desc: 'M Creative Studio is a boutique brand and digital marketing studio helping service businesses close the gap between the quality of their work and how it is perceived online.',
+  desc: 'M Creative Studio is a brand and digital marketing studio helping service businesses close the gap between the quality of their work and how it is perceived online.',
   body: (r) => `
-${splitHero({ tone: 'ocean', script: 'our story', crumb: crumbs(r, [['Home', 'index.html'], ['About', '']]), lbl: 'About the studio', title: 'A BOUTIQUE STUDIO WITH A CLEAR PURPOSE', text: 'We help service businesses close the gap between the quality of their work and the way it is perceived online.', btns: book(r, 'Work with us') })}
+${splitHero({ tone: 'ocean', script: 'our story', crumb: crumbs(r, [['Home', 'index.html'], ['About', '']]), lbl: 'About the studio', title: 'DESIGN AND MARKETING WITH A CLEAR PURPOSE', text: 'We help service businesses close the gap between the quality of their work and the way it is perceived online.', btns: book(r, 'Work with us') })}
 
 <section class="intro-sec"><div class="wrap intro-in">
   <div class="intro-tx">
     <p class="lbl ink">Our story</p>
-    <h2>WHY THE STUDIO EXISTS</h2>
+    <h2>GREAT WORK DESERVES TO BE SEEN</h2>
     <p class="lead">Too many exceptional businesses lose clients to less qualified competitors. Not because their work is weaker, but because their online presence does not do it justice.</p>
     <p>M Creative Studio was founded to change that. Rather than selling a website, then a separate SEO package, then a social media plan, we begin with how your ideal clients discover, evaluate and choose a business like yours, and we design every touchpoint around that journey.</p>
     <p>We intentionally keep our client roster small. You work directly with the people doing the work, with full visibility into what we are doing and why.</p>

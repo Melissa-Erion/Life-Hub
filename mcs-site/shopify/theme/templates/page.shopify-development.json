@@ -1,0 +1,363 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Book a consultation",
+        "btn1_link": "/pages/contact?service=shopify-development",
+        "btn2_label": "View packages",
+        "btn2_link": "#packages",
+        "tone": "dust",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "Services",
+        "crumb_parent_link": "/pages/services",
+        "crumb_current": "Shopify Development",
+        "label": "Shopify Store Design & Development",
+        "heading": "SHOPIFY STORES BUILT AROUND HOW YOUR CUSTOMERS BUY",
+        "text": "Custom storefronts for product businesses, from site architecture and theme development to catalogue setup, integrations and launch."
+      }
+    },
+    "intro_2": {
+      "type": "mcs-intro",
+      "settings": {
+        "script": "",
+        "label": "Our approach",
+        "heading": "A COMPLETE BUILD, NOT A THEME INSTALLATION",
+        "lead": "Every build begins with your products, your customers and the way your business operates. Navigation, collections, product pages, mobile behaviour, settings and integrations are planned together, as one store.",
+        "body": "<p>Most stores start from a theme and bend the business to fit it. Technical products, detailed specifications and dealer enquiries rarely survive that approach intact.</p><p>We develop directly in Shopify Liquid, HTML, CSS and JavaScript where a store needs custom sections, layouts or product logic. The result looks and works specifically for your brand, without a stack of apps doing what the theme should.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "tone": "night",
+        "box_icon": "shopify-development",
+        "box_label": "",
+        "box_quote": "Shopify stores built around how your customers buy."
+      },
+      "blocks": {
+        "fact_29": {
+          "type": "fact",
+          "settings": {
+            "term": "Investment",
+            "value": "From $3,500"
+          }
+        },
+        "fact_30": {
+          "type": "fact",
+          "settings": {
+            "term": "Timeline",
+            "value": "3 to 12+ weeks"
+          }
+        }
+      },
+      "block_order": [
+        "fact_29",
+        "fact_30"
+      ]
+    },
+    "boxes_3": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "What’s included",
+        "heading": "THE DELIVERABLES",
+        "intro": "Every engagement includes the following. Your package determines the scope and volume.",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_31": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "ARCHITECTURE & NAVIGATION",
+            "text": "Site map, collection hierarchy, navigation structure, customer journeys and internal linking, planned before design begins.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_32": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "STOREFRONT DESIGN",
+            "text": "Homepage, collection and product layouts, core information pages and a responsive mobile experience.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_33": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "CUSTOM DEVELOPMENT",
+            "text": "Liquid, HTML, CSS and JavaScript for custom sections, store-specific layouts and theme functionality.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_34": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "CATALOGUE SETUP",
+            "text": "Products, variants, options, collections, metafields, search and filtering, within your package limits.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_35": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "CONFIGURATION & INTEGRATIONS",
+            "text": "Payments, checkout, shipping profiles, taxes and markets, analytics and approved apps.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_36": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "LAUNCH & QA",
+            "text": "Core SEO setup, metadata and URL review, mobile QA, and full cart and checkout testing.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_31",
+        "box_32",
+        "box_33",
+        "box_34",
+        "box_35",
+        "box_36"
+      ]
+    },
+    "process_4": {
+      "type": "mcs-process",
+      "settings": {
+        "label": "The process",
+        "heading": "HOW WE WORK TOGETHER",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "step_37": {
+          "type": "step",
+          "settings": {
+            "when": "Week 1",
+            "title": "SCOPE",
+            "text": "We confirm catalogue size, pages, functionality, integrations and technical requirements."
+          }
+        },
+        "step_38": {
+          "type": "step",
+          "settings": {
+            "when": "Weeks 1 to 3",
+            "title": "STRUCTURE & DESIGN",
+            "text": "Site architecture, customer journeys, navigation and core storefront layouts."
+          }
+        },
+        "step_39": {
+          "type": "step",
+          "settings": {
+            "when": "Build phase",
+            "title": "DEVELOP",
+            "text": "We build the storefront, configure Shopify and implement approved custom functionality."
+          }
+        },
+        "step_40": {
+          "type": "step",
+          "settings": {
+            "when": "Final week",
+            "title": "QA & LAUNCH",
+            "text": "Complete testing, final configuration and a carefully managed launch."
+          }
+        }
+      },
+      "block_order": [
+        "step_37",
+        "step_38",
+        "step_39",
+        "step_40"
+      ]
+    },
+    "packages_5": {
+      "type": "mcs-packages",
+      "settings": {
+        "label": "Investment",
+        "heading": "PACKAGES",
+        "intro": "All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.",
+        "bg": "",
+        "btn_label": "Inquire now",
+        "link": "/pages/contact?service=shopify-development"
+      },
+      "blocks": {
+        "pkg_41": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Essential",
+            "name": "SHOPIFY LAUNCH",
+            "price": "From $3,500",
+            "text": "For a focused launch with a defined catalogue and straightforward requirements.",
+            "items": "Up to 25 products\nUp to 5 core collections\nTheme setup and customization\nCore storefront pages\nStore configuration\nSEO foundations and launch QA\nTypically 3 to 4 weeks",
+            "highlight": false,
+            "link": ""
+          }
+        },
+        "pkg_42": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Most popular",
+            "name": "SHOPIFY GROWTH",
+            "price": "From $6,500",
+            "text": "For larger launches and established product businesses that need deeper customization.",
+            "items": "Up to 100 products\nUp to 10 collections\nCustom layouts and sections\nMetafield setup\nSelected integrations\nExpanded QA and SEO foundations\nTypically 5 to 7 weeks",
+            "highlight": true,
+            "link": ""
+          }
+        },
+        "pkg_43": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Comprehensive",
+            "name": "ADVANCED COMMERCE",
+            "price": "From $9,500",
+            "text": "For large catalogues, technical products and highly customized development.",
+            "items": "Complex catalogue architecture\nSpecification tables and product documentation\nCustom Liquid development\nAdvanced metafields\nB2B, dealer enquiry or multi-market requirements\nAdvanced integrations\nTypically 7 to 12+ weeks",
+            "highlight": false,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "pkg_41",
+        "pkg_42",
+        "pkg_43"
+      ]
+    },
+    "faq_6": {
+      "type": "mcs-faq",
+      "settings": {
+        "label": "FAQ",
+        "heading": "COMMON QUESTIONS",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "qa_44": {
+          "type": "qa",
+          "settings": {
+            "q": "Can you migrate an existing store to Shopify?",
+            "a": "Yes. Migrations and substantial rebuilds are scoped the same way as new stores, with products, URLs and redirects planned so existing search visibility is protected."
+          }
+        },
+        "qa_45": {
+          "type": "qa",
+          "settings": {
+            "q": "Do you use a theme or build from scratch?",
+            "a": "We start from a well-built theme where it serves the store, then extend it with custom Liquid development wherever the brand or catalogue needs more than the theme editor allows."
+          }
+        },
+        "qa_46": {
+          "type": "qa",
+          "settings": {
+            "q": "What if I have more products than my package includes?",
+            "a": "Larger catalogues are quoted as part of the build, or handled through our Ecommerce Catalogue Development service when the product data itself needs restructuring."
+          }
+        },
+        "qa_47": {
+          "type": "qa",
+          "settings": {
+            "q": "What happens after launch?",
+            "a": "You can manage the store yourself, or continue with Shopify Store Management for ongoing products, merchandising and storefront updates."
+          }
+        }
+      },
+      "block_order": [
+        "qa_44",
+        "qa_45",
+        "qa_46",
+        "qa_47"
+      ]
+    },
+    "boxes_7": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "Explore more",
+        "heading": "COMPLEMENTARY SERVICES",
+        "intro": "",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_48": {
+          "type": "box",
+          "settings": {
+            "icon": "catalogue",
+            "title": "CATALOGUE DEVELOPMENT",
+            "text": "Taxonomy, product data and metafield architecture for large, technical or supplier-driven catalogues.",
+            "items": "",
+            "note": "From $1,500",
+            "link": "/pages/ecommerce-catalog-development-product-data-systems"
+          }
+        },
+        "box_49": {
+          "type": "box",
+          "settings": {
+            "icon": "seo-geo",
+            "title": "SEO & GEO",
+            "text": "Technical SEO, on-page optimization, ecommerce search and content for Google and AI-assisted search.",
+            "items": "",
+            "note": "From $900 / month",
+            "link": "/pages/seo-geo-search-visibility"
+          }
+        },
+        "box_50": {
+          "type": "box",
+          "settings": {
+            "icon": "store-management",
+            "title": "STORE MANAGEMENT",
+            "text": "Retained Shopify support for products, merchandising, promotions, storefront changes and QA.",
+            "items": "",
+            "note": "From $450 / month",
+            "link": "/pages/shopify-store-management"
+          }
+        }
+      },
+      "block_order": [
+        "box_48",
+        "box_49",
+        "box_50"
+      ]
+    },
+    "band_8": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "READY TO GET STARTED?",
+        "text": "Book a complimentary consultation to discuss your goals and whether Shopify Store Design & Development is the right next step for your store.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "intro_2",
+    "boxes_3",
+    "process_4",
+    "packages_5",
+    "faq_6",
+    "boxes_7",
+    "band_8"
+  ]
+}

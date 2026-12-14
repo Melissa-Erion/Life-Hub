@@ -1,0 +1,4 @@
+{%- comment -%} Params: parent_label, parent_link, current {%- endcomment -%}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><i aria-hidden="true">/</i>
+  {%- if parent_label != blank -%}<a href="{{ parent_link }}">{{ parent_label }}</a><i aria-hidden="true">/</i>{%- endif -%}
+  <span aria-current="page">{{ current }}</span></nav>

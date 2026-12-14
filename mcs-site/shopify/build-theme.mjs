@@ -1,0 +1,158 @@
+// Builds the M Creative Studio theme files for Shopify Dawn into shopify/theme/.
+// Run: node shopify/build-theme.mjs
+import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, copyFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { SERVICES } from '../src/data.js';
+import { SECTIONS } from './sections.mjs';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const out = join(here, 'theme');
+rmSync(out, { recursive: true, force: true });
+for (const d of ['sections', 'snippets', 'assets', 'templates']) mkdirSync(join(out, d), { recursive: true });
+
+/* ---------- Sections and snippets ---------- */
+for (const [name, { liquid, schema }] of Object.entries(SECTIONS)) {
+  writeFileSync(join(out, 'sections', name + '.liquid'), `${liquid}\n\n{% schema %}\n${JSON.stringify(schema, null, 2)}\n{% endschema %}\n`);
+}
+for (const f of readdirSync(join(here, 'src/snippets'))) copyFileSync(join(here, 'src/snippets', f), join(out, 'snippets', f));
+
+/* ---------- CSS: the site stylesheet, adapted to sit on top of Dawn ---------- */
+// Dawn sets the root font size to 10px, so rem values become px. Class names Dawn also uses are renamed.
+const RENAME = { field: 'mf', light: 'lite', link: 'lnk', price: 'prc', logo: 'mlogo', box: 'bx', note: 'nt', skip: 'mskip' };
+let css = readFileSync(join(here, '../site/assets/site.css'), 'utf8');
+css = css.replace(/(-?\d*\.?\d+)rem\b/g, (_, n) => `${+(parseFloat(n) * 16).toFixed(2)}px`);
+for (const [a, b] of Object.entries(RENAME)) css = css.replace(new RegExp(`\\.${a}(?![\\w-])`, 'g'), '.' + b);
+css += readFileSync(join(here, 'src/dawn.css'), 'utf8');
+writeFileSync(join(out, 'assets/mcs.css'), css);
+copyFileSync(join(here, 'src/mcs.js'), join(out, 'assets/mcs.js'));
+copyFileSync(join(here, '../site/assets/leaf.svg'), join(out, 'assets/leaf.svg'));
+
+/* ---------- Template helpers ---------- */
+const lines = (a) => a.join('\n');
+const HANDLE = {
+  'shopify-development': 'shopify-store-design-development',
+  catalogue: 'ecommerce-catalog-development-product-data-systems',
+  'seo-geo': 'seo-geo-search-visibility',
+  'store-management': 'shopify-store-management',
+  content: 'social-media-management',
+  'local-seo': 'local-seo-website-care',
+};
+const P = (h) => `/pages/${HANDLE[h] || h}`;
+const CHECKLIST = '/pages/free-shopify-store-audit-checklist';
+let n = 0;
+const sec = (type, settings, blocks = []) => {
+  const b = {}; const order = [];
+  blocks.forEach(([bt, bs]) => { const id = `${bt}_${++n}`; b[id] = { type: bt, settings: bs }; order.push(id); });
+  return { type, settings, ...(blocks.length ? { blocks: b, block_order: order } : {}) };
+};
+const tpl = (file, list) => {
+  const sections = {}; const order = [];
+  list.forEach((s, i) => { const id = `${s.type.replace('mcs-', '')}_${i + 1}`; sections[id] = s; order.push(id); });
+  writeFileSync(join(out, 'templates', file), JSON.stringify({ sections, order }, null, 2));
+};
+const cta = (heading = 'READY TO GET STARTED?', text = 'Tell us about your store and what you need completed. We respond to every inquiry within two business days.', label = 'Let’s begin') =>
+  sec('mcs-band', { label, heading, text, btn_label: 'Book a consultation', btn_link: P('contact') });
+const hero = (o) => sec('mcs-hero', { script: '', btn1_label: 'Book a consultation', btn1_link: P('contact'), btn2_label: '', btn2_link: '', tone: 'dust', side: 'SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE', show_crumbs: true, crumb_parent: '', crumb_parent_link: '', crumb_current: '', ...o });
+const WAYS = [
+  ['col', { label: 'One-time', title: 'PROJECTS', text: 'A defined scope, a written proposal and a clear launch date. For Shopify builds, migrations and catalogue work.', price: 'From $1,500' }],
+  ['col', { label: 'Ongoing', title: 'MONTHLY PLANS', text: 'Retained work with set hours or deliverables and monthly reporting. For SEO, store management, content and local SEO.', price: 'From $450 / month' }],
+  ['col', { label: 'Combined', title: 'ONE SCOPE', text: 'Where the work overlaps, such as a new build with catalogue structure, services are planned and quoted together.', price: 'One proposal' }],
+];
+const cards = SERVICES.map((s) => ['card', { icon: s.slug, title: s.name.toUpperCase(), text: s.card, price: s.from, link: P(s.slug) }]);
+const RELATED = {
+  'shopify-development': ['catalogue', 'seo-geo', 'store-management'],
+  catalogue: ['shopify-development', 'seo-geo', 'store-management'],
+  'seo-geo': ['catalogue', 'content', 'local-seo'],
+  'store-management': ['shopify-development', 'catalogue', 'content'],
+  content: ['seo-geo', 'store-management', 'local-seo'],
+  'local-seo': ['seo-geo', 'content', 'shopify-development'],
+};
+
+/* ---------- Home ---------- */
+tpl('index.json', [
+  hero({ script: 'welcome', label: 'Shopify & ecommerce studio', heading: 'SHOPIFY STORES BUILT FOR COMPLEX CATALOGUES', text: 'Store design, product data and search visibility for equipment suppliers, manufacturers and specialist product businesses across Canada.', btn2_label: 'Explore services', btn2_link: P('services'), show_crumbs: false }),
+  sec('mcs-intro', { script: 'hello there', label: '', heading: 'YOUR PRODUCTS ARE TECHNICAL. YOUR STORE SHOULD MAKE THEM EASY TO BUY.', lead: 'M Creative Studio designs, builds and manages Shopify stores for businesses with detailed products, large catalogues and considered B2B sales cycles.', body: '<p>Specifications, compatibility, documentation, dealer enquiries and thousands of product records all have to work together. We plan the storefront, the catalogue and the search structure as one system, so every change supports the rest of the store.</p>', btn_label: 'Our story', btn_link: P('about'), tone: 'ocean', box_icon: 'none', box_label: 'Our philosophy', box_quote: 'Structure first. Design follows. Every change is checked.' }),
+  sec('mcs-band', { label: 'Our approach', heading: 'ONE TEAM ACROSS THE WHOLE STORE', text: 'Most stores are pieced together by separate developers, data contractors and marketers, and it shows: filters that do not match the catalogue, pages that compete in search, and no one accountable for the whole. We work across the storefront, product data, search and day-to-day operation, with the wider store in mind.', btn_label: 'How we work', btn_link: P('services') }),
+  sec('mcs-thought', { heading: 'IF YOU’VE EVER THOUGHT…', items: lines(['Our catalogue has outgrown our store.', 'Customers can’t find the right part, even when we stock it.', 'Every supplier file arrives in a different format.', 'Competitors with smaller ranges rank above us on Google.']), note: 'You’re in the right place. These are exactly the problems we solve.', tone: 'dust' }),
+  sec('mcs-services', { label: 'Services', heading: 'WHAT WE DO', text: 'Six specialist services for building, structuring, managing and promoting Shopify stores. Each stands on its own, and they work even better together.', btn_label: 'View all services', btn_link: P('services'), columns: '3' }, cards),
+  sec('mcs-process', { label: 'Our process', heading: 'A CLEAR PATH FROM BRIEF TO LAUNCH', intro: 'Every engagement follows the same framework, so you always know what is happening, what comes next and what we need from you.', bg: 'white' }, [
+    ['step', { when: '', title: 'SCOPE', text: 'We confirm your catalogue, requirements and goals, then send a written proposal with a fixed scope.' }],
+    ['step', { when: '', title: 'STRUCTURE', text: 'Architecture, product data rules and page plans are agreed before anything is built.' }],
+    ['step', { when: '', title: 'BUILD', text: 'The store, catalogue or search work is implemented, with review points along the way.' }],
+    ['step', { when: '', title: 'CHECK & LAUNCH', text: 'Every change is tested on desktop and mobile before it goes live.' }],
+    ['step', { when: '', title: 'ONGOING CARE', text: 'Monthly plans keep products, pages and search work moving after launch.' }],
+  ]),
+  sec('mcs-optin', { pill: 'Free resource', heading: 'THE SHOPIFY CATALOGUE CHECKLIST', intro: 'A practical checklist for Shopify stores with large, technical or B2B catalogues. Work through it before a redesign, a migration or a push on Google Shopping.', checks: lines(['8 sections, from product data to B2B readiness', 'Free, 6 pages, printable', 'No sign-up needed']), btn_label: 'Get the checklist', btn_link: CHECKLIST, tag: 'newsletter', success: '', anchor: 'checklist' }),
+  sec('mcs-columns', {}, WAYS),
+  sec('mcs-faq', { label: 'FAQ', heading: 'FREQUENTLY ASKED QUESTIONS', intro: '', bg: '' }, [
+    ['qa', { q: 'Do I need to hire you for every service?', a: 'Not at all. Each service stands on its own, and many clients begin with one. When you are ready to expand, the work already done is designed to fit with the rest.' }],
+    ['qa', { q: 'What types of businesses do you work with?', a: 'Product businesses on Shopify, especially equipment distributors, specialist manufacturers, technical suppliers and B2B sellers with large or detailed catalogues. Local SEO & Website Care is also available for clinics, studios and service providers.' }],
+    ['qa', { q: 'What is the typical investment?', a: 'Projects begin at $1,500 and monthly plans at $450 per month. Starting prices are listed on every service page, and you receive a written proposal before any work begins.' }],
+    ['qa', { q: 'Can you work on an existing store?', a: 'Yes. Much of our work is on established Shopify stores: restructuring catalogues, improving search visibility and handling day-to-day updates.' }],
+    ['qa', { q: 'Where are you based?', a: 'M Creative Studio is based in Edmonton, Alberta, and works remotely with clients across Canada and North America.' }],
+  ]),
+  cta(),
+]);
+
+/* ---------- Services overview ---------- */
+const tones = ['dust', 'ocean', 'night', 'dust', 'ocean', 'night'];
+tpl('page.services.json', [
+  hero({ tone: 'ocean', label: 'Services', heading: 'BUILD, STRUCTURE, MANAGE AND GROW YOUR STORE', text: 'Six specialist services for product businesses on Shopify, from the first build to the everyday running of the store. Engage one, or combine them where the work overlaps.' }),
+  sec('mcs-features', { show_toggles: true }, SERVICES.map((s, k) => ['feature', { short: s.name, anchor: s.slug, icon: s.slug, price: s.from, title: s.full.toUpperCase(), tagline: s.sub, text: s.lead, items: lines(s.included.slice(0, 4).map(([x]) => x)), link: P(s.slug), tone: tones[k] }])),
+  sec('mcs-columns', {}, WAYS),
+  cta('NOT SURE WHERE TO BEGIN?', 'Book a complimentary consultation. We will review your store and recommend the right starting point for your goals and budget.'),
+]);
+
+/* ---------- One page per service ---------- */
+SERVICES.forEach((s, k) => {
+  tpl(`page.${s.slug}.json`, [
+    hero({ tone: k % 2 ? 'ocean' : 'dust', label: s.full, heading: s.title.toUpperCase(), text: s.sub, btn1_link: `${P('contact')}?service=${s.slug}`, btn2_label: 'View packages', btn2_link: '#packages', crumb_parent: 'Services', crumb_parent_link: P('services'), crumb_current: s.name }),
+    sec('mcs-intro', { script: '', label: 'Our approach', heading: s.approach.toUpperCase(), lead: s.lead, body: s.problem.map((p) => `<p>${p}</p>`).join(''), btn_label: '', btn_link: '', tone: 'night', box_icon: s.slug, box_label: '', box_quote: s.title + '.' }, [
+      ['fact', { term: 'Investment', value: s.from }], ['fact', { term: 'Timeline', value: s.timeline }],
+    ]),
+    sec('mcs-boxes', { label: 'What’s included', heading: 'THE DELIVERABLES', intro: 'Every engagement includes the following. Your package determines the scope and volume.', bg: 'dust', columns: '3' }, s.included.map(([title, text]) => ['box', { icon: 'none', title: title.toUpperCase(), text, items: '', note: '', link: '' }])),
+    sec('mcs-process', { label: 'The process', heading: 'HOW WE WORK TOGETHER', intro: '', bg: 'white' }, s.process.map(([title, when, text]) => ['step', { when, title: title.toUpperCase(), text }])),
+    sec('mcs-packages', { label: 'Investment', heading: 'PACKAGES', intro: 'All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.', bg: '', btn_label: 'Inquire now', link: `${P('contact')}?service=${s.slug}` },
+      s.packages.map(([name, price, text, list, tag], i) => ['pkg', { tag: tag || ['Essential', 'Most popular', 'Comprehensive'][i], name: name.toUpperCase(), price, text, items: lines(list), highlight: !tag && i === 1, link: '' }])),
+    sec('mcs-faq', { label: 'FAQ', heading: 'COMMON QUESTIONS', intro: '', bg: 'white' }, s.faq.map(([q, a]) => ['qa', { q, a }])),
+    sec('mcs-boxes', { label: 'Explore more', heading: 'COMPLEMENTARY SERVICES', intro: '', bg: 'dust', columns: '3' }, RELATED[s.slug].map((slug) => {
+      const x = SERVICES.find((y) => y.slug === slug);
+      return ['box', { icon: x.slug, title: x.name.toUpperCase(), text: x.card, items: '', note: x.from, link: P(x.slug) }];
+    })),
+    cta('READY TO GET STARTED?', `Book a complimentary consultation to discuss your goals and whether ${s.full} is the right next step for your store.`),
+  ]);
+});
+
+/* ---------- About ---------- */
+tpl('page.about.json', [
+  hero({ tone: 'ocean', script: 'our story', label: 'About the studio', heading: 'SHOPIFY DEVELOPMENT WITH A CLEAR PURPOSE', text: 'We help product businesses build stores that make complex catalogues easy to browse, search and buy from.', btn1_label: 'Work with us' }),
+  sec('mcs-intro', { script: '', label: 'Our story', heading: 'GREAT PRODUCTS DESERVE A STORE THAT WORKS', lead: 'Too many specialist suppliers lose sales, not because their products are weaker, but because customers cannot find, compare or trust them online.', body: '<p>M Creative Studio was founded to change that. We work across the storefront, the catalogue, search structure and day-to-day Shopify operation, so every change is planned with the whole store in mind.</p><p>A full-stack development background in Shopify Liquid, HTML, CSS and JavaScript means custom sections, specification tables and product logic are built directly, without relying on apps for what the theme should do.</p>', btn_label: '', btn_link: '', tone: 'dust', box_icon: 'none', box_label: 'Our mission', box_quote: 'To make technical products easier to find, compare and buy.' }),
+  sec('mcs-services', { label: 'Our values', heading: 'WHAT WE STAND FOR', text: 'The principles behind every project, and the standard you can hold us to.', btn_label: '', btn_link: '', columns: '2' }, [
+    ['card', { icon: 'spark', title: 'STRUCTURE BEFORE AESTHETICS', text: 'Every design decision begins with how customers search, compare and buy. Beautiful work that does not perform is decoration.', price: '', link: '' }],
+    ['card', { icon: 'spark', title: 'BUILT, NOT BOLTED ON', text: 'Custom development where it improves the store, instead of another app for something the theme should handle.', price: '', link: '' }],
+    ['card', { icon: 'spark', title: 'TRANSPARENCY, ALWAYS', text: 'Clear reporting, honest timelines and straightforward advice, even when it is not what you expected to hear.', price: '', link: '' }],
+    ['card', { icon: 'spark', title: 'YOURS TO KEEP', text: 'You own your store, accounts, files and domain. Everything we create belongs to you.', price: '', link: '' }],
+  ]),
+  sec('mcs-band', { label: 'Who we serve', heading: 'BUILT FOR SPECIALIST PRODUCT BUSINESSES', text: 'Equipment distributors, specialist manufacturers, technical and industrial suppliers, and B2B sellers with large or detailed catalogues. Local service businesses are supported through our Local SEO & Website Care plan.', btn_label: '', btn_link: '' }),
+  sec('mcs-boxes', { label: 'The client experience', heading: 'WHAT TO EXPECT', intro: '', bg: 'white', columns: '3' }, [
+    ['box', { icon: 'none', title: 'A CLEAR PLAN FROM DAY ONE', text: 'A written proposal with scope, timeline and investment before any work begins. No surprises.', items: '', note: '', link: '' }],
+    ['box', { icon: 'none', title: 'EVERY CHANGE CHECKED', text: 'Updates are tested on desktop and mobile before they go live, and checked again afterwards.', items: '', note: '', link: '' }],
+    ['box', { icon: 'none', title: 'CONSISTENT COMMUNICATION', text: 'Progress updates during projects, monthly reporting on ongoing plans and replies within one business day.', items: '', note: '', link: '' }],
+  ]),
+  cta('LET’S BUILD SOMETHING EXCEPTIONAL', 'Tell us about your store and your goals. We would love to hear what you are working toward.'),
+]);
+
+/* ---------- Contact ---------- */
+tpl('page.contact.json', [
+  sec('mcs-contact', { script: 'let’s talk', heading: 'START YOUR PROJECT', text: 'Share a few details about your store and goals. The more we know, the more useful our first conversation will be.', email: 'hello@mcreativestudio.ca', services: lines([...SERVICES.map((s) => s.name), 'Not sure yet']), placeholder: 'Your platform, catalogue size, what is working, what is not, and what you need completed.', success: 'Thank you. Your inquiry has been received and we will be in touch within two business days.' }, [
+    ['step', { title: 'We review your inquiry.', text: 'Every submission is read personally, with a response within two business days.' }],
+    ['step', { title: 'Complimentary consultation.', text: 'A 30-minute video call to discuss your store, goals and questions.' }],
+    ['step', { title: 'Your written proposal.', text: 'A clear scope, timeline and investment, typically within one week.' }],
+  ]),
+]);
+
+/* ---------- Default page (any page without its own template) ---------- */
+tpl('page.json', [sec('mcs-page', {})]);
+
+console.log('Theme files:', ['sections', 'snippets', 'assets', 'templates'].map((d) => `${d} ${readdirSync(join(out, d)).length}`).join(', '));

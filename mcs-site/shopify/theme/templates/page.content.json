@@ -1,0 +1,363 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Book a consultation",
+        "btn1_link": "/pages/contact?service=content",
+        "btn2_label": "View packages",
+        "btn2_link": "#packages",
+        "tone": "dust",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "Services",
+        "crumb_parent_link": "/pages/services",
+        "crumb_current": "Content",
+        "label": "Content Creation & Scheduling",
+        "heading": "A CONTENT SYSTEM BEHIND YOUR SOCIAL PRESENCE",
+        "text": "Strategic monthly content, planned, written, designed, edited and scheduled, for businesses that need consistency without adding another internal role."
+      }
+    },
+    "intro_2": {
+      "type": "mcs-intro",
+      "settings": {
+        "script": "",
+        "label": "Our approach",
+        "heading": "FROM MONTHLY PRIORITIES TO PUBLISHED CONTENT",
+        "lead": "Every deliverable is built around your offers, audience, campaigns and priorities, then organized into a clear calendar for your review and approval.",
+        "body": "<p>Showing up consistently takes more than filling posting dates. Each piece of content needs a role, whether discovery, authority, consideration or conversion, and a production process that keeps it moving.</p><p>We turn your existing photography, footage, product information, customer questions and expertise into platform-ready content with a clear purpose, including product launches, campaigns and trade shows.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "tone": "night",
+        "box_icon": "content",
+        "box_label": "",
+        "box_quote": "A content system behind your social presence."
+      },
+      "blocks": {
+        "fact_117": {
+          "type": "fact",
+          "settings": {
+            "term": "Investment",
+            "value": "From $950 / month"
+          }
+        },
+        "fact_118": {
+          "type": "fact",
+          "settings": {
+            "term": "Timeline",
+            "value": "3-month minimum"
+          }
+        }
+      },
+      "block_order": [
+        "fact_117",
+        "fact_118"
+      ]
+    },
+    "boxes_3": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "What’s included",
+        "heading": "THE DELIVERABLES",
+        "intro": "Every engagement includes the following. Your package determines the scope and volume.",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_119": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "STRATEGY & PLANNING",
+            "text": "Monthly calendar, content pillars, topic development, campaign sequencing and publishing cadence.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_120": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "COPYWRITING",
+            "text": "Captions, hooks, carousel copy, on-screen video text and calls to action, adapted for each platform.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_121": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "DESIGN",
+            "text": "Branded static graphics, educational carousels, campaign assets and story graphics.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_122": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "SHORT-FORM VIDEO",
+            "text": "Reels and TikTok editing with on-screen text, pacing, branded formatting and platform-ready exports.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_123": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "SCHEDULING",
+            "text": "Approved content scheduled with formatted captions, checked links and a pre-publish review.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_124": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "PERFORMANCE REVIEW",
+            "text": "Monthly reporting on top content, format and topic patterns, and next-month adjustments.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_119",
+        "box_120",
+        "box_121",
+        "box_122",
+        "box_123",
+        "box_124"
+      ]
+    },
+    "process_4": {
+      "type": "mcs-process",
+      "settings": {
+        "label": "The process",
+        "heading": "HOW WE WORK TOGETHER",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "step_125": {
+          "type": "step",
+          "settings": {
+            "when": "Start of month",
+            "title": "PRIORITIES",
+            "text": "We confirm campaigns, offers, key dates, source material and platform requirements."
+          }
+        },
+        "step_126": {
+          "type": "step",
+          "settings": {
+            "when": "Weeks 1 to 2",
+            "title": "PRODUCTION",
+            "text": "The calendar, copy, graphics and video edits are produced."
+          }
+        },
+        "step_127": {
+          "type": "step",
+          "settings": {
+            "when": "Week 3",
+            "title": "APPROVAL",
+            "text": "You review the complete calendar, with revisions included in scope."
+          }
+        },
+        "step_128": {
+          "type": "step",
+          "settings": {
+            "when": "Ongoing",
+            "title": "SCHEDULE & REVIEW",
+            "text": "Approved content is scheduled and performance shapes the next cycle."
+          }
+        }
+      },
+      "block_order": [
+        "step_125",
+        "step_126",
+        "step_127",
+        "step_128"
+      ]
+    },
+    "packages_5": {
+      "type": "mcs-packages",
+      "settings": {
+        "label": "Investment",
+        "heading": "PACKAGES",
+        "intro": "All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.",
+        "bg": "",
+        "btn_label": "Inquire now",
+        "link": "/pages/contact?service=content"
+      },
+      "blocks": {
+        "pkg_129": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Essential",
+            "name": "CONTENT FOUNDATION",
+            "price": "From $950 / month",
+            "text": "A consistent, professionally managed baseline.",
+            "items": "12 core posts per month\nUp to 4 short-form video edits\nUp to 8 static or carousel posts\nUp to 2 platforms\n2 story sets per month\nStrategy, scheduling and reporting",
+            "highlight": false,
+            "link": ""
+          }
+        },
+        "pkg_130": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Most popular",
+            "name": "CONTENT GROWTH",
+            "price": "From $1,800 / month",
+            "text": "For brands publishing around ongoing campaigns, offers and launches.",
+            "items": "20 core posts per month\nUp to 6 short-form video edits\nUp to 14 static or carousel posts\nUp to 3 platforms\n4 story sets per month\nCampaign content sequencing",
+            "highlight": true,
+            "link": ""
+          }
+        },
+        "pkg_131": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Comprehensive",
+            "name": "CONTENT ENGINE",
+            "price": "From $2,800 / month",
+            "text": "A high-output, multi-channel content operation.",
+            "items": "30 core posts per month\nUp to 10 short-form video edits\nUp to 20 static or carousel posts\nUp to 4 platforms\n8 story sets per month\n1 long-form blog article per month",
+            "highlight": false,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "pkg_129",
+        "pkg_130",
+        "pkg_131"
+      ]
+    },
+    "faq_6": {
+      "type": "mcs-faq",
+      "settings": {
+        "label": "FAQ",
+        "heading": "COMMON QUESTIONS",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "qa_132": {
+          "type": "qa",
+          "settings": {
+            "q": "Do you reply to comments and messages?",
+            "a": "No. Community management stays with your team, which keeps the engagement voice close to your business while we run the content operation."
+          }
+        },
+        "qa_133": {
+          "type": "qa",
+          "settings": {
+            "q": "Do you film content?",
+            "a": "We work from your existing photography and footage, or footage you record to our brief. Additional filming and production are quoted separately."
+          }
+        },
+        "qa_134": {
+          "type": "qa",
+          "settings": {
+            "q": "Does each platform get its own posts?",
+            "a": "Core posts are produced once and adapted for each included platform, so platform coverage does not multiply the number of original assets."
+          }
+        },
+        "qa_135": {
+          "type": "qa",
+          "settings": {
+            "q": "What do you need from us?",
+            "a": "Accurate business and campaign information, usable photography or footage, and one decision-maker who can approve content on schedule."
+          }
+        }
+      },
+      "block_order": [
+        "qa_132",
+        "qa_133",
+        "qa_134",
+        "qa_135"
+      ]
+    },
+    "boxes_7": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "Explore more",
+        "heading": "COMPLEMENTARY SERVICES",
+        "intro": "",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_136": {
+          "type": "box",
+          "settings": {
+            "icon": "seo-geo",
+            "title": "SEO & GEO",
+            "text": "Technical SEO, on-page optimization, ecommerce search and content for Google and AI-assisted search.",
+            "items": "",
+            "note": "From $900 / month",
+            "link": "/pages/seo-geo-search-visibility"
+          }
+        },
+        "box_137": {
+          "type": "box",
+          "settings": {
+            "icon": "store-management",
+            "title": "STORE MANAGEMENT",
+            "text": "Retained Shopify support for products, merchandising, promotions, storefront changes and QA.",
+            "items": "",
+            "note": "From $450 / month",
+            "link": "/pages/shopify-store-management"
+          }
+        },
+        "box_138": {
+          "type": "box",
+          "settings": {
+            "icon": "local-seo",
+            "title": "LOCAL SEO",
+            "text": "Website care, local SEO, AI search readiness and Google Business Profile management in one plan.",
+            "items": "",
+            "note": "From $750 / month",
+            "link": "/pages/local-seo-website-care"
+          }
+        }
+      },
+      "block_order": [
+        "box_136",
+        "box_137",
+        "box_138"
+      ]
+    },
+    "band_8": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "READY TO GET STARTED?",
+        "text": "Book a complimentary consultation to discuss your goals and whether Content Creation & Scheduling is the right next step for your store.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "intro_2",
+    "boxes_3",
+    "process_4",
+    "packages_5",
+    "faq_6",
+    "boxes_7",
+    "band_8"
+  ]
+}

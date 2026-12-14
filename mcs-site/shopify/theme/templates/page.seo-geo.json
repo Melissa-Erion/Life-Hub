@@ -1,0 +1,363 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Book a consultation",
+        "btn1_link": "/pages/contact?service=seo-geo",
+        "btn2_label": "View packages",
+        "btn2_link": "#packages",
+        "tone": "dust",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "Services",
+        "crumb_parent_link": "/pages/services",
+        "crumb_current": "SEO & GEO",
+        "label": "SEO & GEO Search Visibility",
+        "heading": "SEARCH VISIBILITY ACROSS GOOGLE AND AI SEARCH",
+        "text": "Technical SEO, ecommerce search architecture, structured data and search-focused content for businesses competing in Google and AI-assisted discovery."
+      }
+    },
+    "intro_2": {
+      "type": "mcs-intro",
+      "settings": {
+        "script": "",
+        "label": "Our approach",
+        "heading": "FOCUS ON WHAT CAN BE CONTROLLED",
+        "lead": "Search visibility depends on technical structure, page relevance and the quality of your information. We focus on the parts that can be controlled: crawlability, indexation, page targeting, internal linking and genuinely useful content.",
+        "body": "<p>Keywords alone are not enough when pages compete with each other, important URLs sit deep in the site, product data is incomplete or search engines cannot tell what a page is for.</p><p>We treat GEO, visibility in AI-assisted search, as an extension of strong SEO and clear source information, not a separate set of unproven tactics. Rankings, traffic and AI citations can never be guaranteed, and we will never promise them.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "tone": "night",
+        "box_icon": "seo-geo",
+        "box_label": "",
+        "box_quote": "Search visibility across Google and AI search."
+      },
+      "blocks": {
+        "fact_73": {
+          "type": "fact",
+          "settings": {
+            "term": "Investment",
+            "value": "From $900 / month"
+          }
+        },
+        "fact_74": {
+          "type": "fact",
+          "settings": {
+            "term": "Timeline",
+            "value": "4 to 6 month minimum recommended"
+          }
+        }
+      },
+      "block_order": [
+        "fact_73",
+        "fact_74"
+      ]
+    },
+    "boxes_3": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "What’s included",
+        "heading": "THE DELIVERABLES",
+        "intro": "Every engagement includes the following. Your package determines the scope and volume.",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_75": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "TECHNICAL SEO",
+            "text": "Crawl and indexation review, canonicals, redirects, sitemaps, robots directives and Search Console diagnostics.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_76": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "KEYWORD & INTENT MAPPING",
+            "text": "Keyword research, commercial intent, page-to-query mapping and competitive search gaps.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_77": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "ON-PAGE OPTIMIZATION",
+            "text": "Titles, meta descriptions, headings, page copy, internal linking and image alt text.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_78": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "ECOMMERCE SEO",
+            "text": "Collection and product-page optimization, taxonomy, variant and canonical strategy, structured product data.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_79": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "SEARCH CONTENT",
+            "text": "Buying guides, comparisons, service and location pages, technical resources and FAQ content.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_80": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "GEO READINESS",
+            "text": "Entity and brand clarity, specific factual content, structured data and complete information.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_75",
+        "box_76",
+        "box_77",
+        "box_78",
+        "box_79",
+        "box_80"
+      ]
+    },
+    "process_4": {
+      "type": "mcs-process",
+      "settings": {
+        "label": "The process",
+        "heading": "HOW WE WORK TOGETHER",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "step_81": {
+          "type": "step",
+          "settings": {
+            "when": "Month 1",
+            "title": "AUDIT",
+            "text": "We review technical health, current visibility, priority pages and competitors."
+          }
+        },
+        "step_82": {
+          "type": "step",
+          "settings": {
+            "when": "Month 1",
+            "title": "PRIORITIZE",
+            "text": "Technical, page-level and content work is sequenced by business relevance."
+          }
+        },
+        "step_83": {
+          "type": "step",
+          "settings": {
+            "when": "Monthly",
+            "title": "IMPLEMENT",
+            "text": "We make approved technical, on-page and content changes."
+          }
+        },
+        "step_84": {
+          "type": "step",
+          "settings": {
+            "when": "Monthly",
+            "title": "MEASURE",
+            "text": "Search data is reviewed and the next cycle of work adjusted."
+          }
+        }
+      },
+      "block_order": [
+        "step_81",
+        "step_82",
+        "step_83",
+        "step_84"
+      ]
+    },
+    "packages_5": {
+      "type": "mcs-packages",
+      "settings": {
+        "label": "Investment",
+        "heading": "PACKAGES",
+        "intro": "All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.",
+        "bg": "",
+        "btn_label": "Inquire now",
+        "link": "/pages/contact?service=seo-geo"
+      },
+      "blocks": {
+        "pkg_85": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Essential",
+            "name": "SEARCH FOUNDATION",
+            "price": "From $900 / month",
+            "text": "For smaller sites that need disciplined technical and on-page SEO.",
+            "items": "Initial search and technical audit\nUp to 5 priority pages per month\nKeyword and intent mapping\nOn-page optimization\nInternal linking\n1 substantial search asset per month",
+            "highlight": false,
+            "link": ""
+          }
+        },
+        "pkg_86": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Most popular",
+            "name": "SEARCH GROWTH",
+            "price": "From $1,600 / month",
+            "text": "For established businesses competing across more categories, services or products.",
+            "items": "Up to 10 priority pages per month\nTechnical SEO implementation\n2 substantial search assets per month\nEcommerce SEO where applicable\nStructured data\nMonthly performance analysis",
+            "highlight": true,
+            "link": ""
+          }
+        },
+        "pkg_87": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Comprehensive",
+            "name": "ECOMMERCE SEARCH AUTHORITY",
+            "price": "From $2,800 / month",
+            "text": "For larger ecommerce stores and competitive catalogues.",
+            "items": "Up to 20 priority URLs per month\nAdvanced collection and product SEO\n3 substantial search assets per month\nCatalogue and taxonomy search analysis\nStructured product-data optimization\nOngoing technical monitoring",
+            "highlight": false,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "pkg_85",
+        "pkg_86",
+        "pkg_87"
+      ]
+    },
+    "faq_6": {
+      "type": "mcs-faq",
+      "settings": {
+        "label": "FAQ",
+        "heading": "COMMON QUESTIONS",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "qa_88": {
+          "type": "qa",
+          "settings": {
+            "q": "How long before we see results?",
+            "a": "Search work compounds over time, which is why we recommend a minimum of four to six months. Rankings, traffic and AI citations cannot be guaranteed."
+          }
+        },
+        "qa_89": {
+          "type": "qa",
+          "settings": {
+            "q": "What is GEO?",
+            "a": "Generative engine optimization: making your business clear, specific and well-structured so AI-assisted search tools can understand and reference it. It builds on strong SEO rather than replacing it."
+          }
+        },
+        "qa_90": {
+          "type": "qa",
+          "settings": {
+            "q": "Do you rewrite product descriptions?",
+            "a": "Monthly plans cover ongoing work on priority pages. A one-time rewrite of an imported catalogue is available as the fixed-price Catalogue SEO Project."
+          }
+        },
+        "qa_91": {
+          "type": "qa",
+          "settings": {
+            "q": "Will I see what was done each month?",
+            "a": "Yes. Each month includes a summary of completed work and the search data behind the next priorities."
+          }
+        }
+      },
+      "block_order": [
+        "qa_88",
+        "qa_89",
+        "qa_90",
+        "qa_91"
+      ]
+    },
+    "boxes_7": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "Explore more",
+        "heading": "COMPLEMENTARY SERVICES",
+        "intro": "",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_92": {
+          "type": "box",
+          "settings": {
+            "icon": "catalogue",
+            "title": "CATALOGUE DEVELOPMENT",
+            "text": "Taxonomy, product data and metafield architecture for large, technical or supplier-driven catalogues.",
+            "items": "",
+            "note": "From $1,500",
+            "link": "/pages/ecommerce-catalog-development-product-data-systems"
+          }
+        },
+        "box_93": {
+          "type": "box",
+          "settings": {
+            "icon": "content",
+            "title": "CONTENT",
+            "text": "Monthly planning, copywriting, design, short-form video editing and scheduling across your channels.",
+            "items": "",
+            "note": "From $950 / month",
+            "link": "/pages/social-media-management"
+          }
+        },
+        "box_94": {
+          "type": "box",
+          "settings": {
+            "icon": "local-seo",
+            "title": "LOCAL SEO",
+            "text": "Website care, local SEO, AI search readiness and Google Business Profile management in one plan.",
+            "items": "",
+            "note": "From $750 / month",
+            "link": "/pages/local-seo-website-care"
+          }
+        }
+      },
+      "block_order": [
+        "box_92",
+        "box_93",
+        "box_94"
+      ]
+    },
+    "band_8": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "READY TO GET STARTED?",
+        "text": "Book a complimentary consultation to discuss your goals and whether SEO & GEO Search Visibility is the right next step for your store.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "intro_2",
+    "boxes_3",
+    "process_4",
+    "packages_5",
+    "faq_6",
+    "boxes_7",
+    "band_8"
+  ]
+}

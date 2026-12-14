@@ -1,0 +1,176 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "our story",
+        "btn1_label": "Work with us",
+        "btn1_link": "/pages/contact",
+        "btn2_label": "",
+        "btn2_link": "",
+        "tone": "ocean",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "",
+        "crumb_parent_link": "",
+        "crumb_current": "",
+        "label": "About the studio",
+        "heading": "SHOPIFY DEVELOPMENT WITH A CLEAR PURPOSE",
+        "text": "We help product businesses build stores that make complex catalogues easy to browse, search and buy from."
+      }
+    },
+    "intro_2": {
+      "type": "mcs-intro",
+      "settings": {
+        "script": "",
+        "label": "Our story",
+        "heading": "GREAT PRODUCTS DESERVE A STORE THAT WORKS",
+        "lead": "Too many specialist suppliers lose sales, not because their products are weaker, but because customers cannot find, compare or trust them online.",
+        "body": "<p>M Creative Studio was founded to change that. We work across the storefront, the catalogue, search structure and day-to-day Shopify operation, so every change is planned with the whole store in mind.</p><p>A full-stack development background in Shopify Liquid, HTML, CSS and JavaScript means custom sections, specification tables and product logic are built directly, without relying on apps for what the theme should do.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "tone": "dust",
+        "box_icon": "none",
+        "box_label": "Our mission",
+        "box_quote": "To make technical products easier to find, compare and buy."
+      }
+    },
+    "services_3": {
+      "type": "mcs-services",
+      "settings": {
+        "label": "Our values",
+        "heading": "WHAT WE STAND FOR",
+        "text": "The principles behind every project, and the standard you can hold us to.",
+        "btn_label": "",
+        "btn_link": "",
+        "columns": "2"
+      },
+      "blocks": {
+        "card_160": {
+          "type": "card",
+          "settings": {
+            "icon": "spark",
+            "title": "STRUCTURE BEFORE AESTHETICS",
+            "text": "Every design decision begins with how customers search, compare and buy. Beautiful work that does not perform is decoration.",
+            "price": "",
+            "link": ""
+          }
+        },
+        "card_161": {
+          "type": "card",
+          "settings": {
+            "icon": "spark",
+            "title": "BUILT, NOT BOLTED ON",
+            "text": "Custom development where it improves the store, instead of another app for something the theme should handle.",
+            "price": "",
+            "link": ""
+          }
+        },
+        "card_162": {
+          "type": "card",
+          "settings": {
+            "icon": "spark",
+            "title": "TRANSPARENCY, ALWAYS",
+            "text": "Clear reporting, honest timelines and straightforward advice, even when it is not what you expected to hear.",
+            "price": "",
+            "link": ""
+          }
+        },
+        "card_163": {
+          "type": "card",
+          "settings": {
+            "icon": "spark",
+            "title": "YOURS TO KEEP",
+            "text": "You own your store, accounts, files and domain. Everything we create belongs to you.",
+            "price": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_160",
+        "card_161",
+        "card_162",
+        "card_163"
+      ]
+    },
+    "band_4": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Who we serve",
+        "heading": "BUILT FOR SPECIALIST PRODUCT BUSINESSES",
+        "text": "Equipment distributors, specialist manufacturers, technical and industrial suppliers, and B2B sellers with large or detailed catalogues. Local service businesses are supported through our Local SEO & Website Care plan.",
+        "btn_label": "",
+        "btn_link": ""
+      }
+    },
+    "boxes_5": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "The client experience",
+        "heading": "WHAT TO EXPECT",
+        "intro": "",
+        "bg": "white",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_164": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "A CLEAR PLAN FROM DAY ONE",
+            "text": "A written proposal with scope, timeline and investment before any work begins. No surprises.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_165": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "EVERY CHANGE CHECKED",
+            "text": "Updates are tested on desktop and mobile before they go live, and checked again afterwards.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_166": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "CONSISTENT COMMUNICATION",
+            "text": "Progress updates during projects, monthly reporting on ongoing plans and replies within one business day.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_164",
+        "box_165",
+        "box_166"
+      ]
+    },
+    "band_6": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "LET’S BUILD SOMETHING EXCEPTIONAL",
+        "text": "Tell us about your store and your goals. We would love to hear what you are working toward.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "intro_2",
+    "services_3",
+    "band_4",
+    "boxes_5",
+    "band_6"
+  ]
+}

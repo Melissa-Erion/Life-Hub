@@ -1,0 +1,143 @@
+{%- liquid
+  assign s = section.settings
+  assign current = s.crumb_current
+  if current == blank and page
+    assign current = page.title
+  endif
+-%}
+<section class="hero mcs-anim"><div class="hero-in">
+  {% render 'mcs-photo', image: s.image, tone: s.tone, class: 'hero-ph' %}
+  <div class="hero-pn"><div class="hero-box">
+    {%- if s.show_crumbs -%}{% render 'mcs-crumbs', parent_label: s.crumb_parent, parent_link: s.crumb_parent_link, current: current %}{%- endif -%}
+    {%- if s.script != blank -%}<p class="script">{{ s.script }}</p>{%- endif -%}
+    {%- if s.label != blank -%}<p class="lbl">{{ s.label }}</p>{%- endif -%}
+    <h1>{{ s.heading }}</h1>
+    {%- if s.text != blank -%}<p class="sub">{{ s.text }}</p>{%- endif -%}
+    <div class="btns">
+      {% render 'mcs-btn', label: s.btn1_label, link: s.btn1_link, style: 'outline-light' %}
+      {%- if s.btn2_label != blank -%}<a class="link-light" href="{{ s.btn2_link }}">{{ s.btn2_label }}</a>{%- endif -%}
+    </div>
+  </div></div>
+  {%- if s.side != blank -%}<p class="vert" aria-hidden="true">{{ s.side }}</p>{%- endif -%}
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS split hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "script",
+      "label": "Script word",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": "Shopify & ecommerce studio"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "YOUR HEADING"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn1_label",
+      "label": "Button",
+      "default": "Book a consultation"
+    },
+    {
+      "type": "text",
+      "id": "btn1_link",
+      "label": "Button link",
+      "default": "/pages/contact",
+      "info": "A path such as /pages/contact, or a full web address."
+    },
+    {
+      "type": "text",
+      "id": "btn2_label",
+      "label": "Text link",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn2_link",
+      "label": "Text link address",
+      "default": "",
+      "info": "A path such as /pages/contact, or a full web address."
+    },
+    {
+      "type": "select",
+      "id": "tone",
+      "label": "Photo panel colour",
+      "options": [
+        {
+          "value": "dust",
+          "label": "Soft grey"
+        },
+        {
+          "value": "ocean",
+          "label": "Milky blue"
+        },
+        {
+          "value": "night",
+          "label": "Charcoal"
+        }
+      ],
+      "default": "dust"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Photo (optional)",
+      "info": "Leave empty to use the soft shadow panel."
+    },
+    {
+      "type": "text",
+      "id": "side",
+      "label": "Vertical side text",
+      "default": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_crumbs",
+      "label": "Show breadcrumbs",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "crumb_parent",
+      "label": "Breadcrumb parent",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "crumb_parent_link",
+      "label": "Breadcrumb parent link",
+      "default": "",
+      "info": "A path such as /pages/contact, or a full web address."
+    },
+    {
+      "type": "text",
+      "id": "crumb_current",
+      "label": "Breadcrumb current page",
+      "default": "",
+      "info": "Leave empty to use the page title."
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS split hero"
+    }
+  ]
+}
+{% endschema %}

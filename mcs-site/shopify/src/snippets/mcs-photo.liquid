@@ -1,0 +1,4 @@
+{%- comment -%} Atmospheric panel, or a real photo when one is chosen. Params: image, tone, class {%- endcomment -%}
+<div class="photo {{ tone }} {{ class }}{% if image %} has-img{% endif %}" aria-hidden="true">
+  {%- if image -%}{{ image | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 900px) 50vw, 100vw', widths: '600, 900, 1200, 1600', alt: '' }}{%- endif -%}
+</div>

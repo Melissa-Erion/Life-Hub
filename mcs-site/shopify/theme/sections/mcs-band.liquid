@@ -1,0 +1,51 @@
+{%- assign s = section.settings -%}
+<section class="band grey"><div class="wrap band-in">
+  {%- if s.label != blank -%}<p class="lbl">{{ s.label }}</p>{%- endif -%}
+  <h2>{{ s.heading }}</h2>
+  {%- if s.text != blank -%}<p>{{ s.text }}</p>{%- endif -%}
+  {% render 'mcs-btn', label: s.btn_label, link: s.btn_link, style: 'outline-light' %}
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS band",
+  "settings": [
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": "Let’s begin"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "READY TO GET STARTED?"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Button",
+      "default": "Book a consultation"
+    },
+    {
+      "type": "text",
+      "id": "btn_link",
+      "label": "Button link",
+      "default": "/pages/contact",
+      "info": "A path such as /pages/contact, or a full web address."
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS band"
+    }
+  ]
+}
+{% endschema %}

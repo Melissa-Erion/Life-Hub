@@ -1,0 +1,363 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Book a consultation",
+        "btn1_link": "/pages/contact?service=catalogue",
+        "btn2_label": "View packages",
+        "btn2_link": "#packages",
+        "tone": "ocean",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "Services",
+        "crumb_parent_link": "/pages/services",
+        "crumb_current": "Catalogue Development",
+        "label": "Ecommerce Catalogue Development",
+        "heading": "PRODUCT DATA THAT HOLDS UP AS YOUR CATALOGUE GROWS",
+        "text": "Taxonomy, collections, attributes and metafields for complex Shopify stores, so browsing, filtering, feeds and search all work from the same clean structure."
+      }
+    },
+    "intro_2": {
+      "type": "mcs-intro",
+      "settings": {
+        "script": "",
+        "label": "Our approach",
+        "heading": "STRUCTURE BEHIND EVERY STOREFRONT",
+        "lead": "Product data shapes far more than the product page. Categories, identifiers and specifications feed your collections, filters, onsite search, Google Merchant Center and organic visibility.",
+        "body": "<p>Catalogues drift. Supplier files arrive in different formats, product types multiply, and manual exceptions pile up until filters break and customers cannot find what is in stock.</p><p>We audit the existing structure, define clear product-data rules and implement the changes in Shopify or through structured import files, then document the standards so every future product follows them.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "tone": "night",
+        "box_icon": "catalogue",
+        "box_label": "",
+        "box_quote": "Product data that holds up as your catalogue grows."
+      },
+      "blocks": {
+        "fact_51": {
+          "type": "fact",
+          "settings": {
+            "term": "Investment",
+            "value": "From $1,500"
+          }
+        },
+        "fact_52": {
+          "type": "fact",
+          "settings": {
+            "term": "Timeline",
+            "value": "2 to 12+ weeks"
+          }
+        }
+      },
+      "block_order": [
+        "fact_51",
+        "fact_52"
+      ]
+    },
+    "boxes_3": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "What’s included",
+        "heading": "THE DELIVERABLES",
+        "intro": "Every engagement includes the following. Your package determines the scope and volume.",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_53": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "CATALOGUE AUDIT",
+            "text": "Duplicate and conflicting records, missing attributes, variant inconsistencies and gaps that affect search and merchandising.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_54": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "PRODUCT DATA ARCHITECTURE",
+            "text": "Naming conventions, SKU rules, vendor normalization, product-type standards and metafield structure.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_55": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "TAXONOMY & COLLECTIONS",
+            "text": "Category hierarchy, collection architecture, product mapping, filter requirements and navigation logic.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_56": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "PRODUCT SPECIFICATIONS",
+            "text": "Technical specifications, features, applications and compatibility, structured consistently across products.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_57": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "SEARCH & FEED READINESS",
+            "text": "Structured attributes and complete information, ready for merchant feeds and organic search.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_58": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "CATALOGUE OPERATIONS",
+            "text": "Supplier intake standards, onboarding rules, bulk import preparation and documentation for future additions.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_53",
+        "box_54",
+        "box_55",
+        "box_56",
+        "box_57",
+        "box_58"
+      ]
+    },
+    "process_4": {
+      "type": "mcs-process",
+      "settings": {
+        "label": "The process",
+        "heading": "HOW WE WORK TOGETHER",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "step_59": {
+          "type": "step",
+          "settings": {
+            "when": "First step",
+            "title": "AUDIT",
+            "text": "We review the store, supplier files and existing product structure."
+          }
+        },
+        "step_60": {
+          "type": "step",
+          "settings": {
+            "when": "Standards",
+            "title": "DEFINE",
+            "text": "Taxonomy, field standards, naming rules and product relationships are agreed."
+          }
+        },
+        "step_61": {
+          "type": "step",
+          "settings": {
+            "when": "Build phase",
+            "title": "IMPLEMENT",
+            "text": "Product information is normalized, restructured and implemented."
+          }
+        },
+        "step_62": {
+          "type": "step",
+          "settings": {
+            "when": "Final step",
+            "title": "QA",
+            "text": "We check consistency, resolve exceptions and document your ongoing standards."
+          }
+        }
+      },
+      "block_order": [
+        "step_59",
+        "step_60",
+        "step_61",
+        "step_62"
+      ]
+    },
+    "packages_5": {
+      "type": "mcs-packages",
+      "settings": {
+        "label": "Investment",
+        "heading": "PACKAGES",
+        "intro": "All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.",
+        "bg": "",
+        "btn_label": "Inquire now",
+        "link": "/pages/contact?service=catalogue"
+      },
+      "blocks": {
+        "pkg_63": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Essential",
+            "name": "CATALOGUE FOUNDATION",
+            "price": "From $1,500",
+            "text": "For smaller catalogues or clearly defined cleanup projects.",
+            "items": "Up to 50 standard products\nTaxonomy and naming cleanup\nProduct data standardization\nProduct type, vendor and tag standards\nCollection mapping\nFinal QA\nTypically 2 to 4 weeks",
+            "highlight": false,
+            "link": ""
+          }
+        },
+        "pkg_64": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Most popular",
+            "name": "CATALOGUE GROWTH",
+            "price": "From $3,500",
+            "text": "For established stores with larger catalogues and inconsistent source data.",
+            "items": "51 to 250 standard products\nTaxonomy architecture\nProduct-family mapping\nMetafield framework\nSupplier data normalization\nCollection and navigation structure\nTypically 4 to 7 weeks",
+            "highlight": true,
+            "link": ""
+          }
+        },
+        "pkg_65": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Comprehensive",
+            "name": "LARGE & COMPLEX",
+            "price": "Custom scope",
+            "text": "For high-SKU, multi-supplier or technically complex catalogues.",
+            "items": "Large-scale reconciliation\nAdvanced hierarchy\nComplex variants and metafields\nSupplier intake standards\nBulk import architecture\nImplementation documentation\nTypically 6 to 12+ weeks",
+            "highlight": false,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "pkg_63",
+        "pkg_64",
+        "pkg_65"
+      ]
+    },
+    "faq_6": {
+      "type": "mcs-faq",
+      "settings": {
+        "label": "FAQ",
+        "heading": "COMMON QUESTIONS",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "qa_66": {
+          "type": "qa",
+          "settings": {
+            "q": "Do you rewrite product titles and descriptions?",
+            "a": "That is a separate fixed-price package, the Catalogue SEO Project. When a catalogue needs both, the structure work comes first and the two are quoted together."
+          }
+        },
+        "qa_67": {
+          "type": "qa",
+          "settings": {
+            "q": "Can you work from our supplier spreadsheets?",
+            "a": "Yes. Supplier files are normalized into a consistent structure, and we set intake standards so new supplier data arrives in a usable format."
+          }
+        },
+        "qa_68": {
+          "type": "qa",
+          "settings": {
+            "q": "Will the changes affect our live store?",
+            "a": "Work is planned to avoid disruption. Larger changes are prepared through import files and checked before they go live."
+          }
+        },
+        "qa_69": {
+          "type": "qa",
+          "settings": {
+            "q": "Is this only for Shopify?",
+            "a": "The work is implemented in Shopify. If you are moving from another platform, it pairs naturally with a Shopify build or migration."
+          }
+        }
+      },
+      "block_order": [
+        "qa_66",
+        "qa_67",
+        "qa_68",
+        "qa_69"
+      ]
+    },
+    "boxes_7": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "Explore more",
+        "heading": "COMPLEMENTARY SERVICES",
+        "intro": "",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_70": {
+          "type": "box",
+          "settings": {
+            "icon": "shopify-development",
+            "title": "SHOPIFY DEVELOPMENT",
+            "text": "Custom Shopify storefronts, from architecture and theme development to catalogue setup and launch.",
+            "items": "",
+            "note": "From $3,500",
+            "link": "/pages/shopify-store-design-development"
+          }
+        },
+        "box_71": {
+          "type": "box",
+          "settings": {
+            "icon": "seo-geo",
+            "title": "SEO & GEO",
+            "text": "Technical SEO, on-page optimization, ecommerce search and content for Google and AI-assisted search.",
+            "items": "",
+            "note": "From $900 / month",
+            "link": "/pages/seo-geo-search-visibility"
+          }
+        },
+        "box_72": {
+          "type": "box",
+          "settings": {
+            "icon": "store-management",
+            "title": "STORE MANAGEMENT",
+            "text": "Retained Shopify support for products, merchandising, promotions, storefront changes and QA.",
+            "items": "",
+            "note": "From $450 / month",
+            "link": "/pages/shopify-store-management"
+          }
+        }
+      },
+      "block_order": [
+        "box_70",
+        "box_71",
+        "box_72"
+      ]
+    },
+    "band_8": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "READY TO GET STARTED?",
+        "text": "Book a complimentary consultation to discuss your goals and whether Ecommerce Catalogue Development is the right next step for your store.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "intro_2",
+    "boxes_3",
+    "process_4",
+    "packages_5",
+    "faq_6",
+    "boxes_7",
+    "band_8"
+  ]
+}

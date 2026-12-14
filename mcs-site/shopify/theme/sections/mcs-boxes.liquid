@@ -1,0 +1,177 @@
+{%- assign s = section.settings -%}
+<section class="sec {{ s.bg }}"><div class="wrap">
+  <div class="head center">
+    {%- if section.settings.label != blank -%}<p class="lbl">{{ section.settings.label }}</p>{%- endif -%}
+    <h2>{{ section.settings.heading }}</h2>
+    {%- if section.settings.intro != blank -%}<p class="intro">{{ section.settings.intro }}</p>{%- endif -%}
+  </div>
+  <div class="grid{{ s.columns }}">
+    {%- for b in section.blocks -%}{%- assign bs = b.settings -%}
+      {%- if bs.link != blank -%}<a class="bx mlink" href="{{ bs.link }}" {{ b.shopify_attributes }}>{%- else -%}<div class="bx" {{ b.shopify_attributes }}>{%- endif -%}
+      {%- if bs.icon != 'none' -%}{% render 'mcs-icon', name: bs.icon %}{%- endif -%}
+      <h3>{{ bs.title }}</h3>
+      {%- if bs.text != blank -%}<p>{{ bs.text }}</p>{%- endif -%}
+      {%- if bs.items != blank -%}<ul class="dash">{% assign lines = bs.items | newline_to_br | split: '<br />' %}{% for l in lines %}{% assign x = l | strip %}{% if x != blank %}<li>{{ x }}</li>{% endif %}{% endfor %}</ul>{%- endif -%}
+      {%- if bs.note != blank -%}{% if bs.link != blank %}<em>{{ bs.note }}</em>{% else %}<p class="lbl ink">{{ bs.note }}</p>{% endif %}{%- endif -%}
+      {%- if bs.link != blank -%}</a>{%- else -%}</div>{%- endif -%}
+    {%- endfor -%}
+  </div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS boxes",
+  "settings": [
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": "What’s included"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "THE DELIVERABLES"
+    },
+    {
+      "type": "textarea",
+      "id": "intro",
+      "label": "Introduction",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "bg",
+      "label": "Background",
+      "options": [
+        {
+          "value": "",
+          "label": "Grey-white"
+        },
+        {
+          "value": "white",
+          "label": "White"
+        },
+        {
+          "value": "dust",
+          "label": "Soft grey"
+        }
+      ],
+      "default": "dust"
+    },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Columns",
+      "options": [
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ],
+      "default": "3"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "box",
+      "name": "Box",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "shopify-development",
+              "label": "Shopify bag"
+            },
+            {
+              "value": "catalogue",
+              "label": "Catalogue"
+            },
+            {
+              "value": "seo-geo",
+              "label": "Search"
+            },
+            {
+              "value": "store-management",
+              "label": "Storefront"
+            },
+            {
+              "value": "content",
+              "label": "Camera"
+            },
+            {
+              "value": "local-seo",
+              "label": "Map pin"
+            },
+            {
+              "value": "mail",
+              "label": "Mail"
+            },
+            {
+              "value": "doc",
+              "label": "Document"
+            },
+            {
+              "value": "chat",
+              "label": "Chat"
+            },
+            {
+              "value": "spark",
+              "label": "Spark"
+            },
+            {
+              "value": "none",
+              "label": "No icon"
+            }
+          ],
+          "default": "none"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "TITLE"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": ""
+        },
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "List, one per line",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "Note or price",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "Link (optional)",
+          "default": "",
+          "info": "A path such as /pages/contact, or a full web address."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS boxes"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,66 @@
+{%- assign s = section.settings -%}
+<section class="sec"><div class="wrap thought">
+  <div class="thought-box">
+    <h2>{{ s.heading }}</h2>
+    <ul class="dash">{% assign lines = s.items | newline_to_br | split: '<br />' %}{% for l in lines %}{% assign x = l | strip %}{% if x != blank %}<li>{{ x }}</li>{% endif %}{% endfor %}</ul>
+    {%- if s.note != blank -%}<p class="lbl ink">{{ s.note }}</p>{%- endif -%}
+  </div>
+  {% render 'mcs-photo', image: s.image, tone: s.tone, class: 'thought-ph' %}
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS checklist",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "IF YOU’VE EVER THOUGHT…"
+    },
+    {
+      "type": "textarea",
+      "id": "items",
+      "label": "Items, one per line",
+      "default": "First thought\nSecond thought"
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "tone",
+      "label": "Panel colour",
+      "options": [
+        {
+          "value": "dust",
+          "label": "Soft grey"
+        },
+        {
+          "value": "ocean",
+          "label": "Milky blue"
+        },
+        {
+          "value": "night",
+          "label": "Charcoal"
+        }
+      ],
+      "default": "dust"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Photo (optional)",
+      "info": "Leave empty to use the soft shadow panel."
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS checklist"
+    }
+  ]
+}
+{% endschema %}

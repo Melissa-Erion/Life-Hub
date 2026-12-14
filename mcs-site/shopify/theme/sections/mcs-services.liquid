@@ -1,0 +1,161 @@
+{%- assign s = section.settings -%}
+<section class="services-sec"><div class="wrap svc-in">
+  <div class="svc-pn"><div class="svc-frame">
+    {%- if s.label != blank -%}<p class="lbl">{{ s.label }}</p>{%- endif -%}
+    <h2>{{ s.heading }}</h2>
+    {%- if s.text != blank -%}<p>{{ s.text }}</p>{%- endif -%}
+    {% render 'mcs-btn', label: s.btn_label, link: s.btn_link, style: 'outline-light' %}
+  </div></div>
+  <div class="svc-grid{% if s.columns == '2' %} two{% endif %}">
+    {%- for b in section.blocks -%}{%- assign bs = b.settings -%}
+      {%- if bs.link != blank -%}<a class="svc" href="{{ bs.link }}" {{ b.shopify_attributes }}>{%- else -%}<div class="svc" {{ b.shopify_attributes }}>{%- endif -%}
+      {%- if bs.icon != 'none' -%}{% render 'mcs-icon', name: bs.icon %}{%- endif -%}<h3>{{ bs.title }}</h3><p>{{ bs.text }}</p>{%- if bs.price != blank -%}<span>{{ bs.price }}</span>{%- endif -%}
+      {%- if bs.link != blank -%}</a>{%- else -%}</div>{%- endif -%}
+    {%- endfor -%}
+  </div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS service cards",
+  "settings": [
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": "Services"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "WHAT WE DO"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Button",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn_link",
+      "label": "Button link",
+      "default": "",
+      "info": "A path such as /pages/contact, or a full web address."
+    },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Columns",
+      "options": [
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        }
+      ],
+      "default": "3"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Card",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "shopify-development",
+              "label": "Shopify bag"
+            },
+            {
+              "value": "catalogue",
+              "label": "Catalogue"
+            },
+            {
+              "value": "seo-geo",
+              "label": "Search"
+            },
+            {
+              "value": "store-management",
+              "label": "Storefront"
+            },
+            {
+              "value": "content",
+              "label": "Camera"
+            },
+            {
+              "value": "local-seo",
+              "label": "Map pin"
+            },
+            {
+              "value": "mail",
+              "label": "Mail"
+            },
+            {
+              "value": "doc",
+              "label": "Document"
+            },
+            {
+              "value": "chat",
+              "label": "Chat"
+            },
+            {
+              "value": "spark",
+              "label": "Spark"
+            },
+            {
+              "value": "none",
+              "label": "No icon"
+            }
+          ],
+          "default": "spark"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "SERVICE"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price line",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "Link",
+          "default": "",
+          "info": "A path such as /pages/contact, or a full web address."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS service cards"
+    }
+  ]
+}
+{% endschema %}

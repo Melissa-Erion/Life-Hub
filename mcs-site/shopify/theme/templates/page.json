@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "page_1": {
+      "type": "mcs-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page_1"
+  ]
+}

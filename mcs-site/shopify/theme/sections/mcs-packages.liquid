@@ -1,0 +1,134 @@
+{%- assign s = section.settings -%}
+<section class="sec {{ s.bg }}" id="packages"><div class="wrap">
+  <div class="head center">
+    {%- if section.settings.label != blank -%}<p class="lbl">{{ section.settings.label }}</p>{%- endif -%}
+    <h2>{{ section.settings.heading }}</h2>
+    {%- if section.settings.intro != blank -%}<p class="intro">{{ section.settings.intro }}</p>{%- endif -%}
+  </div>
+  <div class="grid3 pkgs{% if section.blocks.size == 2 %} n2{% endif %}">
+    {%- for b in section.blocks -%}{%- assign bs = b.settings -%}
+    <div class="pkg{% if bs.highlight %} hi{% endif %}" {{ b.shopify_attributes }}>
+      {%- if bs.tag != blank -%}<p class="lbl">{{ bs.tag }}</p>{%- endif -%}
+      <h3>{{ bs.name }}</h3><b class="prc">{{ bs.price }}</b><p>{{ bs.text }}</p>
+      <ul class="dash">{% assign lines = bs.items | newline_to_br | split: '<br />' %}{% for l in lines %}{% assign x = l | strip %}{% if x != blank %}<li>{{ x }}</li>{% endif %}{% endfor %}</ul>
+      <a class="btn {% if bs.highlight %}lite{% else %}outline{% endif %} wide" href="{{ bs.link | default: s.link }}">{{ s.btn_label }}</a>
+    </div>
+    {%- endfor -%}
+  </div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS packages",
+  "settings": [
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": "Investment"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "PACKAGES"
+    },
+    {
+      "type": "textarea",
+      "id": "intro",
+      "label": "Introduction",
+      "default": "All prices in Canadian dollars. Every engagement begins with a consultation and a fixed, written proposal."
+    },
+    {
+      "type": "select",
+      "id": "bg",
+      "label": "Background",
+      "options": [
+        {
+          "value": "",
+          "label": "Grey-white"
+        },
+        {
+          "value": "white",
+          "label": "White"
+        },
+        {
+          "value": "dust",
+          "label": "Soft grey"
+        }
+      ],
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Button label",
+      "default": "Inquire now"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Default button link",
+      "default": "/pages/contact",
+      "info": "A path such as /pages/contact, or a full web address."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pkg",
+      "name": "Package",
+      "settings": [
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Small label",
+          "default": "Essential"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "PACKAGE"
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price",
+          "default": "From $0"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Description",
+          "default": ""
+        },
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "Included, one per line",
+          "default": ""
+        },
+        {
+          "type": "checkbox",
+          "id": "highlight",
+          "label": "Highlight",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "Button link (optional)",
+          "default": "",
+          "info": "A path such as /pages/contact, or a full web address."
+        }
+      ]
+    }
+  ],
+  "max_blocks": 3,
+  "presets": [
+    {
+      "name": "MCS packages"
+    }
+  ]
+}
+{% endschema %}

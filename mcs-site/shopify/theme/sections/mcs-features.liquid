@@ -1,0 +1,172 @@
+<section class="sec"><div class="wrap">
+  {%- if section.settings.show_toggles -%}<nav class="toggles center" aria-label="Jump to a service">{%- for b in section.blocks -%}<a href="#{{ b.settings.anchor | default: b.id }}">{{ b.settings.short }}</a>{%- endfor -%}</nav>{%- endif -%}
+  <div class="feats">
+  {%- for b in section.blocks -%}{%- assign bs = b.settings -%}
+    <article class="feat{% cycle '', ' flip' %}" id="{{ bs.anchor | default: b.id }}" {{ b.shopify_attributes }}>
+      <div class="feat-art">{% render 'mcs-photo', image: bs.image, tone: bs.tone, class: 'feat-ph' %}<div class="feat-tag">{% render 'mcs-icon', name: bs.icon %}<span>{{ bs.short | upcase }}</span></div></div>
+      <div class="feat-box">
+        <p class="lbl">{{ bs.price }}</p>
+        <h2>{{ bs.title }}</h2>
+        <p class="tagline">{{ bs.tagline }}</p>
+        <p>{{ bs.text }}</p>
+        <ul class="dash">{% assign lines = bs.items | newline_to_br | split: '<br />' %}{% for l in lines %}{% assign x = l | strip %}{% if x != blank %}<li>{{ x }}</li>{% endif %}{% endfor %}</ul>
+        {% render 'mcs-btn', label: 'Learn more', link: bs.link, style: 'dark' %}
+      </div>
+    </article>
+  {%- endfor -%}
+  </div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS service features",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_toggles",
+      "label": "Show jump links",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Service",
+      "settings": [
+        {
+          "type": "text",
+          "id": "short",
+          "label": "Short name",
+          "default": "Service"
+        },
+        {
+          "type": "text",
+          "id": "anchor",
+          "label": "Anchor id",
+          "default": ""
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "shopify-development",
+              "label": "Shopify bag"
+            },
+            {
+              "value": "catalogue",
+              "label": "Catalogue"
+            },
+            {
+              "value": "seo-geo",
+              "label": "Search"
+            },
+            {
+              "value": "store-management",
+              "label": "Storefront"
+            },
+            {
+              "value": "content",
+              "label": "Camera"
+            },
+            {
+              "value": "local-seo",
+              "label": "Map pin"
+            },
+            {
+              "value": "mail",
+              "label": "Mail"
+            },
+            {
+              "value": "doc",
+              "label": "Document"
+            },
+            {
+              "value": "chat",
+              "label": "Chat"
+            },
+            {
+              "value": "spark",
+              "label": "Spark"
+            },
+            {
+              "value": "none",
+              "label": "No icon"
+            }
+          ],
+          "default": "spark"
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price line",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "SERVICE"
+        },
+        {
+          "type": "textarea",
+          "id": "tagline",
+          "label": "Tagline",
+          "default": ""
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": ""
+        },
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "Highlights, one per line",
+          "default": ""
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "Page link",
+          "default": "",
+          "info": "A path such as /pages/contact, or a full web address."
+        },
+        {
+          "type": "select",
+          "id": "tone",
+          "label": "Panel colour",
+          "options": [
+            {
+              "value": "dust",
+              "label": "Soft grey"
+            },
+            {
+              "value": "ocean",
+              "label": "Milky blue"
+            },
+            {
+              "value": "night",
+              "label": "Charcoal"
+            }
+          ],
+          "default": "dust"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo (optional)",
+          "info": "Leave empty to use the soft shadow panel."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "MCS service features"
+    }
+  ]
+}
+{% endschema %}

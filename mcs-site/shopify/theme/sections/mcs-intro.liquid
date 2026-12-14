@@ -1,0 +1,183 @@
+{%- assign s = section.settings -%}
+<section class="intro-sec"><div class="wrap intro-in">
+  <div class="intro-tx">
+    {%- if s.script != blank -%}<p class="script dark-ink">{{ s.script }}</p>{%- endif -%}
+    {%- if s.label != blank -%}<p class="lbl ink">{{ s.label }}</p>{%- endif -%}
+    <h2>{{ s.heading }}</h2>
+    {%- if s.lead != blank -%}<p class="lead">{{ s.lead }}</p>{%- endif -%}
+    {{ s.body }}
+    {%- if section.blocks.size > 0 -%}<dl class="facts">{% for b in section.blocks %}<div {{ b.shopify_attributes }}><dt>{{ b.settings.term }}</dt><dd>{{ b.settings.value }}</dd></div>{% endfor %}</dl>{%- endif -%}
+    {% render 'mcs-btn', label: s.btn_label, link: s.btn_link, style: 'dark' %}
+  </div>
+  <div class="intro-art">{% render 'mcs-photo', image: s.image, tone: s.tone, class: 'intro-ph' %}<div class="offset-box">
+    {%- if s.box_icon != 'none' -%}{% render 'mcs-icon', name: s.box_icon %}{%- endif -%}
+    {%- if s.box_label != blank -%}<p class="lbl">{{ s.box_label }}</p>{%- endif -%}
+    <p class="quote">{{ s.box_quote }}</p></div></div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS intro",
+  "settings": [
+    {
+      "type": "text",
+      "id": "script",
+      "label": "Script word",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small label",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "HEADING"
+    },
+    {
+      "type": "textarea",
+      "id": "lead",
+      "label": "Lead paragraph",
+      "default": ""
+    },
+    {
+      "type": "richtext",
+      "id": "body",
+      "label": "Body",
+      "default": "<p>Body text.</p>"
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Button",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "btn_link",
+      "label": "Button link",
+      "default": "",
+      "info": "A path such as /pages/contact, or a full web address."
+    },
+    {
+      "type": "select",
+      "id": "tone",
+      "label": "Photo panel colour",
+      "options": [
+        {
+          "value": "dust",
+          "label": "Soft grey"
+        },
+        {
+          "value": "ocean",
+          "label": "Milky blue"
+        },
+        {
+          "value": "night",
+          "label": "Charcoal"
+        }
+      ],
+      "default": "ocean"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Photo (optional)",
+      "info": "Leave empty to use the soft shadow panel."
+    },
+    {
+      "type": "select",
+      "id": "box_icon",
+      "label": "Icon",
+      "options": [
+        {
+          "value": "shopify-development",
+          "label": "Shopify bag"
+        },
+        {
+          "value": "catalogue",
+          "label": "Catalogue"
+        },
+        {
+          "value": "seo-geo",
+          "label": "Search"
+        },
+        {
+          "value": "store-management",
+          "label": "Storefront"
+        },
+        {
+          "value": "content",
+          "label": "Camera"
+        },
+        {
+          "value": "local-seo",
+          "label": "Map pin"
+        },
+        {
+          "value": "mail",
+          "label": "Mail"
+        },
+        {
+          "value": "doc",
+          "label": "Document"
+        },
+        {
+          "value": "chat",
+          "label": "Chat"
+        },
+        {
+          "value": "spark",
+          "label": "Spark"
+        },
+        {
+          "value": "none",
+          "label": "No icon"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "type": "text",
+      "id": "box_label",
+      "label": "Box label",
+      "default": ""
+    },
+    {
+      "type": "textarea",
+      "id": "box_quote",
+      "label": "Box quote",
+      "default": "A short statement."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "fact",
+      "name": "Fact",
+      "settings": [
+        {
+          "type": "text",
+          "id": "term",
+          "label": "Label",
+          "default": "Investment"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value",
+          "default": "From $1,500"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 3,
+  "presets": [
+    {
+      "name": "MCS intro"
+    }
+  ]
+}
+{% endschema %}

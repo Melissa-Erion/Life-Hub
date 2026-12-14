@@ -1,0 +1,350 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Book a consultation",
+        "btn1_link": "/pages/contact?service=local-seo",
+        "btn2_label": "View packages",
+        "btn2_link": "#packages",
+        "tone": "ocean",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "Services",
+        "crumb_parent_link": "/pages/services",
+        "crumb_current": "Local SEO",
+        "label": "Local SEO & Website Care",
+        "heading": "GET FOUND LOCALLY, AND KEEP YOUR WEBSITE WORKING",
+        "text": "One monthly plan for clinics, studios and service providers: website care, local SEO, AI search readiness and Google Business Profile management."
+      }
+    },
+    "intro_2": {
+      "type": "mcs-intro",
+      "settings": {
+        "script": "",
+        "label": "Our approach",
+        "heading": "ONE PLAN, NOTHING TO MANAGE",
+        "lead": "Local businesses are found through map results, nearby searches and, increasingly, AI search tools. That depends on accurate information, well-structured service pages and a website that keeps working long after launch.",
+        "body": "<p>Business hours change, profiles get edited by strangers, forms quietly stop sending and nobody notices until enquiries dry up.</p><p>This plan keeps your website, listings and Google Business Profile accurate and current every month, without you managing each piece. Rankings, traffic and AI citations cannot be guaranteed.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "tone": "night",
+        "box_icon": "local-seo",
+        "box_label": "",
+        "box_quote": "Get found locally, and keep your website working."
+      },
+      "blocks": {
+        "fact_139": {
+          "type": "fact",
+          "settings": {
+            "term": "Investment",
+            "value": "From $750 / month"
+          }
+        },
+        "fact_140": {
+          "type": "fact",
+          "settings": {
+            "term": "Timeline",
+            "value": "3-month minimum, then month-to-month"
+          }
+        }
+      },
+      "block_order": [
+        "fact_139",
+        "fact_140"
+      ]
+    },
+    "boxes_3": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "What’s included",
+        "heading": "THE DELIVERABLES",
+        "intro": "Every engagement includes the following. Your package determines the scope and volume.",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_141": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "WEBSITE CARE",
+            "text": "Up to 2 hours of monthly edits, form and booking checks, mobile and broken-link checks, and speed improvements.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_142": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "LOCAL SEO",
+            "text": "Local keyword research, rank tracking, on-page optimization, Search Console fixes and competitor analysis.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_143": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "AI SEARCH & LISTINGS",
+            "text": "Schema markup, AI Overview and ChatGPT monitoring, new directory listings and consistency checks.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_144": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "GOOGLE BUSINESS PROFILE",
+            "text": "Two posts and up to four photo updates a month, current hours and services, and edit monitoring.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_145": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "MONTHLY REPORTING",
+            "text": "A one-page report on traffic, conversions, rankings and profile activity.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        },
+        "box_146": {
+          "type": "box",
+          "settings": {
+            "icon": "none",
+            "title": "ONBOARDING SETUP",
+            "text": "Site audit, analytics and Search Console setup, profile cleanup and schema setup.",
+            "items": "",
+            "note": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "box_141",
+        "box_142",
+        "box_143",
+        "box_144",
+        "box_145",
+        "box_146"
+      ]
+    },
+    "process_4": {
+      "type": "mcs-process",
+      "settings": {
+        "label": "The process",
+        "heading": "HOW WE WORK TOGETHER",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "step_147": {
+          "type": "step",
+          "settings": {
+            "when": "First month",
+            "title": "ONBOARD",
+            "text": "We set up access and tracking, and record a baseline of rankings, traffic and profile activity."
+          }
+        },
+        "step_148": {
+          "type": "step",
+          "settings": {
+            "when": "First month",
+            "title": "PRIORITIZE",
+            "text": "We identify the pages, searches and listing issues with the most impact on new enquiries."
+          }
+        },
+        "step_149": {
+          "type": "step",
+          "settings": {
+            "when": "Monthly",
+            "title": "IMPLEMENT",
+            "text": "Website edits, SEO changes and Business Profile updates are completed each month."
+          }
+        },
+        "step_150": {
+          "type": "step",
+          "settings": {
+            "when": "Monthly",
+            "title": "REPORT",
+            "text": "A one-page summary of results, completed work and next month’s plan."
+          }
+        }
+      },
+      "block_order": [
+        "step_147",
+        "step_148",
+        "step_149",
+        "step_150"
+      ]
+    },
+    "packages_5": {
+      "type": "mcs-packages",
+      "settings": {
+        "label": "Investment",
+        "heading": "PACKAGES",
+        "intro": "All prices in Canadian dollars. Every engagement begins with a consultation and a written proposal.",
+        "bg": "",
+        "btn_label": "Inquire now",
+        "link": "/pages/contact?service=local-seo"
+      },
+      "blocks": {
+        "pkg_151": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Monthly plan",
+            "name": "LOCAL SEO & WEBSITE CARE",
+            "price": "From $750 / month",
+            "text": "For small service businesses that need a well-maintained website and consistent local visibility.",
+            "items": "Website care and up to 2 hours of edits\nOngoing local SEO and AI search work\nGoogle Business Profile management\nOne-page monthly report",
+            "highlight": false,
+            "link": ""
+          }
+        },
+        "pkg_152": {
+          "type": "pkg",
+          "settings": {
+            "tag": "Getting started",
+            "name": "ONBOARDING",
+            "price": "$500 to $750",
+            "text": "A one-time setup before monthly work begins. Waived for websites built by the studio.",
+            "items": "Initial site audit and baseline report\nAccount access and Google Analytics setup\nSearch Console and Business Profile cleanup\nSchema and AI search setup",
+            "highlight": false,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "pkg_151",
+        "pkg_152"
+      ]
+    },
+    "faq_6": {
+      "type": "mcs-faq",
+      "settings": {
+        "label": "FAQ",
+        "heading": "COMMON QUESTIONS",
+        "intro": "",
+        "bg": "white"
+      },
+      "blocks": {
+        "qa_153": {
+          "type": "qa",
+          "settings": {
+            "q": "Who is this plan for?",
+            "a": "Clinics, studios and service providers whose new clients come mostly from local search."
+          }
+        },
+        "qa_154": {
+          "type": "qa",
+          "settings": {
+            "q": "What is not included?",
+            "a": "Review and comment replies, social media, blog posts, advertising, new pages and photography."
+          }
+        },
+        "qa_155": {
+          "type": "qa",
+          "settings": {
+            "q": "Is there a discount if you built my website?",
+            "a": "Yes. Websites built by the studio receive a discounted monthly rate and no onboarding fee."
+          }
+        },
+        "qa_156": {
+          "type": "qa",
+          "settings": {
+            "q": "Does my website platform matter?",
+            "a": "Schema and AI search work require a website plan that allows custom code. We confirm this during your review."
+          }
+        }
+      },
+      "block_order": [
+        "qa_153",
+        "qa_154",
+        "qa_155",
+        "qa_156"
+      ]
+    },
+    "boxes_7": {
+      "type": "mcs-boxes",
+      "settings": {
+        "label": "Explore more",
+        "heading": "COMPLEMENTARY SERVICES",
+        "intro": "",
+        "bg": "dust",
+        "columns": "3"
+      },
+      "blocks": {
+        "box_157": {
+          "type": "box",
+          "settings": {
+            "icon": "seo-geo",
+            "title": "SEO & GEO",
+            "text": "Technical SEO, on-page optimization, ecommerce search and content for Google and AI-assisted search.",
+            "items": "",
+            "note": "From $900 / month",
+            "link": "/pages/seo-geo-search-visibility"
+          }
+        },
+        "box_158": {
+          "type": "box",
+          "settings": {
+            "icon": "content",
+            "title": "CONTENT",
+            "text": "Monthly planning, copywriting, design, short-form video editing and scheduling across your channels.",
+            "items": "",
+            "note": "From $950 / month",
+            "link": "/pages/social-media-management"
+          }
+        },
+        "box_159": {
+          "type": "box",
+          "settings": {
+            "icon": "shopify-development",
+            "title": "SHOPIFY DEVELOPMENT",
+            "text": "Custom Shopify storefronts, from architecture and theme development to catalogue setup and launch.",
+            "items": "",
+            "note": "From $3,500",
+            "link": "/pages/shopify-store-design-development"
+          }
+        }
+      },
+      "block_order": [
+        "box_157",
+        "box_158",
+        "box_159"
+      ]
+    },
+    "band_8": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "READY TO GET STARTED?",
+        "text": "Book a complimentary consultation to discuss your goals and whether Local SEO & Website Care is the right next step for your store.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "intro_2",
+    "boxes_3",
+    "process_4",
+    "packages_5",
+    "faq_6",
+    "boxes_7",
+    "band_8"
+  ]
+}

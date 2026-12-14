@@ -1,0 +1,183 @@
+{
+  "sections": {
+    "hero_1": {
+      "type": "mcs-hero",
+      "settings": {
+        "script": "",
+        "btn1_label": "Book a consultation",
+        "btn1_link": "/pages/contact",
+        "btn2_label": "",
+        "btn2_link": "",
+        "tone": "ocean",
+        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
+        "show_crumbs": true,
+        "crumb_parent": "",
+        "crumb_parent_link": "",
+        "crumb_current": "",
+        "label": "Services",
+        "heading": "BUILD, STRUCTURE, MANAGE AND GROW YOUR STORE",
+        "text": "Six specialist services for product businesses on Shopify, from the first build to the everyday running of the store. Engage one, or combine them where the work overlaps."
+      }
+    },
+    "features_2": {
+      "type": "mcs-features",
+      "settings": {
+        "show_toggles": true
+      },
+      "blocks": {
+        "feature_20": {
+          "type": "feature",
+          "settings": {
+            "short": "Shopify Development",
+            "anchor": "shopify-development",
+            "icon": "shopify-development",
+            "price": "From $3,500",
+            "title": "SHOPIFY STORE DESIGN & DEVELOPMENT",
+            "tagline": "Custom storefronts for product businesses, from site architecture and theme development to catalogue setup, integrations and launch.",
+            "text": "Every build begins with your products, your customers and the way your business operates. Navigation, collections, product pages, mobile behaviour, settings and integrations are planned together, as one store.",
+            "items": "Architecture & Navigation\nStorefront Design\nCustom Development\nCatalogue Setup",
+            "link": "/pages/shopify-store-design-development",
+            "tone": "dust"
+          }
+        },
+        "feature_21": {
+          "type": "feature",
+          "settings": {
+            "short": "Catalogue Development",
+            "anchor": "catalogue",
+            "icon": "catalogue",
+            "price": "From $1,500",
+            "title": "ECOMMERCE CATALOGUE DEVELOPMENT",
+            "tagline": "Taxonomy, collections, attributes and metafields for complex Shopify stores, so browsing, filtering, feeds and search all work from the same clean structure.",
+            "text": "Product data shapes far more than the product page. Categories, identifiers and specifications feed your collections, filters, onsite search, Google Merchant Center and organic visibility.",
+            "items": "Catalogue Audit\nProduct Data Architecture\nTaxonomy & Collections\nProduct Specifications",
+            "link": "/pages/ecommerce-catalog-development-product-data-systems",
+            "tone": "ocean"
+          }
+        },
+        "feature_22": {
+          "type": "feature",
+          "settings": {
+            "short": "SEO & GEO",
+            "anchor": "seo-geo",
+            "icon": "seo-geo",
+            "price": "From $900 / month",
+            "title": "SEO & GEO SEARCH VISIBILITY",
+            "tagline": "Technical SEO, ecommerce search architecture, structured data and search-focused content for businesses competing in Google and AI-assisted discovery.",
+            "text": "Search visibility depends on technical structure, page relevance and the quality of your information. We focus on the parts that can be controlled: crawlability, indexation, page targeting, internal linking and genuinely useful content.",
+            "items": "Technical SEO\nKeyword & Intent Mapping\nOn-Page Optimization\nEcommerce SEO",
+            "link": "/pages/seo-geo-search-visibility",
+            "tone": "night"
+          }
+        },
+        "feature_23": {
+          "type": "feature",
+          "settings": {
+            "short": "Store Management",
+            "anchor": "store-management",
+            "icon": "store-management",
+            "price": "From $450 / month",
+            "title": "SHOPIFY STORE MANAGEMENT",
+            "tagline": "Products, collections, merchandising, promotions, storefront updates and routine QA, handled directly in Shopify under one monthly plan.",
+            "text": "Active stores change every week. Products are added, collections are re-merchandised, promotions launch and settings need attention. Store Management keeps that work within one clear monthly scope.",
+            "items": "Products & Catalogue\nCollections & Merchandising\nStorefront Updates\nPromotions",
+            "link": "/pages/shopify-store-management",
+            "tone": "dust"
+          }
+        },
+        "feature_24": {
+          "type": "feature",
+          "settings": {
+            "short": "Content",
+            "anchor": "content",
+            "icon": "content",
+            "price": "From $950 / month",
+            "title": "CONTENT CREATION & SCHEDULING",
+            "tagline": "Strategic monthly content, planned, written, designed, edited and scheduled, for businesses that need consistency without adding another internal role.",
+            "text": "Every deliverable is built around your offers, audience, campaigns and priorities, then organized into a clear calendar for your review and approval.",
+            "items": "Strategy & Planning\nCopywriting\nDesign\nShort-Form Video",
+            "link": "/pages/social-media-management",
+            "tone": "ocean"
+          }
+        },
+        "feature_25": {
+          "type": "feature",
+          "settings": {
+            "short": "Local SEO",
+            "anchor": "local-seo",
+            "icon": "local-seo",
+            "price": "From $750 / month",
+            "title": "LOCAL SEO & WEBSITE CARE",
+            "tagline": "One monthly plan for clinics, studios and service providers: website care, local SEO, AI search readiness and Google Business Profile management.",
+            "text": "Local businesses are found through map results, nearby searches and, increasingly, AI search tools. That depends on accurate information, well-structured service pages and a website that keeps working long after launch.",
+            "items": "Website Care\nLocal SEO\nAI Search & Listings\nGoogle Business Profile",
+            "link": "/pages/local-seo-website-care",
+            "tone": "night"
+          }
+        }
+      },
+      "block_order": [
+        "feature_20",
+        "feature_21",
+        "feature_22",
+        "feature_23",
+        "feature_24",
+        "feature_25"
+      ]
+    },
+    "columns_3": {
+      "type": "mcs-columns",
+      "settings": {},
+      "blocks": {
+        "col_26": {
+          "type": "col",
+          "settings": {
+            "label": "One-time",
+            "title": "PROJECTS",
+            "text": "A defined scope, a written proposal and a clear launch date. For Shopify builds, migrations and catalogue work.",
+            "price": "From $1,500"
+          }
+        },
+        "col_27": {
+          "type": "col",
+          "settings": {
+            "label": "Ongoing",
+            "title": "MONTHLY PLANS",
+            "text": "Retained work with set hours or deliverables and monthly reporting. For SEO, store management, content and local SEO.",
+            "price": "From $450 / month"
+          }
+        },
+        "col_28": {
+          "type": "col",
+          "settings": {
+            "label": "Combined",
+            "title": "ONE SCOPE",
+            "text": "Where the work overlaps, such as a new build with catalogue structure, services are planned and quoted together.",
+            "price": "One proposal"
+          }
+        }
+      },
+      "block_order": [
+        "col_26",
+        "col_27",
+        "col_28"
+      ]
+    },
+    "band_4": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "NOT SURE WHERE TO BEGIN?",
+        "text": "Book a complimentary consultation. We will review your store and recommend the right starting point for your goals and budget.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "hero_1",
+    "features_2",
+    "columns_3",
+    "band_4"
+  ]
+}

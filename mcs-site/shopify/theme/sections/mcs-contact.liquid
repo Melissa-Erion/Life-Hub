@@ -1,0 +1,111 @@
+{%- assign s = section.settings -%}
+<section class="sec ct"><div class="wrap">
+  {% render 'mcs-crumbs', current: page.title | default: 'Contact' %}
+  <div class="ct-in">
+    <aside class="ct-pn"><div class="ct-frame">
+      {%- if s.script != blank -%}<p class="script">{{ s.script }}</p>{%- endif -%}
+      <h1>{{ s.heading }}</h1>
+      <p>{{ s.text }}</p>
+      {%- if section.blocks.size > 0 -%}<ol class="mini">{%- for b in section.blocks -%}<li {{ b.shopify_attributes }}><b>{{ b.settings.title }}</b> {{ b.settings.text }}</li>{%- endfor -%}</ol>{%- endif -%}
+      {%- if s.email != blank -%}<p class="lbl">Prefer email?</p><p><a href="mailto:{{ s.email }}">{{ s.email }}</a></p>{%- endif -%}
+    </div></aside>
+    {%- form 'contact', id: 'mcs-enquiry', class: 'ct-form' -%}
+      {%- if form.posted_successfully? -%}
+        <p class="form-msg ok" role="status">{{ s.success }}</p>
+      {%- else -%}
+      {%- if form.errors -%}<p class="form-msg err" role="status">Please check your email address and complete the required fields.</p>{%- endif -%}
+      <div class="f2">
+        <div class="mf"><label for="c-name">Full name</label><input id="c-name" name="contact[name]" autocomplete="name" required value="{{ form.name }}"></div>
+        <div class="mf"><label for="c-email">Email address</label><input id="c-email" name="contact[email]" type="email" autocomplete="email" required value="{{ form.email }}"></div>
+        <div class="mf"><label for="c-biz">Business name</label><input id="c-biz" name="contact[Business]" autocomplete="organization"></div>
+        <div class="mf"><label for="c-site">Store or website</label><input id="c-site" name="contact[Website]" type="text" inputmode="url" placeholder="yourstore.com"></div>
+      </div>
+      <fieldset class="mf"><legend>Services of interest</legend>
+        <div class="chips">{% assign opts = s.services | newline_to_br | split: '<br />' %}{% for o in opts %}{% assign x = o | strip %}{% if x != blank %}<label class="chk"><input type="checkbox" name="contact[Services][]" value="{{ x | escape }}" data-slug="{{ x | handleize }}"><span>{{ x }}</span></label>{% endif %}{% endfor %}</div>
+      </fieldset>
+      <div class="f2">
+        <div class="mf"><label for="c-size">Approximate product count</label><select id="c-size" name="contact[Products]"><option value="">Select a range</option><option>Under 50</option><option>50 to 250</option><option>250 to 1,000</option><option>1,000+</option><option>Not an online store</option></select></div>
+        <div class="mf"><label for="c-when">Preferred start date</label><select id="c-when" name="contact[Timeline]"><option value="">Select a timeframe</option><option>As soon as possible</option><option>Within 1 to 2 months</option><option>In 3 months or more</option><option>Exploring options</option></select></div>
+      </div>
+      <div class="mf"><label for="c-msg">Tell us about your store and goals</label><textarea id="c-msg" name="contact[body]" rows="6" required placeholder="{{ s.placeholder | escape }}"></textarea></div>
+      <button class="btn dark" type="submit">Submit inquiry</button>
+      {%- endif -%}
+    {%- endform -%}
+  </div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS contact",
+  "settings": [
+    {
+      "type": "text",
+      "id": "script",
+      "label": "Script word",
+      "default": "let’s talk"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "START YOUR PROJECT"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "label": "Email",
+      "default": "hello@mcreativestudio.ca"
+    },
+    {
+      "type": "textarea",
+      "id": "services",
+      "label": "Service options, one per line",
+      "default": "Shopify Development\nCatalogue Development\nSEO & GEO\nStore Management\nContent\nLocal SEO\nNot sure yet"
+    },
+    {
+      "type": "text",
+      "id": "placeholder",
+      "label": "Message placeholder",
+      "default": "Your platform, catalogue size, what is working, what is not, and what you need completed."
+    },
+    {
+      "type": "text",
+      "id": "success",
+      "label": "Thank-you message",
+      "default": "Thank you. Your inquiry has been received and we will be in touch within two business days."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Step."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": ""
+        }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "MCS contact"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,68 @@
+<a class="mskip" href="#MainContent">Skip to content</a>
+<header class="hd"><div class="hd-in">
+  <nav class="nav l" aria-label="Main">
+    {%- for l in section.settings.menu_left.links -%}
+      {%- if l.links.size > 0 -%}
+        <div class="dd"><a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a><button class="dd-btn" aria-expanded="false" aria-controls="dd-{{ forloop.index }}" aria-label="Show {{ l.title | escape }}"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+          <div class="dd-menu" id="dd-{{ forloop.index }}">{% for c in l.links %}<a href="{{ c.url }}">{{ c.title }}</a>{% endfor %}</div></div>
+      {%- else -%}
+        <a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  </nav>
+  {% render 'mcs-logo' %}
+  <nav class="nav r" aria-label="Secondary">
+    {%- for l in section.settings.menu_right.links -%}<a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a>{%- endfor -%}
+    {%- if section.settings.show_cart -%}
+    <a class="cart-btn" href="{{ routes.cart_url }}" aria-label="Cart, {{ cart.item_count }} items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span class="cart-n{% if cart.item_count > 0 %} has{% endif %}">{{ cart.item_count }}</span></a>
+    {%- endif -%}
+  </nav>
+  <button class="menu-btn" aria-expanded="false" aria-controls="mnav">Menu</button>
+</div>
+<nav class="mnav" id="mnav" aria-label="Mobile">
+  {%- for l in section.settings.menu_left.links -%}
+    <a href="{{ l.url }}">{{ l.title }}</a>{% for c in l.links %}<a class="sub" href="{{ c.url }}">{{ c.title }}</a>{% endfor %}
+  {%- endfor -%}
+  {%- for l in section.settings.menu_right.links -%}<a href="{{ l.url }}">{{ l.title }}</a>{%- endfor -%}
+  {%- if section.settings.button_label != blank -%}<a class="btn" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>{%- endif -%}
+</nav></header>
+
+{% schema %}
+{
+  "name": "MCS header",
+  "class": "mcs-hd-wrap",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu_left",
+      "label": "Left menu",
+      "default": "main-menu",
+      "info": "Links with sub-links show as a dropdown."
+    },
+    {
+      "type": "link_list",
+      "id": "menu_right",
+      "label": "Right menu"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_cart",
+      "label": "Show cart",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Mobile menu button",
+      "default": "Book a consultation"
+    },
+    {
+      "type": "text",
+      "id": "button_link",
+      "label": "Mobile menu button link",
+      "default": "/pages/contact",
+      "info": "A path such as /pages/contact, or a full web address."
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,12 @@
+<section class="sec white mcs-page"><div class="wrap">
+  {% render 'mcs-crumbs', current: page.title %}
+  <div class="head"><h1>{{ page.title }}</h1></div>
+  <div class="mcs-rte">{{ page.content }}</div>
+</div></section>
+
+{% schema %}
+{
+  "name": "MCS page content",
+  "settings": []
+}
+{% endschema %}

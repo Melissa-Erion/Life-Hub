@@ -783,6 +783,7 @@ body { letter-spacing: normal; }
 /* Wide screens: the whole site sits in a centred 1680px column so coloured bands never stretch edge to edge */
 @media (min-width: 1681px) {
   html body { background: #D9DFE3; }
+  .vert { display: none; }
   .shopify-section { max-width: 1680px; margin-inline: auto; background: var(--bg); box-shadow: 1px 0 0 rgba(34, 40, 44, .06), -1px 0 0 rgba(34, 40, 44, .06); }
 }
 .shopify-section { width: 100%; }

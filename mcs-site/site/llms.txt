@@ -1,0 +1,25 @@
+# Arden Studio
+
+> A design and marketing studio for service businesses. Websites, SEO and AI search visibility, social media and content, planned as one system. Based in Canada, working with clients across North America. Contact: hello@ardenstudio.com
+
+## Services
+- [Web design and development](https://ardenstudio.com/services/web-design.html): Custom sites on Showit, Wix, Squarespace or Webflow, structured around how your clients decide to hire you. From $4,800.
+- [SEO and generative engine optimisation](https://ardenstudio.com/services/seo-geo.html): Search engine and AI answer visibility: technical fixes, content, structured data and the signals that get you cited. From $1,450 a month.
+- [Social media management](https://ardenstudio.com/services/social-media.html): Strategy, monthly calendars, design, captions, scheduling and community care for Instagram, TikTok, LinkedIn and Pinterest. From $1,600 a month.
+- [Content creation](https://ardenstudio.com/services/content-creation.html): Brand photography direction, short-form video, copywriting, email newsletters and lead magnets. From $1,200 a month.
+- [Brand and marketing strategy](https://ardenstudio.com/services/strategy.html): Positioning, messaging, offers and a 90-day marketing plan, so every channel works toward the same goal. From $1,850.
+
+## Template shop
+- [Quietude](https://ardenstudio.com/shop/quietude.html): Showit website template for coaches, consultants and therapists. CAD $289.
+- [Midnight Edit](https://ardenstudio.com/shop/midnight-edit.html): Showit website template for consultants, agencies and speakers. CAD $289.
+- [Dust](https://ardenstudio.com/shop/dust.html): Squarespace website template for photographers, stylists and wellness studios. CAD $249.
+- [Atelier](https://ardenstudio.com/shop/atelier.html): Wix website template for creative studios and product designers. CAD $249.
+- [Fieldnote](https://ardenstudio.com/shop/fieldnote.html): Canva social media kit for service businesses posting on instagram and linkedin. CAD $89.
+- [Launch Suite](https://ardenstudio.com/shop/launch-suite.html): Canva launch content kit for anyone launching a course, service or product. CAD $129.
+- [Brand Sheet](https://ardenstudio.com/shop/brand-sheet.html): Canva brand guidelines template for new businesses and freelancers. CAD $69.
+- [Client Suite](https://ardenstudio.com/shop/client-suite.html): Canva client experience templates for service providers who send proposals. CAD $119.
+
+## Studio
+- [About](https://ardenstudio.com/about.html)
+- [Start a project](https://ardenstudio.com/contact.html)
+- [Free visibility audit](https://ardenstudio.com/free-audit.html)

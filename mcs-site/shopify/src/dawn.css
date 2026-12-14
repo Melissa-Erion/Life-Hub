@@ -114,3 +114,8 @@ body { letter-spacing: normal; }
   html body { background: #D9DFE3; }
   .shopify-section { max-width: 1440px; margin-inline: auto; background: var(--bg); box-shadow: 1px 0 0 rgba(34, 40, 44, .06), -1px 0 0 rgba(34, 40, 44, .06); }
 }
+@media (min-width: 1441px) { .shopify-section { width: 100%; } }
+/* Dawn's own pages (collections, products, search) use the site's heading style */
+.collection-hero__title, .main-page-title, .title--primary { font-family: Montserrat, sans-serif; text-transform: uppercase; letter-spacing: .08em; font-weight: 400; font-size: clamp(28px, 22px + 1.6vw, 44px); }
+.card__heading { font-family: Montserrat, sans-serif; letter-spacing: .04em; font-size: 15px; line-height: 1.4; }
+h1, h2, h3, .h0, .h1, .h2, .h3 { word-break: normal; overflow-wrap: normal; }

@@ -87,7 +87,7 @@ h3 { font-size: clamp(18.4px, 16.8px + .35vw, 21.6px); letter-spacing: .1em; }
 .cart-n.has { transform: scale(1); }
 .menu-btn { display: none; background: none; border: 1px solid var(--night); min-height: 44px; padding: 0 16px; font: 500 12px var(--sans); letter-spacing: .24em; text-transform: uppercase; cursor: pointer; color: inherit; }
 .mnav { display: none; }
-@media (max-width: 980px) {
+@media (max-width: 1199px) {
   .hd-in { grid-template-columns: auto 1fr auto; min-height: 76px; }
   .nav.l { display: none; }
   .nav.r { order: 3; gap: 4px; }
@@ -489,7 +489,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--n
 .cart, .cart.open { transform: none; visibility: visible; }
 .cart { display: none; }
 .cart.open { display: flex; animation: slide .35s cubic-bezier(.2, .7, .2, 1); }
-@media (max-width: 980px) {
+@media (max-width: 1199px) {
   .mnav, .mnav.open { transform: none; visibility: visible; }
   .mnav { display: none; }
   .mnav.open { display: grid; animation: slide .3s ease; }
@@ -556,7 +556,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--n
 
 /* The header's blur makes it the containing block for fixed children, which squeezed the phone menu
    into the header. Use a solid header on smaller screens so the menu can fill the screen. */
-@media (max-width: 980px) {
+@media (max-width: 1199px) {
   .hd { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
   .mnav { height: calc(100dvh - 77px); }
 }
@@ -585,7 +585,7 @@ h3 { font-size: clamp(24px, 21.6px + .5vw, 28.8px); letter-spacing: .02em; }
 .faq summary { font-size: 22.4px; letter-spacing: .01em; }
 .mlogo b { font-size: 38.4px; }
 .mlogo i { height: 32px; }
-@media (max-width: 980px) { .mnav a { font-size: 30.4px; letter-spacing: .02em; } }
+@media (max-width: 1199px) { .mnav a { font-size: 30.4px; letter-spacing: .02em; } }
 @media (max-width: 760px) {
   h1 { font-size: 43.2px; letter-spacing: .01em; }
   h2 { font-size: 35.2px; letter-spacing: .01em; }
@@ -606,7 +606,7 @@ h3 { font-size: clamp(19.2px, 17.6px + .4vw, 22.4px); letter-spacing: .06em; }
 .faq summary { font-size: 19.2px; }
 .mlogo b { font-size: 33.6px; }
 .mlogo i { height: 30.4px; }
-@media (max-width: 980px) { .mnav a { font-size: 24px; letter-spacing: .04em; } }
+@media (max-width: 1199px) { .mnav a { font-size: 24px; letter-spacing: .04em; } }
 @media (max-width: 760px) {
   h1 { font-size: 34.4px; letter-spacing: .02em; }
   h2 { font-size: 28px; letter-spacing: .02em; }
@@ -630,7 +630,7 @@ h3 { font-size: clamp(16.8px, 16px + .3vw, 19.2px); letter-spacing: .14em; font-
 .offset-box .quote, .faq summary { font-family: 'Montserrat', sans-serif; letter-spacing: .01em; }
 .offset-box .quote { font-size: clamp(17.6px, 16px + .4vw, 20.8px); line-height: 1.5; }
 .faq summary { font-size: 16.8px; }
-@media (max-width: 980px) { .mnav a { font-family: 'Montserrat', sans-serif; font-size: 20px; letter-spacing: .1em; } }
+@media (max-width: 1199px) { .mnav a { font-family: 'Montserrat', sans-serif; font-size: 20px; letter-spacing: .1em; } }
 @media (max-width: 760px) {
   h1 { font-size: 29.6px; letter-spacing: .06em; }
   h2 { font-size: 24px; letter-spacing: .06em; }
@@ -639,6 +639,36 @@ h3 { font-size: clamp(16.8px, 16px + .3vw, 19.2px); letter-spacing: .14em; font-
 /* Two-package layout (Local SEO) */
 .pkgs.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 860px; margin-inline: auto; }
 @media (max-width: 600px) { .pkgs.n2 { grid-template-columns: 1fr; } }
+
+/* ---------- Responsive pass: tablets and in-between widths ---------- */
+/* Headings never split a word; hero and FAQ headings shrink to fit their column instead */
+h1, h2, h3 { overflow-wrap: normal; word-break: normal; hyphens: manual; }
+.hero-box { container-type: inline-size; }
+.hero h1 { font-size: min(clamp(32px, 22.4px + 2.2vw, 52.8px), 10.5cqi); }
+@media (max-width: 1100px) {
+  .faq-wrap { grid-template-columns: 1fr; }
+  .ft-mid { grid-template-columns: 1fr 1fr; }
+  .ft-logo { grid-column: 1 / -1; order: -1; }
+  .ft-mid > div:last-child { text-align: left; }
+}
+/* Two-column hero on tablets in landscape: not taller than the screen */
+@media (max-width: 1199px) { .hero-in { min-height: min(600px, calc(100svh - 100px)); } }
+/* Stacked layouts on tablets: shorter photos and a comfortable reading width */
+@media (max-width: 860px) {
+  .intro-ph { aspect-ratio: 16 / 11; margin-left: 0; }
+  .intro-art { max-width: 640px; }
+  .feat-ph { aspect-ratio: 16 / 10; }
+  .feat-box, .feat.flip .feat-box { max-width: 640px; }
+  .thought-ph { min-height: 0; aspect-ratio: 16 / 10; }
+  .hero-ph { min-height: 0; aspect-ratio: 16 / 9; }
+  .intro-in > *, .faq-wrap, .ct-in > * { max-width: 680px; }
+}
+@media (max-width: 760px) { .hero-ph { aspect-ratio: 16 / 10; } .intro-art, .feat-box, .feat.flip .feat-box { max-width: none; } }
+/* Phone footer: smaller links that fit on one line */
+@media (max-width: 600px) {
+  .ft-mid { gap: 32px 20px; }
+  .ft-mid a { font-size: 14px; padding-block: 4px; overflow-wrap: normal; }
+}
 
 /* ===== Shopify (Dawn) integration ===== */
 body { letter-spacing: normal; }
@@ -755,3 +785,8 @@ body { letter-spacing: normal; }
   html body { background: #D9DFE3; }
   .shopify-section { max-width: 1440px; margin-inline: auto; background: var(--bg); box-shadow: 1px 0 0 rgba(34, 40, 44, .06), -1px 0 0 rgba(34, 40, 44, .06); }
 }
+@media (min-width: 1441px) { .shopify-section { width: 100%; } }
+/* Dawn's own pages (collections, products, search) use the site's heading style */
+.collection-hero__title, .main-page-title, .title--primary { font-family: Montserrat, sans-serif; text-transform: uppercase; letter-spacing: .08em; font-weight: 400; font-size: clamp(28px, 22px + 1.6vw, 44px); }
+.card__heading { font-family: Montserrat, sans-serif; letter-spacing: .04em; font-size: 15px; line-height: 1.4; }
+h1, h2, h3, .h0, .h1, .h2, .h3 { word-break: normal; overflow-wrap: normal; }

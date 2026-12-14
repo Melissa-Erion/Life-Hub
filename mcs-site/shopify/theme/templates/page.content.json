@@ -14,7 +14,7 @@
         "crumb_parent": "Services",
         "crumb_parent_link": "/pages/services",
         "crumb_current": "Content",
-        "image": "shopify://shop_images/mcs-photo-camera-linen.jpg",
+        "image": "shopify://shop_images/mcs-stock-phone-blanket.jpg",
         "label": "Content Creation & Scheduling",
         "heading": "A CONTENT SYSTEM BEHIND YOUR SOCIAL PRESENCE",
         "text": "Strategic monthly content, planned, written, designed, edited and scheduled, for businesses that need consistency without adding another internal role."
@@ -23,7 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
-        "image": "shopify://shop_images/mcs-photo-swatches.jpg",
+        "image": "shopify://shop_images/mcs-stock-laptop-sofa.jpg",
         "script": "",
         "label": "Our approach",
         "heading": "FROM MONTHLY PRIORITIES TO PUBLISHED CONTENT",

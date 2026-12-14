@@ -14,7 +14,7 @@
         "crumb_parent": "Services",
         "crumb_parent_link": "/pages/services",
         "crumb_current": "SEO & GEO",
-        "image": "shopify://shop_images/mcs-photo-foggy-road.jpg",
+        "image": "shopify://shop_images/mcs-stock-laptop-marble.jpg",
         "label": "SEO & GEO Search Visibility",
         "heading": "SEARCH VISIBILITY ACROSS GOOGLE AND AI SEARCH",
         "text": "Technical SEO, ecommerce search architecture, structured data and search-focused content for businesses competing in Google and AI-assisted discovery."
@@ -23,7 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
-        "image": "shopify://shop_images/mcs-photo-misty-lake.jpg",
+        "image": "shopify://shop_images/mcs-stock-notebook-mug.jpg",
         "script": "",
         "label": "Our approach",
         "heading": "FOCUS ON WHAT CAN BE CONTROLLED",

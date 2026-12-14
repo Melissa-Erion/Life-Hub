@@ -5,19 +5,19 @@ const path = require('path');
 const fs = require('fs');
 
 const COVERS = [
-  ['call-for-price-products-google-chatgpt-shopping', 'Pricing', 'Why “call for price” products disappear', 'warehouse-aisle'],
-  ['shopify-b2b-canada-without-plus', 'Shopify B2B', 'B2B without Shopify Plus', 'swatches'],
-  ['what-does-shopify-store-management-include', 'Store management', 'What store management includes', 'shelves'],
-  ['google-merchant-center-misrepresentation-shopify-canada', 'Google Shopping', 'Fixing a Merchant Center suspension', 'foggy-desk'],
-  ['ai-automation-catalogue-b2b-businesses', 'Automation', 'AI for B2B catalogues: first steps', 'misty-lake'],
-  ['how-a-website-adds-value-to-your-business', 'Succession', 'What a buyer can take over', 'linen-notebook'],
-  ['shopify-catalogue-multiple-suppliers', 'Catalogue', 'One standard for every supplier', 'parts-drawers'],
-  ['why-shopify-and-google-analytics-traffic-differ', 'Reporting', 'Why Shopify and GA4 never match', 'laptop-store'],
-  ['take-retail-business-online-with-shopify', 'Retail', 'From the shop floor to Shopify', 'misty-street'],
-  ['how-to-advertise-on-chatgp', 'ChatGPT ads', 'Advertising on ChatGPT in Canada', 'camera-linen'],
-  ['seo-alone-isnt-enough-2026', 'AI search', 'SEO alone isn’t enough anymore', 'foggy-road'],
-  ['why-your-shopify-store-isnt-converting', 'Conversion', 'Why your store isn’t converting', 'warehouse-aisle'],
-  ['the-only-shopify-seo-checklist-you-need-in-2025', 'Shopify SEO', 'The Shopify SEO checklist for 2026', 'misty-lake'],
+  ['call-for-price-products-google-chatgpt-shopping', 'Pricing', 'Why “call for price” products disappear', 'phone-mug'],
+  ['shopify-b2b-canada-without-plus', 'Shopify B2B', 'B2B without Shopify Plus', 'phone-white'],
+  ['what-does-shopify-store-management-include', 'Store management', 'What store management includes', 'floral-notebook'],
+  ['google-merchant-center-misrepresentation-shopify-canada', 'Google Shopping', 'Fixing a Merchant Center suspension', 'laptop-knit'],
+  ['ai-automation-catalogue-b2b-businesses', 'Automation', 'AI for B2B catalogues: first steps', 'white-vase'],
+  ['how-a-website-adds-value-to-your-business', 'Succession', 'What a buyer can take over', 'vase-pillows'],
+  ['shopify-catalogue-multiple-suppliers', 'Catalogue', 'One standard for every supplier', 'vase-grey'],
+  ['why-shopify-and-google-analytics-traffic-differ', 'Reporting', 'Why Shopify and GA4 never match', 'laptop-marble'],
+  ['take-retail-business-online-with-shopify', 'Retail', 'From the shop floor to Shopify', 'laptop-desk'],
+  ['how-to-advertise-on-chatgp', 'ChatGPT ads', 'Advertising on ChatGPT in Canada', 'phone-blanket'],
+  ['seo-alone-isnt-enough-2026', 'AI search', 'SEO alone isn’t enough anymore', 'planner-desk'],
+  ['why-your-shopify-store-isnt-converting', 'Conversion', 'Why your store isn’t converting', 'book-stack'],
+  ['the-only-shopify-seo-checklist-you-need-in-2025', 'Shopify SEO', 'The Shopify SEO checklist for 2026', 'notebook-mug'],
 ];
 
 const leaf = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(__dirname, 'leaf.svg')).toString('base64');
@@ -26,7 +26,7 @@ const BG = {
   ocean: 'radial-gradient(125% 95% at 22% 12%, #E8EFF4 0%, #BCCFDD 48%, #7F94A1 100%)',
 };
 const PHOTOS = process.argv[2];
-const photo = (n) => 'data:image/jpeg;base64,' + fs.readFileSync(path.join(PHOTOS, `mcs-photo-${n}.jpg`)).toString('base64');
+const photo = (n) => 'data:image/jpeg;base64,' + fs.readFileSync(path.join(PHOTOS, `mcs-stock-${n}.jpg`)).toString('base64');
 const page = (topic, title, tone) => `<!DOCTYPE html><html><head>
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Montserrat:wght@400;500&display=block" rel="stylesheet">
 <style>

@@ -14,6 +14,7 @@
         "crumb_parent": "Services",
         "crumb_parent_link": "/pages/services",
         "crumb_current": "Shopify Development",
+        "image": "shopify://shop_images/mcs-photo-laptop-store.jpg",
         "label": "Shopify Store Design & Development",
         "heading": "SHOPIFY STORES BUILT AROUND HOW YOUR CUSTOMERS BUY",
         "text": "Custom storefronts for product businesses, from site architecture and theme development to catalogue setup, integrations and launch."
@@ -22,6 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
+        "image": "shopify://shop_images/mcs-photo-foggy-desk.jpg",
         "script": "",
         "label": "Our approach",
         "heading": "A COMPLETE BUILD, NOT A THEME INSTALLATION",

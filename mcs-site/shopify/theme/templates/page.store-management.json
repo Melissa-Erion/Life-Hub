@@ -14,6 +14,7 @@
         "crumb_parent": "Services",
         "crumb_parent_link": "/pages/services",
         "crumb_current": "Store Management",
+        "image": "shopify://shop_images/mcs-photo-shelves.jpg",
         "label": "Shopify Store Management",
         "heading": "ONGOING SHOPIFY CARE FOR ESTABLISHED STORES",
         "text": "Products, collections, merchandising, promotions, storefront updates and routine QA, handled directly in Shopify under one monthly plan."
@@ -22,6 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
+        "image": "shopify://shop_images/mcs-photo-linen-notebook.jpg",
         "script": "",
         "label": "Our approach",
         "heading": "ONE PARTNER FOR THE RECURRING WORK",

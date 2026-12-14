@@ -5,7 +5,7 @@ const ta = (id, label, def) => ({ type: 'textarea', id, label, ...(def ? { defau
 
 /* One article card, used by the listing and by "More articles". */
 const CARD = `<a class="bl-card" href="{{ a.url }}">
-      <div class="bl-img">{%- if a.image -%}{{ a.image | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 990px) 400px, 100vw', alt: a.image.alt | default: a.title }}{%- endif -%}</div>
+      <div class="bl-img">{%- assign cover = a.metafields.mcs.cover.value | default: a.image -%}{%- if cover -%}{{ cover | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 990px) 400px, 100vw', alt: a.title }}{%- endif -%}</div>
       <div class="bl-txt">
         {%- assign topic = '' -%}{%- for tg in a.tags -%}{%- unless tg == 'Alberta' or tg == 'Canada' or tg == 'Edmonton' -%}{%- if topic == '' -%}{%- assign topic = tg -%}{%- endif -%}{%- endunless -%}{%- endfor -%}<p class="bl-meta"><time datetime="{{ a.published_at | date: '%Y-%m-%d' }}">{{ a.published_at | date: '%b %-d, %Y' }}</time>{%- if topic != '' -%}<i aria-hidden="true">/</i>{{ topic }}{%- endif -%}</p>
         <h3>{{ a.title }}</h3>
@@ -72,8 +72,9 @@ export const BLOG_SECTIONS = {
     <h1>{{ article.title }}</h1>
     <p class="art-meta"><time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%B %-d, %Y' }}</time><i aria-hidden="true">/</i>{{ mins }} min read</p>
   </div></header>
-  {%- if article.image -%}
-  <div class="wrap art-wide"><figure class="art-img">{{ article.image | image_url: width: 1800 | image_tag: widths: '600, 900, 1200, 1800', sizes: '(min-width: 1100px) 1040px, 100vw', alt: article.image.alt | default: article.title, fetchpriority: 'high' }}</figure></div>
+  {%- assign cover = article.metafields.mcs.cover.value | default: article.image -%}
+  {%- if cover -%}
+  <div class="wrap art-wide"><figure class="art-img">{{ cover | image_url: width: 1800 | image_tag: widths: '600, 900, 1200, 1800', sizes: '(min-width: 1100px) 1040px, 100vw', alt: article.title, fetchpriority: 'high' }}</figure></div>
   {%- endif -%}
   <div class="sec art-body-sec"><div class="wrap art-narrow">
     <div class="mcs-rte art-body">{{ article.content }}</div>

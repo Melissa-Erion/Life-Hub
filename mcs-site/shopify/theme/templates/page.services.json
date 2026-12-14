@@ -14,6 +14,7 @@
         "crumb_parent": "",
         "crumb_parent_link": "",
         "crumb_current": "",
+        "image": "shopify://shop_images/mcs-photo-foggy-desk.jpg",
         "label": "Services",
         "heading": "BUILD, STRUCTURE, MANAGE AND GROW YOUR STORE",
         "text": "Six specialist services for product businesses on Shopify, from the first build to the everyday running of the store. Engage one, or combine them where the work overlaps."
@@ -28,6 +29,7 @@
         "feature_20": {
           "type": "feature",
           "settings": {
+            "image": "shopify://shop_images/mcs-photo-laptop-store.jpg",
             "short": "Shopify Development",
             "anchor": "shopify-development",
             "icon": "shopify-development",
@@ -43,6 +45,7 @@
         "feature_21": {
           "type": "feature",
           "settings": {
+            "image": "shopify://shop_images/mcs-photo-parts-drawers.jpg",
             "short": "Catalogue Development",
             "anchor": "catalogue",
             "icon": "catalogue",
@@ -58,6 +61,7 @@
         "feature_22": {
           "type": "feature",
           "settings": {
+            "image": "shopify://shop_images/mcs-photo-foggy-road.jpg",
             "short": "SEO & GEO",
             "anchor": "seo-geo",
             "icon": "seo-geo",
@@ -73,6 +77,7 @@
         "feature_23": {
           "type": "feature",
           "settings": {
+            "image": "shopify://shop_images/mcs-photo-shelves.jpg",
             "short": "Store Management",
             "anchor": "store-management",
             "icon": "store-management",
@@ -88,6 +93,7 @@
         "feature_24": {
           "type": "feature",
           "settings": {
+            "image": "shopify://shop_images/mcs-photo-camera-linen.jpg",
             "short": "Content",
             "anchor": "content",
             "icon": "content",
@@ -103,6 +109,7 @@
         "feature_25": {
           "type": "feature",
           "settings": {
+            "image": "shopify://shop_images/mcs-photo-misty-street.jpg",
             "short": "Local SEO",
             "anchor": "local-seo",
             "icon": "local-seo",

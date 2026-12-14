@@ -14,6 +14,7 @@
         "crumb_parent": "Services",
         "crumb_parent_link": "/pages/services",
         "crumb_current": "Local SEO",
+        "image": "shopify://shop_images/mcs-photo-misty-street.jpg",
         "label": "Local SEO & Website Care",
         "heading": "GET FOUND LOCALLY, AND KEEP YOUR WEBSITE WORKING",
         "text": "One monthly plan for clinics, studios and service providers: website care, local SEO, AI search readiness and Google Business Profile management."
@@ -22,6 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
+        "image": "shopify://shop_images/mcs-photo-foggy-desk.jpg",
         "script": "",
         "label": "Our approach",
         "heading": "ONE PLAN, NOTHING TO MANAGE",

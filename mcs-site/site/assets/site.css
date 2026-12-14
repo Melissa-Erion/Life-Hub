@@ -684,14 +684,20 @@ h1, h2, h3 { overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .chips .chk span { display: flex; width: 100%; height: 100%; justify-content: center; text-align: center; }
 @media (max-width: 1199px) {
   .ct-in { grid-template-columns: 1fr; }
-  .ct-frame { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0 clamp(32px, 5vw, 64px); align-items: start; }
-  .ct-frame > * { grid-column: 1; }
-  .ct-frame > .mini { grid-column: 2; grid-row: 1 / span 6; margin-top: 0; }
-  .ct-frame h1 { font-size: min(clamp(1.8rem, 1.5rem + 1.1vw, 2.5rem), 9vw); }
+  .ct-frame { display: block; padding: clamp(36px, 5vw, 56px); }
+  .ct-frame h1 { font-size: clamp(1.8rem, 1.5rem + 1.1vw, 2.5rem); }
+  .ct-frame > p:not(.lbl):not(.script) { max-width: 36em; }
+  /* The three steps as three equal numbered boxes */
+  .ct-frame .mini { list-style: none; padding: 0; margin: 2.4rem 0 0; counter-reset: step; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .ct-frame .mini li { counter-increment: step; border: 1px solid rgba(188, 207, 221, .3); padding: 22px 20px 24px; font-size: .9375rem; line-height: 1.6; }
+  .ct-frame .mini li::before { content: '0' counter(step); display: block; font: 500 .75rem var(--sans); letter-spacing: .22em; color: var(--milk); margin-bottom: 12px; }
+  .ct-frame .mini b { display: block; margin-bottom: 6px; }
+  /* Email sits under a divider */
+  .ct-frame .lbl { margin: 2.2rem 0 .4rem; padding-top: 1.8rem; border-top: 1px solid rgba(188, 207, 221, .25); }
 }
 @media (max-width: 760px) {
-  .ct-frame { display: block; }
-  .ct-frame > .mini { margin-top: 1.6rem; }
+  .ct-frame { padding: 48px var(--gut); }
+  .ct-frame .mini { grid-template-columns: 1fr; gap: 12px; }
   .chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 420px) { .chips { grid-template-columns: 1fr; } }

@@ -613,3 +613,8 @@ h3 { font-size: clamp(1.2rem, 1.1rem + .4vw, 1.4rem); letter-spacing: .06em; }
   .logo b { font-size: 1.7rem; }
   .logo i { height: 1.5rem; }
 }
+
+/* ---------- Approved logo: locked to Gilda Display at its approved size, whatever the heading font ---------- */
+.logo b { font-family: 'Gilda Display', 'Didot', Georgia, serif; font-size: 2rem; letter-spacing: 0; }
+.logo i { height: 2rem; }
+@media (max-width: 760px) { .logo b { font-size: 1.6rem; } .logo i { height: 1.6rem; } }

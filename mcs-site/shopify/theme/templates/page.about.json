@@ -14,7 +14,7 @@
         "crumb_parent": "",
         "crumb_parent_link": "",
         "crumb_current": "",
-        "image": "shopify://shop_images/mcs-stock-book-stack.jpg",
+        "image": "shopify://shop_images/mcs-stock-laptop-desk.jpg",
         "label": "About the studio",
         "heading": "SHOPIFY DEVELOPMENT WITH A CLEAR PURPOSE",
         "text": "We help product businesses build stores that make complex catalogues easy to browse, search and buy from."
@@ -23,7 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
-        "image": "shopify://shop_images/mcs-stock-laptop-cardigan.jpg",
+        "image": "shopify://shop_images/mcs-stock-pampas-laptop.jpg",
         "script": "",
         "label": "Our story",
         "heading": "GREAT PRODUCTS DESERVE A STORE THAT WORKS",

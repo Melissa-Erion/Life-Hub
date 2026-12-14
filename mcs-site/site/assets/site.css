@@ -76,11 +76,18 @@ h3 { font-size: clamp(1.15rem, 1.05rem + .35vw, 1.35rem); letter-spacing: .1em; 
 .dd { position: relative; display: flex; align-items: center; }
 .dd-btn { width: 30px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; color: inherit; }
 .dd-btn svg { width: 10px; }
-.dd-menu { position: absolute; top: calc(100% + 18px); left: -28px; width: 320px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); padding: 8px 0; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: .2s; }
-.dd-menu::before { content: ''; position: absolute; inset: -20px 0 auto; height: 20px; }
+.dd-menu { position: absolute; top: calc(100% + 22px); left: -32px; width: 360px; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--milk); box-shadow: var(--shadow); padding: 22px 26px 26px; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: .2s; z-index: 20; }
+.dd-menu::before { content: ''; position: absolute; inset: -26px 0 auto; height: 26px; }
 .dd:hover .dd-menu, .dd:focus-within .dd-menu, .dd.open .dd-menu { opacity: 1; visibility: visible; transform: none; }
-.dd-menu a { display: block; padding: 12px 28px; text-decoration: none; font-size: .95rem; }
-.dd-menu a:hover { background: var(--dust); }
+.dd-lbl { margin: 0 0 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font: 500 .75rem var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ocean); }
+.dd-menu a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 4px; border-bottom: 1px solid var(--dust); text-decoration: none; font: 400 .9375rem/1.4 var(--sans); color: var(--ink); transition: color .2s, padding .2s; }
+.dd-menu a::after { content: '\2192'; font-size: .9rem; color: var(--ocean); opacity: 0; transform: translateX(-6px); transition: .2s; }
+.dd-menu a:hover, .dd-menu a:focus-visible { padding-left: 10px; color: var(--night); }
+.dd-menu a:hover::after, .dd-menu a:focus-visible::after { opacity: 1; transform: none; }
+.dd-menu a:last-of-type { border-bottom: 0; }
+.dd-menu a.dd-all { order: 99; margin-top: 16px; justify-content: center; padding: 14px 18px; border: 0; background: var(--night); color: #fff; font: 500 .8125rem var(--sans); letter-spacing: .2em; text-transform: uppercase; }
+.dd-menu a.dd-all::after { content: none; }
+.dd-menu a.dd-all:hover, .dd-menu a.dd-all:focus-visible { padding-left: 18px; background: var(--char); color: #fff; }
 .cart-btn { position: relative; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; color: inherit; }
 .cart-btn svg { width: 22px; }
 .cart-n { position: absolute; top: 2px; right: 0; min-width: 18px; height: 18px; border-radius: 9px; background: var(--night); color: #fff; font-size: .7rem; line-height: 18px; text-align: center; transform: scale(0); transition: transform .2s; }

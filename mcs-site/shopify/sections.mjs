@@ -42,7 +42,7 @@ export const SECTIONS = {
     {%- for l in section.settings.menu_left.links -%}
       {%- if l.links.size > 0 -%}
         <div class="dd"><a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a><button class="dd-btn" aria-expanded="false" aria-controls="dd-{{ forloop.index }}" aria-label="Show {{ l.title | escape }}"><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
-          <div class="dd-menu" id="dd-{{ forloop.index }}">{% for c in l.links %}<a href="{{ c.url }}">{{ c.title }}</a>{% endfor %}</div></div>
+          <div class="dd-menu" id="dd-{{ forloop.index }}"><p class="dd-lbl">{{ l.title }}</p>{% for c in l.links %}{% assign t = c.title | downcase %}{% if t contains 'all ' %}<a class="dd-all" href="{{ c.url }}">{{ c.title }}</a>{% else %}<a href="{{ c.url }}">{{ c.title }}</a>{% endif %}{% endfor %}</div></div>
       {%- else -%}
         <a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a>
       {%- endif -%}

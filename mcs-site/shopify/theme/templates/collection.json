@@ -1,0 +1,47 @@
+{
+  "sections": {
+    "main-collection-banner_1": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "main-collection-product-grid_2": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "columns_mobile": "1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 24,
+        "padding_bottom": 72,
+        "products_per_page": 12,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true
+      }
+    },
+    "band_3": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "NEED SOMETHING CUSTOM?",
+        "text": "If a template or package is close but not quite right, tell us what you need. We respond to every inquiry within two business days.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "main-collection-banner_1",
+    "main-collection-product-grid_2",
+    "band_3"
+  ]
+}

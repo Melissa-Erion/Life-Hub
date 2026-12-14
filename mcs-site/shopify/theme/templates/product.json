@@ -1,0 +1,95 @@
+{
+  "sections": {
+    "main-product_1": {
+      "type": "main-product",
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 56,
+        "padding_bottom": 56
+      },
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description"
+      ]
+    },
+    "related-products_2": {
+      "type": "related-products",
+      "settings": {
+        "columns_mobile": "1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 3,
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "band_3": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Let’s begin",
+        "heading": "QUESTIONS BEFORE YOU BUY?",
+        "text": "Tell us about your store and we will help you choose. We respond to every inquiry within two business days.",
+        "btn_label": "Book a consultation",
+        "btn_link": "/pages/contact"
+      }
+    }
+  },
+  "order": [
+    "main-product_1",
+    "related-products_2",
+    "band_3"
+  ]
+}

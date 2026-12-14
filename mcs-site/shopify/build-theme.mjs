@@ -187,6 +187,23 @@ tpl('page.json', [sec('mcs-page', {})]);
 tpl('blog.json', [sec('mcs-blog', {}), cta('NEED A HAND WITH YOUR STORE?', 'If an article describes a problem you are facing, tell us about it. We respond to every inquiry within two business days.')]);
 tpl('article.json', [sec('mcs-article', {}), cta('WANT THIS DONE FOR YOUR STORE?', 'Tell us about your store and what you need completed. We respond to every inquiry within two business days.')]);
 
+/* ---------- Shop pages: Dawn sections with studio settings ---------- */
+const grid = { columns_mobile: '1', image_ratio: 'square', image_shape: 'default', show_secondary_image: false, show_vendor: false, show_rating: false, padding_top: 24, padding_bottom: 72 };
+tpl('collection.json', [
+  sec('main-collection-banner', { show_collection_description: true, show_collection_image: false, color_scheme: 'scheme-1' }),
+  sec('main-collection-product-grid', { ...grid, products_per_page: 12, columns_desktop: 3, color_scheme: 'scheme-1', quick_add: 'none', enable_filtering: true, filter_type: 'horizontal', enable_sorting: true }),
+  cta('NEED SOMETHING CUSTOM?', 'If a template or package is close but not quite right, tell us what you need. We respond to every inquiry within two business days.'),
+]);
+tpl('search.json', [sec('main-search', { ...grid, columns_desktop: 3, enable_filtering: true, filter_type: 'horizontal', enable_sorting: true, article_show_date: true, article_show_author: false })]);
+tpl('product.json', [
+  { type: 'main-product', settings: { enable_sticky_info: true, color_scheme: 'scheme-1', media_size: 'large', constrain_to_viewport: true, media_fit: 'contain', gallery_layout: 'stacked', mobile_thumbnails: 'hide', media_position: 'left', image_zoom: 'lightbox', hide_variants: true, enable_video_looping: false, padding_top: 56, padding_bottom: 56 },
+    blocks: { title: { type: 'title', settings: {} }, price: { type: 'price', settings: {} }, variant_picker: { type: 'variant_picker', settings: { picker_type: 'button', swatch_shape: 'circle' } }, quantity_selector: { type: 'quantity_selector', settings: {} }, buy_buttons: { type: 'buy_buttons', settings: { show_dynamic_checkout: false, show_gift_card_recipient: true } }, description: { type: 'description', settings: {} } },
+    block_order: ['title', 'price', 'variant_picker', 'quantity_selector', 'buy_buttons', 'description'] },
+  sec('related-products', { ...grid, heading: 'You may also like', heading_size: 'h2', products_to_show: 3, columns_desktop: 3, color_scheme: 'scheme-1', padding_top: 72 }),
+  cta('QUESTIONS BEFORE YOU BUY?', 'Tell us about your store and we will help you choose. We respond to every inquiry within two business days.'),
+]);
+tpl('404.json', [sec('mcs-band', { label: 'Page not found', heading: 'THIS PAGE HAS MOVED', text: 'The page you were looking for is no longer here. Start from the home page or browse our services.', btn_label: 'Back to home', btn_link: '/' })]);
+
 /* ---------- Theme settings: brand colours and fonts for every Dawn page (cart, products, search) ---------- */
 const scheme = (background, text, button, button_label, secondary_button_label) => ({ settings: { background, background_gradient: '', text, button, button_label, secondary_button_label, shadow: '#22282C' } });
 const base = JSON.parse(readFileSync(join(here, 'src/settings_base.json'), 'utf8'));
@@ -194,7 +211,7 @@ base.current = {
   ...base.presets.Dawn,
   favicon: 'shopify://shop_images/favicon-512.png',
   type_header_font: 'montserrat_n4', type_body_font: 'raleway_n4', page_width: 1400,
-  variant_pills_radius: 0, badge_corner_radius: 0, buttons_radius: 0, inputs_radius: 0,
+  variant_pills_radius: 0, badge_corner_radius: 0, spacing_grid_horizontal: 28, spacing_grid_vertical: 32, buttons_radius: 0, inputs_radius: 0,
   social_facebook_link: 'https://www.facebook.com/profile.php?id=61574715098345',
   social_instagram_link: 'https://www.instagram.com/mcreative.studio_/',
   social_tiktok_link: 'https://www.tiktok.com/@mcreative.studio?is_from_webapp=1&sender_device=pc',

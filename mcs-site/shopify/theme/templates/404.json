@@ -1,0 +1,17 @@
+{
+  "sections": {
+    "band_1": {
+      "type": "mcs-band",
+      "settings": {
+        "label": "Page not found",
+        "heading": "THIS PAGE HAS MOVED",
+        "text": "The page you were looking for is no longer here. Start from the home page or browse our services.",
+        "btn_label": "Back to home",
+        "btn_link": "/"
+      }
+    }
+  },
+  "order": [
+    "band_1"
+  ]
+}

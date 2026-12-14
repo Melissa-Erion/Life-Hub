@@ -553,3 +553,10 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--n
   .toggles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .toggles a, .toggles button { justify-content: center; padding: 0 .6rem; font-size: .6875rem; letter-spacing: .1em; }
 }
+
+/* The header's blur makes it the containing block for fixed children, which squeezed the phone menu
+   into the header. Use a solid header on smaller screens so the menu can fill the screen. */
+@media (max-width: 980px) {
+  .hd { background: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .mnav { height: calc(100dvh - 77px); }
+}

@@ -128,7 +128,7 @@ h3 { font-size: clamp(1.15rem, 1.05rem + .35vw, 1.35rem); letter-spacing: .1em; 
 
 /* ---------- Split hero ---------- */
 .hero { background: var(--dust); padding: 0; }
-.hero-in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); max-width: 1440px; margin: 0 auto; min-height: min(720px, calc(100svh - 120px)); }
+.hero-in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); max-width: 1680px; margin: 0 auto; min-height: min(720px, calc(100svh - 120px)); }
 .hero-ph { min-height: 420px; }
 .hero-pn { background: var(--night); color: #fff; display: grid; place-items: center; padding: clamp(28px, 4vw, 56px); }
 .hero-box { width: 100%; height: 100%; border: 1px solid rgba(188, 207, 221, .35); padding: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }

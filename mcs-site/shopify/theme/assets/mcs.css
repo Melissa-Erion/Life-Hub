@@ -128,7 +128,7 @@ h3 { font-size: clamp(18.4px, 16.8px + .35vw, 21.6px); letter-spacing: .1em; }
 
 /* ---------- Split hero ---------- */
 .hero { background: var(--dust); padding: 0; }
-.hero-in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); max-width: 1440px; margin: 0 auto; min-height: min(720px, calc(100svh - 120px)); }
+.hero-in { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); max-width: 1680px; margin: 0 auto; min-height: min(720px, calc(100svh - 120px)); }
 .hero-ph { min-height: 420px; }
 .hero-pn { background: var(--night); color: #fff; display: grid; place-items: center; padding: clamp(28px, 4vw, 56px); }
 .hero-box { width: 100%; height: 100%; border: 1px solid rgba(188, 207, 221, .35); padding: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
@@ -780,12 +780,12 @@ body { letter-spacing: normal; }
 /* Service rows with the photo on the right: keep the name tag clear of the text box */
 .feat.flip .feat-tag { left: auto; right: 24px; }
 
-/* Wide screens: the whole site sits in a centred 1440px column so coloured bands never stretch edge to edge */
-@media (min-width: 1441px) {
+/* Wide screens: the whole site sits in a centred 1680px column so coloured bands never stretch edge to edge */
+@media (min-width: 1681px) {
   html body { background: #D9DFE3; }
-  .shopify-section { max-width: 1440px; margin-inline: auto; background: var(--bg); box-shadow: 1px 0 0 rgba(34, 40, 44, .06), -1px 0 0 rgba(34, 40, 44, .06); }
+  .shopify-section { max-width: 1680px; margin-inline: auto; background: var(--bg); box-shadow: 1px 0 0 rgba(34, 40, 44, .06), -1px 0 0 rgba(34, 40, 44, .06); }
 }
-@media (min-width: 1441px) { .shopify-section { width: 100%; } }
+.shopify-section { width: 100%; }
 /* Dawn's own pages (collections, products, search) use the site's heading style */
 .collection-hero__title, .main-page-title, .title--primary { font-family: Montserrat, sans-serif; text-transform: uppercase; letter-spacing: .08em; font-weight: 400; font-size: clamp(28px, 22px + 1.6vw, 44px); }
 .card__heading { font-family: Montserrat, sans-serif; letter-spacing: .04em; font-size: 15px; line-height: 1.4; }

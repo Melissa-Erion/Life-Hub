@@ -618,3 +618,20 @@ h3 { font-size: clamp(1.2rem, 1.1rem + .4vw, 1.4rem); letter-spacing: .06em; }
 .logo b { font-family: 'Gilda Display', 'Didot', Georgia, serif; font-size: 2rem; letter-spacing: 0; }
 .logo i { height: 2rem; }
 @media (max-width: 760px) { .logo b { font-size: 1.6rem; } .logo i { height: 1.6rem; } }
+
+/* ---------- Montserrat headings (logo stays locked to its own font) ---------- */
+h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; letter-spacing: .08em; line-height: 1.22; }
+h1 { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.3rem); }
+h2 { font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.5rem); }
+h3 { font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); letter-spacing: .14em; font-weight: 500; }
+.col h3 { font-size: 1.2rem; }
+.feat-box h2 { font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
+.pd-buy h1, .ct-frame h1 { font-size: clamp(1.8rem, 1.5rem + 1.1vw, 2.5rem); }
+.offset-box .quote, .faq summary { font-family: 'Montserrat', sans-serif; letter-spacing: .01em; }
+.offset-box .quote { font-size: clamp(1.1rem, 1rem + .4vw, 1.3rem); line-height: 1.5; }
+.faq summary { font-size: 1.05rem; }
+@media (max-width: 980px) { .mnav a { font-family: 'Montserrat', sans-serif; font-size: 1.25rem; letter-spacing: .1em; } }
+@media (max-width: 760px) {
+  h1 { font-size: 1.85rem; letter-spacing: .06em; }
+  h2 { font-size: 1.5rem; letter-spacing: .06em; }
+}

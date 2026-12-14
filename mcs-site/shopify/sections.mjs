@@ -59,7 +59,11 @@ export const SECTIONS = {
 </div>
 <nav class="mnav" id="mnav" aria-label="Mobile">
   {%- for l in section.settings.menu_left.links -%}
-    <a href="{{ l.url }}">{{ l.title }}</a>{% for c in l.links %}<a class="sub" href="{{ c.url }}">{{ c.title }}</a>{% endfor %}
+    {%- if l.links.size > 0 -%}
+    <details class="mn-grp"><summary>{{ l.title }}<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></summary><div class="mn-sub">{% for c in l.links %}{% assign t = c.title | downcase %}{% if t contains 'all ' %}<a class="dd-all" href="{{ c.url }}">{{ c.title }}</a>{% else %}<a href="{{ c.url }}">{{ c.title }}</a>{% endif %}{% endfor %}</div></details>
+    {%- else -%}
+    <a href="{{ l.url }}">{{ l.title }}</a>
+    {%- endif -%}
   {%- endfor -%}
   {%- for l in section.settings.menu_right.links -%}<a href="{{ l.url }}">{{ l.title }}</a>{%- endfor -%}
   {%- if section.settings.button_label != blank -%}<a class="btn" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>{%- endif -%}

@@ -1,13 +1,14 @@
 # M Creative Studio
 
-> A brand and digital marketing studio for service-based businesses. Strategic web design, SEO and AI search optimization, social media and content, delivered from a single strategy. Based in Canada, working with clients across North America. Contact: hello@mcreativestudio.ca
+> A Shopify and ecommerce studio for product businesses: store design and development, catalogue architecture, SEO and AI search visibility, store management and content. Based in Canada, working with clients across North America. Contact: hello@mcreativestudio.ca
 
 ## Services
-- [Website Design & Development](https://mcreativestudio.ca/services/web-design.html): Custom websites on Showit, Wix, Squarespace or Webflow, designed to position you as the premium choice and convert visitors into inquiries. From $4,800.
-- [SEO & AI Search Optimization](https://mcreativestudio.ca/services/seo-geo.html): Technical SEO, strategic content and structured data that earn your business a place in Google results and AI-generated answers. From $1,450 / month.
-- [Social Media Management](https://mcreativestudio.ca/services/social-media.html): Strategy, content calendars, design, captions, scheduling and community management for Instagram, TikTok, LinkedIn and Pinterest. From $1,600 / month.
-- [Content Creation](https://mcreativestudio.ca/services/content-creation.html): Brand photography direction, short-form video, website and sales copy, email newsletters and lead magnets. From $1,200 / month.
-- [Brand & Marketing Strategy](https://mcreativestudio.ca/services/strategy.html): Positioning, messaging, offer architecture and a 90-day marketing plan that aligns every channel behind one goal. From $1,850.
+- [Shopify Store Design & Development](https://mcreativestudio.ca/services/shopify-development.html): Custom Shopify storefronts, from architecture and theme development to catalogue setup and launch. From $3,500.
+- [Ecommerce Catalogue Development](https://mcreativestudio.ca/services/catalogue.html): Taxonomy, product data and metafield architecture for large, technical or supplier-driven catalogues. From $1,500.
+- [SEO & GEO Search Visibility](https://mcreativestudio.ca/services/seo-geo.html): Technical SEO, on-page optimization, ecommerce search and content for Google and AI-assisted search. From $900 / month.
+- [Shopify Store Management](https://mcreativestudio.ca/services/store-management.html): Retained Shopify support for products, merchandising, promotions, storefront changes and QA. From $450 / month.
+- [Content Creation & Scheduling](https://mcreativestudio.ca/services/content.html): Monthly planning, copywriting, design, short-form video editing and scheduling across your channels. From $950 / month.
+- [Local SEO & Website Care](https://mcreativestudio.ca/services/local-seo.html): Website care, local SEO, AI search readiness and Google Business Profile management in one plan. From $750 / month.
 
 ## Template shop
 - [Quietude](https://mcreativestudio.ca/shop/quietude.html): Showit website template for coaches, consultants and therapists. CAD $289.

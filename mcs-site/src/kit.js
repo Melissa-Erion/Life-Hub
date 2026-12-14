@@ -10,11 +10,12 @@ export const photo = (tone = '', cls = '') => `<div class="photo ${tone} ${cls}"
 
 /* Thin line icons */
 const I = {
-  'web-design': '<rect x="3" y="4.5" width="18" height="14" rx="1"/><path d="M3 8.5h18M6 6.5h.01M8 6.5h.01M7 12h5M7 14.5h3M14.5 11.5h3v4h-3z"/>',
+  'shopify-development': '<path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8M9.5 13.5l-1.5 1.5 1.5 1.5M14.5 13.5l1.5 1.5-1.5 1.5"/>',
+  catalogue: '<rect x="3.5" y="3.5" width="7" height="7" rx=".5"/><rect x="13.5" y="3.5" width="7" height="7" rx=".5"/><rect x="3.5" y="13.5" width="7" height="7" rx=".5"/><path d="M13.5 15h7M13.5 18h5"/>',
   'seo-geo': '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5M8 10.5h5M10.5 8v5"/>',
-  'social-media': '<rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M12 15.6l-2.2-2.1a1.4 1.4 0 0 1 2-2l.2.2.2-.2a1.4 1.4 0 0 1 2 2z"/>',
-  'content-creation': '<path d="M3 8h4l1.5-2h7L17 8h4v11H3z"/><circle cx="12" cy="13" r="3.5"/>',
-  strategy: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+  'store-management': '<path d="M4 9.5L5.5 4h13L20 9.5M4 9.5h16v10.5H4zM9.5 20v-5h5v5"/>',
+  content: '<path d="M3 8h4l1.5-2h7L17 8h4v11H3z"/><circle cx="12" cy="13" r="3.5"/>',
+  'local-seo': '<path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
   mail: '<rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6l8.5 7 8.5-7"/>',
   doc: '<path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 12h6M9 15h4"/>',
   chat: '<path d="M4 5h16v11H9l-5 4z"/>',

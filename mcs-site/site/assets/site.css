@@ -551,7 +551,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--n
 
   /* Shop filters as a tidy two-by-two grid */
   .toggles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .toggles a, .toggles button { justify-content: center; padding: 0 .6rem; font-size: .6875rem; letter-spacing: .1em; }
+  .toggles a, .toggles button { justify-content: center; text-align: center; padding: 0 .6rem; font-size: .6875rem; letter-spacing: .1em; }
 }
 
 /* The header's blur makes it the containing block for fixed children, which squeezed the phone menu
@@ -635,3 +635,7 @@ h3 { font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); letter-spacing: .14em; font
   h1 { font-size: 1.85rem; letter-spacing: .06em; }
   h2 { font-size: 1.5rem; letter-spacing: .06em; }
 }
+
+/* Two-package layout (Local SEO) */
+.pkgs.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 860px; margin-inline: auto; }
+@media (max-width: 600px) { .pkgs.n2 { grid-template-columns: 1fr; } }

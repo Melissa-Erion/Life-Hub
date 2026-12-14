@@ -20,9 +20,9 @@ const splitHero = ({ crumb, lbl, title, text, btns, tone = 'dust', side = 'BRAND
 </div></section>`;
 
 const WAYS = [
-  ['One-time', 'PROJECTS', 'A defined scope, fixed investment and set launch date. Ideal for websites, brand strategy and copywriting.', 'From $1,500'],
-  ['Ongoing', 'RETAINERS', 'A monthly partnership with deliverables, reporting and strategy calls. Ideal for SEO, social media and content.', 'From $850 / month'],
-  ['Accelerated', 'INTENSIVES', 'Focused, high-impact days completed alongside you. Ideal for strategy sessions and Site in a Week.', 'From $1,850'],
+  ['One-time', 'PROJECTS', 'A defined scope, a written proposal and a clear launch date. For Shopify builds, migrations and catalogue work.', 'From $1,500'],
+  ['Ongoing', 'MONTHLY PLANS', 'Retained work with set hours or deliverables and monthly reporting. For SEO, store management, content and local SEO.', 'From $450 / month'],
+  ['Fixed-price', 'PACKAGES', 'Focused setups with a set scope, such as Google Shopping, B2B wholesale, spec sheets and catalogue SEO.', 'From $650'],
 ];
 const ways = () => `<section class="cols3 char"><div class="wrap cols3-in">${WAYS.map(([l, t, d, p]) => `<div class="col"><p class="lbl">${l}</p><h3>${t}</h3><p>${d}</p><b>${p}</b></div>`).join('')}</div></section>`;
 
@@ -79,12 +79,11 @@ ${splitHero({ script: 'welcome', lbl: 'Brand & digital marketing studio', title:
   <div class="svc-pn"><div class="svc-frame">
     <p class="lbl">Services</p>
     <h2>WHAT WE DO</h2>
-    <p>Five core services, each designed to stand on its own and engineered to deliver even more together.</p>
+    <p>Six specialist services for building, structuring, managing and promoting Shopify stores. Each stands on its own, and they work even better together.</p>
     <a class="btn outline-light" href="${r}services.html">View all services</a>
   </div></div>
   <div class="svc-grid">
     ${SERVICES.map((s) => `<a class="svc" href="${r}services/${s.slug}.html">${icon(s.slug)}<h3>${UP(s.name)}</h3><p>${s.card}</p><span>${s.from}</span></a>`).join('')}
-    <a class="svc dark" href="${r}free-guide.html">${icon('doc')}<h3>THE VISIBILITY AUDIT</h3><p>Our complimentary 27-point checklist for diagnosing what is holding your brand back online.</p><span>Download free</span></a>
   </div>
 </div></section>
 
@@ -120,16 +119,16 @@ ${ctaBand(r)}`,
 /* ================= Services overview ================= */
 const services = () => layout({
   path: 'services.html', active: 'services', title: 'Services',
-  desc: 'Website design, SEO and AI search optimization, social media management, content creation and brand strategy for service businesses.',
+  desc: 'Shopify store design and development, ecommerce catalogue development, SEO and GEO, Shopify store management, content creation and local SEO.',
   body: (r) => `
-${splitHero({ tone: 'ocean', crumb: crumbs(r, [['Home', 'index.html'], ['Services', '']]), lbl: 'Services', title: 'STRATEGY, DESIGN AND MARKETING UNDER ONE ROOF', text: 'Five specialized services that stand on their own and deliver even more together. Choose what you need, or let us build your complete digital presence.', btns: book(r) })}
+${splitHero({ tone: 'ocean', crumb: crumbs(r, [['Home', 'index.html'], ['Services', '']]), lbl: 'Services', title: 'BUILD, STRUCTURE, MANAGE AND GROW YOUR STORE', text: 'Six specialist services for product businesses on Shopify, from the first build to the everyday running of the store. Engage one, or combine them where the work overlaps.', btns: book(r) })}
 
 <section class="sec"><div class="wrap">
   <nav class="toggles center" aria-label="Jump to a service">${SERVICES.map((s) => `<a href="#${s.slug}">${s.name}</a>`).join('')}</nav>
   <div class="feats">
   ${SERVICES.map((s, k) => `
     <article class="feat${k % 2 ? ' flip' : ''}" id="${s.slug}">
-      <div class="feat-art">${photo(['dust', 'ocean', 'night', 'dust', 'ocean'][k], 'feat-ph')}<div class="feat-tag">${icon(s.slug)}<span>${UP(s.name)}</span></div></div>
+      <div class="feat-art">${photo(['dust', 'ocean', 'night', 'dust', 'ocean', 'night'][k], 'feat-ph')}<div class="feat-tag">${icon(s.slug)}<span>${UP(s.name)}</span></div></div>
       <div class="feat-box">
         <p class="lbl">${s.from}</p>
         <h2>${UP(s.full)}</h2>
@@ -148,12 +147,20 @@ ${ctaBand(r, 'NOT SURE WHERE TO BEGIN?', 'Book a complimentary consultation. We 
 });
 
 /* ================= Single service ================= */
+const RELATED = {
+  'shopify-development': ['catalogue', 'seo-geo', 'store-management'],
+  catalogue: ['shopify-development', 'seo-geo', 'store-management'],
+  'seo-geo': ['catalogue', 'content', 'local-seo'],
+  'store-management': ['shopify-development', 'catalogue', 'content'],
+  content: ['seo-geo', 'store-management', 'local-seo'],
+  'local-seo': ['seo-geo', 'content', 'shopify-development'],
+};
 const servicePage = (s, k) => layout({
   path: `services/${s.slug}.html`, active: 'services', title: s.full,
-  desc: `${s.full} for service businesses. ${s.card}`,
+  desc: `${s.full} by M Creative Studio. ${s.card}`,
   schema: [faqSchema(s.faq), { '@context': 'https://schema.org', '@type': 'Service', name: s.full, description: s.lead, provider: { '@id': SITE.url + '/#studio' } }],
   body: (r) => `
-${splitHero({ tone: ['dust', 'ocean', 'dust', 'ocean', 'dust'][k], crumb: crumbs(r, [['Home', 'index.html'], ['Services', 'services.html'], [s.name, '']]), lbl: s.full, title: UP(s.title), text: s.sub, btns: `${book(r, 'Book a consultation', `?service=${s.slug}`)}<a class="link-light" href="#packages">View packages</a>` })}
+${splitHero({ tone: ['dust', 'ocean', 'dust', 'ocean', 'dust', 'ocean'][k], crumb: crumbs(r, [['Home', 'index.html'], ['Services', 'services.html'], [s.name, '']]), lbl: s.full, title: UP(s.title), text: s.sub, btns: `${book(r, 'Book a consultation', `?service=${s.slug}`)}<a class="link-light" href="#packages">View packages</a>` })}
 
 <section class="intro-sec"><div class="wrap intro-in">
   <div class="intro-tx">
@@ -168,22 +175,22 @@ ${splitHero({ tone: ['dust', 'ocean', 'dust', 'ocean', 'dust'][k], crumb: crumbs
 
 <section class="sec dust"><div class="wrap">
   ${head('What’s included', 'THE DELIVERABLES', 'Every engagement includes the following. Your package determines the scope and volume.', 'center')}
-  <div class="grid4">${s.included.map(([t, d]) => `<div class="box"><h3>${UP(t)}</h3><p>${d}</p></div>`).join('')}</div>
+  <div class="grid3">${s.included.map(([t, d]) => `<div class="box"><h3>${UP(t)}</h3><p>${d}</p></div>`).join('')}</div>
 </div></section>
 
 <section class="sec white"><div class="wrap">
   ${head('The process', 'HOW WE WORK TOGETHER', '', 'center')}
-  <ol class="process">${s.process.map(([t, w, d], i) => `<li><span class="n">${i + 1}</span><small>${w}</small><h3>${UP(t)}</h3><p>${d}</p></li>`).join('')}</ol>
+  <ol class="process${s.process.length === 4 ? ' four' : ''}">${s.process.map(([t, w, d], i) => `<li><span class="n">${i + 1}</span><small>${w}</small><h3>${UP(t)}</h3><p>${d}</p></li>`).join('')}</ol>
 </div></section>
 
 <section class="sec" id="packages"><div class="wrap">
   ${head('Investment', 'PACKAGES', 'All prices in Canadian dollars. Every engagement begins with a consultation and a fixed, written proposal.', 'center')}
-  <div class="grid3 pkgs">${s.packages.map(([n, p, d, list], i) => `
-    <div class="pkg${i === 1 ? ' hi' : ''}">
-      <p class="lbl">${['Essential', 'Most popular', 'Comprehensive'][i]}</p>
+  <div class="grid3 pkgs${s.packages.length === 2 ? ' n2' : ''}">${s.packages.map(([n, p, d, list, tag], i) => `
+    <div class="pkg${i === 1 && !tag ? ' hi' : ''}">
+      <p class="lbl">${tag || ['Essential', 'Most popular', 'Comprehensive'][i]}</p>
       <h3>${UP(n)}</h3><b class="price">${p}</b><p>${d}</p>
       <ul class="dash">${list.map((x) => `<li>${x}</li>`).join('')}</ul>
-      <a class="btn ${i === 1 ? 'light' : 'outline'} wide" href="${r}contact.html?service=${s.slug}">Inquire now</a>
+      <a class="btn ${i === 1 && !tag ? 'light' : 'outline'} wide" href="${r}contact.html?service=${s.slug}">Inquire now</a>
     </div>`).join('')}</div>
 </div></section>
 
@@ -194,7 +201,7 @@ ${splitHero({ tone: ['dust', 'ocean', 'dust', 'ocean', 'dust'][k], crumb: crumbs
 
 <section class="sec dust"><div class="wrap">
   ${head('Explore more', 'COMPLEMENTARY SERVICES', '', 'center')}
-  <div class="grid4">${SERVICES.filter((x) => x.slug !== s.slug).map((x) => `<a class="box link" href="${r}services/${x.slug}.html">${icon(x.slug)}<h3>${UP(x.name)}</h3><p>${x.card}</p><em>${x.from}</em></a>`).join('')}</div>
+  <div class="grid3">${RELATED[s.slug].map((k) => SERVICES.find((x) => x.slug === k)).map((x) => `<a class="box link" href="${r}services/${x.slug}.html">${icon(x.slug)}<h3>${UP(x.name)}</h3><p>${x.card}</p><em>${x.from}</em></a>`).join('')}</div>
 </div></section>
 
 ${ctaBand(r, 'READY TO GET STARTED?', `Book a complimentary consultation to discuss your goals and whether ${s.full.toLowerCase()} is the right next step for your business.`)}`,
@@ -205,7 +212,7 @@ const SHOP_FAQ = [
   ['How will I receive my template?', 'Immediately after checkout, you will receive an email containing your files or a link that adds the template directly to your Showit, Squarespace, Wix or Canva account.'],
   ['Do I need design experience?', 'No. Every template includes a step-by-step guide and video walkthroughs covering colours, fonts, imagery and copy.'],
   ['Can I use a template for a client project?', 'Each licence covers one business. Designers building for clients should purchase one licence per client.'],
-  ['Can you customize a template for me?', 'Yes. With Site in a Week, our team tailors any website template to your brand and content in five days.'],
+  ['Can you customize a template for me?', 'Yes. Customization is quoted as a small fixed-scope project. Send us the template and what you would like changed.'],
   ['What is your refund policy?', 'Because templates are digital products delivered instantly, all sales are final. If anything does not work as described, contact us and we will resolve it promptly.'],
 ];
 
@@ -233,7 +240,7 @@ ${splitHero({ tone: 'dust', crumb: crumbs(r, [['Home', 'index.html'], ['Shop', '
 
 <section class="sec white"><div class="wrap faq-wrap">${head('FAQ', 'SHOP QUESTIONS', '')}${faqList(SHOP_FAQ)}</div></section>
 
-${ctaBand(r, 'PREFER A CUSTOM FINISH?', 'With Site in a Week, our team tailors any website template to your brand, content and imagery in just five days. $2,900.')}`,
+${ctaBand(r, 'PREFER A CUSTOM FINISH?', 'Our team can tailor any template to your brand, content and imagery as a small fixed-scope project. Book a consultation for a quote.')}`,
 });
 
 /* ================= Product ================= */

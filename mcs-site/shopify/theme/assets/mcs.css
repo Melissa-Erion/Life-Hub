@@ -1009,3 +1009,24 @@ a.bx, a.bx * { text-decoration: none !important; }
   .head.center::after { margin-inline: auto !important; }
   .svc h3 { font-size: 16px; }
 }
+
+/* ===== Blue as accent only: greyish-white and light charcoal lead ===== */
+.hero-pn { background: var(--dust); }
+.hero-box { border-color: var(--ocean); }
+.hero .script { color: var(--ocean); }
+.hero .lbl { color: var(--char); }
+/* Mid-page bands: light charcoal, milky blue on the small details */
+.band.grey { background: var(--char); color: #fff; }
+.band.grey h2 { color: #fff; }
+.band.grey .lbl { color: var(--milk); }
+.band.grey p:not(.lbl) { color: rgba(255, 255, 255, .8); }
+.band.grey .btn { background: var(--milk); color: var(--night); border-color: var(--milk); }
+.band.grey .btn:hover { background: #fff; border-color: #fff; color: var(--night); }
+/* The last band on a page sits above the dark footer: keep it light */
+main > .shopify-section:last-child .band.grey { background: var(--dust); color: var(--ink); border-top: 1px solid var(--line); }
+main > .shopify-section:last-child .band.grey h2 { color: var(--night); }
+main > .shopify-section:last-child .band.grey .lbl { color: var(--ocean); }
+main > .shopify-section:last-child .band.grey p:not(.lbl) { color: var(--ink-2); }
+main > .shopify-section:last-child .band.grey .btn { background: var(--night); color: #fff; border-color: var(--night); }
+main > .shopify-section:last-child .band.grey .btn:hover { background: transparent; color: var(--night); }
+main > .shopify-section:last-child .band.grey .band-in::before { content: ''; display: block; width: 56px; height: 2px; background: var(--milk); margin: 0 auto 28px; }

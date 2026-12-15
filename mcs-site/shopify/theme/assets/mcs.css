@@ -1002,3 +1002,10 @@ a.bx, a.bx * { text-decoration: none !important; }
   .svc h3 { font-size: .9375rem; letter-spacing: .12em; line-height: 1.4; }
   .svc span { font-size: .75rem; letter-spacing: .14em; }
 }
+@media (max-width: 760px) {
+  .hero .lbl { letter-spacing: .16em; }
+  .head, .faq-wrap > div:first-child { text-align: center; }
+  .head h2, .head .intro { margin-inline: auto !important; }
+  .head.center::after { margin-inline: auto !important; }
+  .svc h3 { font-size: 1rem; }
+}

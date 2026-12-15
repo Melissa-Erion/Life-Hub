@@ -181,3 +181,75 @@ a.bx, a.bx * { text-decoration: none !important; }
 .mcs-quote-ready ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
 .mcs-quote-ready li { position: relative; padding: 13px 0 13px 34px; border-bottom: 1px solid var(--line); }
 .mcs-quote-ready li::before { content: ''; position: absolute; left: 0; top: 50%; width: 18px; height: 1px; background: var(--ocean); }
+
+/* ===== Colour balance: milky blue leads, charcoal as accent ===== */
+/* Hero panel */
+.hero-pn { background: var(--milk); color: var(--ink); }
+.hero-box { border-color: rgba(34, 40, 44, .22); }
+.hero h1 { color: var(--night); }
+.hero .lbl { color: var(--char); }
+.hero .script { color: #fff; }
+.hero .sub { color: #3A4045; }
+.hero .crumbs { color: var(--ink); }
+.hero .btn { background: var(--night); color: #fff; border-color: var(--night); }
+.hero .btn:hover { background: transparent; color: var(--night); }
+.hero .link-light { color: var(--night); border-color: var(--night); }
+/* Bands */
+.band.grey { background: var(--milk); color: var(--ink); }
+.band.grey h2 { color: var(--night); }
+.band.grey .lbl { color: var(--char); }
+.band.grey p:not(.lbl) { color: #3A4045; }
+.band.grey .btn { background: var(--night); color: #fff; border-color: var(--night); }
+.band.grey .btn:hover { background: transparent; color: var(--night); }
+/* Services panel: light charcoal */
+.svc-pn { background: var(--char); }
+/* Checklist: white card on soft grey */
+.optin { background: var(--dust); color: var(--ink); }
+.optin-frame { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--milk); box-shadow: var(--shadow); }
+.optin h2 { color: var(--night); }
+.optin .intro, .optin .checks-list { color: var(--ink-2); }
+.optin .pill { color: var(--char); border-color: var(--milk); background: rgba(188, 207, 221, .25); }
+.optin .btn { background: var(--night); color: #fff; border-color: var(--night); }
+.optin .btn:hover { background: transparent; color: var(--night); }
+.optin input { background: #fff; border-color: var(--line); color: var(--ink); }
+.optin input::placeholder { color: var(--ink-2); }
+/* Pricing columns: white cards */
+.cols3 { background: var(--bg); color: var(--ink); }
+.cols3-in { gap: 24px; }
+.col { background: #fff; border: 1px solid var(--line) !important; border-top: 3px solid var(--milk) !important; box-shadow: var(--shadow); padding: clamp(32px, 3vw, 44px) clamp(24px, 2.6vw, 36px) !important; }
+.col h3 { color: var(--night); }
+.col p:not(.lbl) { color: var(--ink-2); }
+.col .lbl { color: var(--ocean); }
+.col b { color: var(--night); display: inline-block; padding-bottom: 4px; border-bottom: 1px solid var(--milk); }
+
+/* ===== Phone layout ===== */
+@media (max-width: 760px) {
+  :root { --gut: 24px; }
+  /* Hero: photo on top, panel as a card overlapping it */
+  .hero { background: var(--bg); padding-bottom: 8px; }
+  .hero-ph { aspect-ratio: 4 / 3; }
+  .hero-pn { position: relative; z-index: 1; margin: -56px 16px 0; padding: 12px; box-shadow: var(--shadow); }
+  .hero-box { border: 1px solid rgba(34, 40, 44, .22); padding: 40px 22px 44px; align-items: center; text-align: center; }
+  .hero .crumbs, .hero .btns { justify-content: center; }
+  .hero .btns { flex-direction: column; gap: 18px; }
+  /* Section headings and bands centred */
+  .band { text-align: center; }
+  .band p:not(.lbl) { margin-inline: auto; }
+  .optin { padding-block: 56px; }
+  .optin-frame { padding: 40px 22px 44px; text-align: center; }
+  .optin h2, .optin .intro { margin-inline: auto; }
+  .optin .pill { margin-left: 0; }
+  .col { text-align: center; }
+  .cols3-in { gap: 16px; }
+  .col { border-top: 3px solid var(--milk) !important; padding-top: 32px !important; }
+  /* Services: separate boxes, two per row */
+  .svc-in { background: none; box-shadow: none; gap: 12px; }
+  .svc-frame { align-items: center; text-align: center; padding: 44px 22px; }
+  .svc-pn { padding: 12px; }
+  .svc-frame { border: 1px solid rgba(188, 207, 221, .35); }
+  .svc-grid, .svc-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .svc { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--milk); align-items: center; text-align: center; padding: 26px 14px 24px; }
+  .svc p { display: none; }
+  .svc h3 { font-size: .9375rem; letter-spacing: .12em; line-height: 1.4; }
+  .svc span { font-size: .75rem; letter-spacing: .14em; }
+}

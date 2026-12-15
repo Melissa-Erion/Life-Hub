@@ -14,7 +14,7 @@
         "crumb_parent": "Services",
         "crumb_parent_link": "/pages/services",
         "crumb_current": "Catalogue Development",
-        "image": "shopify://shop_images/mcs-stock-vase-grey.jpg",
+        "image": "shopify://shop_images/mcs-studio-p2.jpg",
         "label": "Ecommerce Catalogue Development",
         "heading": "PRODUCT DATA THAT HOLDS UP AS YOUR CATALOGUE GROWS",
         "text": "Taxonomy, collections, attributes and metafields for complex Shopify stores, so browsing, filtering, feeds and search all work from the same clean structure."
@@ -23,7 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
-        "image": "shopify://shop_images/mcs-stock-laptop-desk.jpg",
+        "image": "shopify://shop_images/mcs-studio-p5.jpg",
         "script": "",
         "label": "Our approach",
         "heading": "STRUCTURE BEHIND EVERY STOREFRONT",

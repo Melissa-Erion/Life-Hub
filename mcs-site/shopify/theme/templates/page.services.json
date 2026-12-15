@@ -14,7 +14,7 @@
         "crumb_parent": "",
         "crumb_parent_link": "",
         "crumb_current": "",
-        "image": "shopify://shop_images/mcs-stock-mug-notebook.jpg",
+        "image": "shopify://shop_images/mcs-studio-p2.jpg",
         "label": "Services",
         "heading": "BUILD, STRUCTURE, MANAGE AND GROW YOUR STORE",
         "text": "Six specialist services for product businesses on Shopify, from the first build to the everyday running of the store. Engage one, or combine them where the work overlaps."
@@ -29,7 +29,7 @@
         "feature_20": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/mcs-stock-laptop-knit.jpg",
+            "image": "shopify://shop_images/mcs-studio-p1.jpg",
             "short": "Shopify Development",
             "anchor": "shopify-development",
             "icon": "shopify-development",
@@ -45,7 +45,7 @@
         "feature_21": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/mcs-stock-vase-grey.jpg",
+            "image": "shopify://shop_images/mcs-studio-p2.jpg",
             "short": "Catalogue Development",
             "anchor": "catalogue",
             "icon": "catalogue",
@@ -61,7 +61,7 @@
         "feature_22": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/mcs-stock-laptop-marble.jpg",
+            "image": "shopify://shop_images/mcs-studio-p5.jpg",
             "short": "SEO & GEO",
             "anchor": "seo-geo",
             "icon": "seo-geo",
@@ -77,7 +77,7 @@
         "feature_23": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/mcs-stock-floral-notebook.jpg",
+            "image": "shopify://shop_images/mcs-studio-p3.jpg",
             "short": "Store Management",
             "anchor": "store-management",
             "icon": "store-management",
@@ -93,7 +93,7 @@
         "feature_24": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/mcs-stock-laptop-sofa.jpg",
+            "image": "shopify://shop_images/mcs-studio-p4.jpg",
             "short": "Content",
             "anchor": "content",
             "icon": "content",
@@ -109,7 +109,7 @@
         "feature_25": {
           "type": "feature",
           "settings": {
-            "image": "shopify://shop_images/mcs-stock-phone-mug.jpg",
+            "image": "shopify://shop_images/mcs-studio-p3.jpg",
             "short": "Local SEO",
             "anchor": "local-seo",
             "icon": "local-seo",

@@ -14,7 +14,7 @@
         "crumb_parent": "",
         "crumb_parent_link": "",
         "crumb_current": "",
-        "image": "shopify://shop_images/mcs-stock-white-vase.jpg",
+        "image": "shopify://shop_images/mcs-studio-p1.jpg",
         "label": "Shopify & ecommerce studio",
         "heading": "SHOPIFY STORES BUILT FOR COMPLEX CATALOGUES",
         "text": "Store design, product data and search visibility for equipment suppliers, manufacturers and specialist product businesses across Canada."
@@ -23,7 +23,7 @@
     "intro_2": {
       "type": "mcs-intro",
       "settings": {
-        "image": "shopify://shop_images/mcs-stock-floral-notebook.jpg",
+        "image": "shopify://shop_images/a-plain-blue-wooden-door.jpg",
         "script": "hello there",
         "label": "",
         "heading": "YOUR PRODUCTS ARE TECHNICAL. YOUR STORE SHOULD MAKE THEM EASY TO BUY.",
@@ -50,7 +50,7 @@
     "thought_4": {
       "type": "mcs-thought",
       "settings": {
-        "image": "shopify://shop_images/mcs-stock-planner-desk.jpg",
+        "image": "shopify://shop_images/mcs-studio-p3.jpg",
         "heading": "IF YOU’VE EVER THOUGHT…",
         "items": "Our catalogue has outgrown our store.\nCustomers can’t find the right part, even when we stock it.\nEvery supplier file arrives in a different format.\nCompetitors with smaller ranges rank above us on Google.",
         "note": "You’re in the right place. These are exactly the problems we solve.",

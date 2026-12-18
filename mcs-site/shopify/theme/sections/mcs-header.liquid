@@ -1,5 +1,7 @@
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200;0,9..144,300;1,9..144,200;1,9..144,300&display=swap">
 <a class="mskip" href="#MainContent">Skip to content</a>
-<header class="hd"><div class="hd-in">
+<header class="hd zhd"><div class="hd-in">
+  {% render 'mcs-logo' %}
   <nav class="nav l" aria-label="Main">
     {%- for l in section.settings.menu_left.links -%}
       {%- if l.links.size > 0 -%}
@@ -9,14 +11,14 @@
         <a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a>
       {%- endif -%}
     {%- endfor -%}
-  </nav>
-  {% render 'mcs-logo' %}
-  <nav class="nav r" aria-label="Secondary">
     {%- for l in section.settings.menu_right.links -%}<a href="{{ l.url }}"{% if l.active %} aria-current="page"{% endif %}>{{ l.title }}</a>{%- endfor -%}
+  </nav>
+  <div class="nav r">
     {%- if section.settings.show_cart -%}
     <a class="cart-btn" href="{{ routes.cart_url }}" aria-label="Cart, {{ cart.item_count }} items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><span class="cart-n{% if cart.item_count > 0 %} has{% endif %}">{{ cart.item_count }}</span></a>
     {%- endif -%}
-  </nav>
+    {%- if section.settings.button_label != blank -%}<a class="zb hd-cta" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>{%- endif -%}
+  </div>
   <button class="menu-btn" aria-expanded="false" aria-controls="mnav">Menu</button>
 </div>
 <nav class="mnav" id="mnav" aria-label="Mobile">
@@ -39,14 +41,14 @@
     {
       "type": "link_list",
       "id": "menu_left",
-      "label": "Left menu",
+      "label": "Main menu",
       "default": "main-menu",
       "info": "Links with sub-links show as a dropdown."
     },
     {
       "type": "link_list",
       "id": "menu_right",
-      "label": "Right menu"
+      "label": "Extra links (shown after the main menu)"
     },
     {
       "type": "checkbox",
@@ -57,13 +59,13 @@
     {
       "type": "text",
       "id": "button_label",
-      "label": "Mobile menu button",
-      "default": "Book a consultation"
+      "label": "Button",
+      "default": "Start a project"
     },
     {
       "type": "text",
       "id": "button_link",
-      "label": "Mobile menu button link",
+      "label": "Button link",
       "default": "/pages/contact",
       "info": "A path such as /pages/contact, or a full web address."
     }

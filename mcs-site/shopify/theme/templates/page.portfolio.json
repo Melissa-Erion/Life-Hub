@@ -29,7 +29,7 @@
         "show_index": true
       },
       "blocks": {
-        "project_170": {
+        "project_157": {
           "type": "project",
           "settings": {
             "title": "Flash Wildfire Services",
@@ -43,7 +43,7 @@
             "image": "shopify://shop_images/mcs-portfolio-flash.jpg"
           }
         },
-        "project_171": {
+        "project_158": {
           "type": "project",
           "settings": {
             "title": "Wildfire Learning Centre",
@@ -57,7 +57,7 @@
             "image": "shopify://shop_images/mcs-portfolio-learning.jpg"
           }
         },
-        "project_172": {
+        "project_159": {
           "type": "project",
           "settings": {
             "title": "Enviroquip",
@@ -71,7 +71,7 @@
             "image": "shopify://shop_images/mcs-portfolio-enviroquip.jpg"
           }
         },
-        "project_173": {
+        "project_160": {
           "type": "project",
           "settings": {
             "title": "RB Drilling",
@@ -85,7 +85,7 @@
             "image": "shopify://shop_images/mcs-portfolio-rbdrilling.jpg"
           }
         },
-        "project_174": {
+        "project_161": {
           "type": "project",
           "settings": {
             "title": "Black Stone Security Group",
@@ -99,7 +99,7 @@
             "image": "shopify://shop_images/mcs-portfolio-blackstone.jpg"
           }
         },
-        "project_175": {
+        "project_162": {
           "type": "project",
           "settings": {
             "title": "Regimen",
@@ -113,7 +113,7 @@
             "image": "shopify://shop_images/mcs-portfolio-regimen.jpg"
           }
         },
-        "project_176": {
+        "project_163": {
           "type": "project",
           "settings": {
             "title": "VALOR Collective",
@@ -127,7 +127,7 @@
             "image": "shopify://shop_images/mcs-portfolio-valor.jpg"
           }
         },
-        "project_177": {
+        "project_164": {
           "type": "project",
           "settings": {
             "title": "Digital Wedding Invitation & RSVP System",
@@ -143,14 +143,14 @@
         }
       },
       "block_order": [
-        "project_170",
-        "project_171",
-        "project_172",
-        "project_173",
-        "project_174",
-        "project_175",
-        "project_176",
-        "project_177"
+        "project_157",
+        "project_158",
+        "project_159",
+        "project_160",
+        "project_161",
+        "project_162",
+        "project_163",
+        "project_164"
       ]
     },
     "band_3": {

@@ -37,14 +37,14 @@
         "box_quote": "Shopify stores built around how your customers buy."
       },
       "blocks": {
-        "fact_29": {
+        "fact_16": {
           "type": "fact",
           "settings": {
             "term": "Investment",
             "value": "From $3,500"
           }
         },
-        "fact_30": {
+        "fact_17": {
           "type": "fact",
           "settings": {
             "term": "Timeline",
@@ -53,8 +53,8 @@
         }
       },
       "block_order": [
-        "fact_29",
-        "fact_30"
+        "fact_16",
+        "fact_17"
       ]
     },
     "boxes_3": {
@@ -67,7 +67,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_31": {
+        "box_18": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -78,7 +78,7 @@
             "link": ""
           }
         },
-        "box_32": {
+        "box_19": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -89,7 +89,7 @@
             "link": ""
           }
         },
-        "box_33": {
+        "box_20": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -100,7 +100,7 @@
             "link": ""
           }
         },
-        "box_34": {
+        "box_21": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -111,7 +111,7 @@
             "link": ""
           }
         },
-        "box_35": {
+        "box_22": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -122,7 +122,7 @@
             "link": ""
           }
         },
-        "box_36": {
+        "box_23": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -135,12 +135,12 @@
         }
       },
       "block_order": [
-        "box_31",
-        "box_32",
-        "box_33",
-        "box_34",
-        "box_35",
-        "box_36"
+        "box_18",
+        "box_19",
+        "box_20",
+        "box_21",
+        "box_22",
+        "box_23"
       ]
     },
     "process_4": {
@@ -152,7 +152,7 @@
         "bg": "white"
       },
       "blocks": {
-        "step_37": {
+        "step_24": {
           "type": "step",
           "settings": {
             "when": "Week 1",
@@ -160,7 +160,7 @@
             "text": "We confirm catalogue size, pages, functionality, integrations and technical requirements."
           }
         },
-        "step_38": {
+        "step_25": {
           "type": "step",
           "settings": {
             "when": "Weeks 1 to 3",
@@ -168,7 +168,7 @@
             "text": "Site architecture, customer journeys, navigation and core storefront layouts."
           }
         },
-        "step_39": {
+        "step_26": {
           "type": "step",
           "settings": {
             "when": "Build phase",
@@ -176,7 +176,7 @@
             "text": "We build the storefront, configure Shopify and implement approved custom functionality."
           }
         },
-        "step_40": {
+        "step_27": {
           "type": "step",
           "settings": {
             "when": "Final week",
@@ -186,10 +186,10 @@
         }
       },
       "block_order": [
-        "step_37",
-        "step_38",
-        "step_39",
-        "step_40"
+        "step_24",
+        "step_25",
+        "step_26",
+        "step_27"
       ]
     },
     "packages_5": {
@@ -203,7 +203,7 @@
         "link": "/pages/contact?service=shopify-development"
       },
       "blocks": {
-        "pkg_41": {
+        "pkg_28": {
           "type": "pkg",
           "settings": {
             "tag": "Essential",
@@ -215,7 +215,7 @@
             "link": ""
           }
         },
-        "pkg_42": {
+        "pkg_29": {
           "type": "pkg",
           "settings": {
             "tag": "Most popular",
@@ -227,7 +227,7 @@
             "link": ""
           }
         },
-        "pkg_43": {
+        "pkg_30": {
           "type": "pkg",
           "settings": {
             "tag": "Comprehensive",
@@ -241,9 +241,9 @@
         }
       },
       "block_order": [
-        "pkg_41",
-        "pkg_42",
-        "pkg_43"
+        "pkg_28",
+        "pkg_29",
+        "pkg_30"
       ]
     },
     "faq_6": {
@@ -255,28 +255,28 @@
         "bg": "white"
       },
       "blocks": {
-        "qa_44": {
+        "qa_31": {
           "type": "qa",
           "settings": {
             "q": "Can you migrate an existing store to Shopify?",
             "a": "Yes. Migrations and substantial rebuilds are scoped the same way as new stores, with products, URLs and redirects planned so existing search visibility is protected."
           }
         },
-        "qa_45": {
+        "qa_32": {
           "type": "qa",
           "settings": {
             "q": "Do you use a theme or build from scratch?",
             "a": "We start from a well-built theme where it serves the store, then extend it with custom Liquid development wherever the brand or catalogue needs more than the theme editor allows."
           }
         },
-        "qa_46": {
+        "qa_33": {
           "type": "qa",
           "settings": {
             "q": "What if I have more products than my package includes?",
             "a": "Larger catalogues are quoted as part of the build, or handled through our Ecommerce Catalogue Development service when the product data itself needs restructuring."
           }
         },
-        "qa_47": {
+        "qa_34": {
           "type": "qa",
           "settings": {
             "q": "What happens after launch?",
@@ -285,10 +285,10 @@
         }
       },
       "block_order": [
-        "qa_44",
-        "qa_45",
-        "qa_46",
-        "qa_47"
+        "qa_31",
+        "qa_32",
+        "qa_33",
+        "qa_34"
       ]
     },
     "boxes_7": {
@@ -301,7 +301,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_48": {
+        "box_35": {
           "type": "box",
           "settings": {
             "icon": "catalogue",
@@ -312,7 +312,7 @@
             "link": "/pages/ecommerce-catalog-development-product-data-systems"
           }
         },
-        "box_49": {
+        "box_36": {
           "type": "box",
           "settings": {
             "icon": "seo-geo",
@@ -323,7 +323,7 @@
             "link": "/pages/seo-geo-search-visibility"
           }
         },
-        "box_50": {
+        "box_37": {
           "type": "box",
           "settings": {
             "icon": "store-management",
@@ -336,9 +336,9 @@
         }
       },
       "block_order": [
-        "box_48",
-        "box_49",
-        "box_50"
+        "box_35",
+        "box_36",
+        "box_37"
       ]
     },
     "band_8": {

@@ -1,0 +1,21 @@
+<section class="zq"><div class="zw"><blockquote><p class="zd">{{ section.settings.quote }}</p>{%- if section.settings.name != blank -%}<footer class="zl">{{ section.settings.name }}</footer>{%- endif -%}</blockquote></div></section>
+
+{% schema %}
+{
+  "name": "Large quote",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "quote",
+      "label": "Quote",
+      "default": "“A short quote.”"
+    },
+    {
+      "type": "text",
+      "id": "name",
+      "label": "Name under the quote"
+    }
+  ]
+}
+{% endschema %}

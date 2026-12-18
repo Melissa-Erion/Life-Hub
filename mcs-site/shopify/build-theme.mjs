@@ -6,7 +6,8 @@ import { fileURLToPath } from 'node:url';
 import { SERVICES } from '../src/data.js';
 import { SECTIONS as BASE } from './sections.mjs';
 import { BLOG_SECTIONS } from './blog-sections.mjs';
-const SECTIONS = { ...BASE, ...BLOG_SECTIONS };
+import { HOME_SECTIONS, CHROME } from './home-sections.mjs';
+const SECTIONS = { ...BASE, ...BLOG_SECTIONS, ...HOME_SECTIONS, ...CHROME };
 
 const here = dirname(fileURLToPath(import.meta.url));
 const out = join(here, 'theme');
@@ -74,30 +75,18 @@ const RELATED = {
   'local-seo': ['seo-geo', 'content', 'shopify-development'],
 };
 
-/* ---------- Home ---------- */
+/* ---------- Home (editorial layout) ---------- */
 tpl('index.json', [
-  hero({ image: IMG('darkoffice'), script: 'welcome', label: 'Shopify & ecommerce studio', heading: 'SHOPIFY STORES BUILT FOR COMPLEX CATALOGUES', text: 'Store design, product data and search visibility for equipment suppliers, manufacturers and specialist product businesses across Canada.', btn2_label: 'Explore services', btn2_link: P('services'), show_crumbs: false }),
-  sec('mcs-intro', { image: IMG('laptop'), script: 'hello there', label: '', heading: 'YOUR PRODUCTS ARE TECHNICAL. YOUR STORE SHOULD MAKE THEM EASY TO BUY.', lead: 'M Creative Studio designs, builds and manages Shopify stores for businesses with detailed products, large catalogues and considered B2B sales cycles.', body: '<p>Specifications, compatibility, documentation, dealer enquiries and thousands of product records all have to work together. We plan the storefront, the catalogue and the search structure as one system, so every change supports the rest of the store.</p>', btn_label: 'Our story', btn_link: P('about'), tone: 'ocean', box_icon: 'none', box_label: 'Our philosophy', box_quote: 'Structure first. Design follows. Every change is checked.' }),
-  sec('mcs-band', { label: 'Our approach', heading: 'ONE TEAM ACROSS THE WHOLE STORE', text: 'Most stores are pieced together by separate developers, data contractors and marketers, and it shows: filters that do not match the catalogue, pages that compete in search, and no one accountable for the whole. We work across the storefront, product data, search and day-to-day operation, with the wider store in mind.', btn_label: 'How we work', btn_link: P('services') }),
-  sec('mcs-thought', { image: IMG('office'), heading: 'IF YOU’VE EVER THOUGHT…', items: lines(['Our catalogue has outgrown our store.', 'Customers can’t find the right part, even when we stock it.', 'Every supplier file arrives in a different format.', 'Competitors with smaller ranges rank above us on Google.']), note: 'You’re in the right place. These are exactly the problems we solve.', tone: 'dust' }),
-  sec('mcs-services', { label: 'Services', heading: 'WHAT WE DO', text: 'Six specialist services for building, structuring, managing and promoting Shopify stores. Each stands on its own, and they work even better together.', btn_label: 'View all services', btn_link: P('services'), columns: '3' }, cards),
-  sec('mcs-process', { label: 'Our process', heading: 'A CLEAR PATH FROM BRIEF TO LAUNCH', intro: 'Every engagement follows the same framework, so you always know what is happening, what comes next and what we need from you.', bg: 'white' }, [
-    ['step', { when: '', title: 'SCOPE', text: 'We confirm your catalogue, requirements and goals, then send a written proposal with a fixed scope.' }],
-    ['step', { when: '', title: 'STRUCTURE', text: 'Architecture, product data rules and page plans are agreed before anything is built.' }],
-    ['step', { when: '', title: 'BUILD', text: 'The store, catalogue or search work is implemented, with review points along the way.' }],
-    ['step', { when: '', title: 'CHECK & LAUNCH', text: 'Every change is tested on desktop and mobile before it goes live.' }],
-    ['step', { when: '', title: 'ONGOING CARE', text: 'Monthly plans keep products, pages and search work moving after launch.' }],
-  ]),
-  sec('mcs-optin', { pill: 'Free resource', heading: 'THE SHOPIFY CATALOGUE CHECKLIST', intro: 'A practical checklist for Shopify stores with large, technical or B2B catalogues. Work through it before a redesign, a migration or a push on Google Shopping.', checks: lines(['8 sections, from product data to B2B readiness', 'Free, 6 pages, printable', 'No sign-up needed']), btn_label: 'Get the checklist', btn_link: CHECKLIST, tag: 'newsletter', success: '', anchor: 'checklist' }),
-  sec('mcs-columns', {}, WAYS),
-  sec('mcs-faq', { label: 'FAQ', heading: 'FREQUENTLY ASKED QUESTIONS', intro: '', bg: 'plain' }, [
-    ['qa', { q: 'Do I need to hire you for every service?', a: 'Not at all. Each service stands on its own, and many clients begin with one. When you are ready to expand, the work already done is designed to fit with the rest.' }],
-    ['qa', { q: 'What types of businesses do you work with?', a: 'Product businesses on Shopify, especially equipment distributors, specialist manufacturers, technical suppliers and B2B sellers with large or detailed catalogues. Local SEO & Website Care is also available for clinics, studios and service providers.' }],
-    ['qa', { q: 'What is the typical investment?', a: 'Projects begin at $1,500 and monthly plans at $450 per month. Starting prices are listed on every service page, and you receive a written proposal before any work begins.' }],
-    ['qa', { q: 'Can you work on an existing store?', a: 'Yes. Much of our work is on established Shopify stores: restructuring catalogues, improving search visibility and handling day-to-day updates.' }],
-    ['qa', { q: 'Where are you based?', a: 'M Creative Studio is based in Edmonton, Alberta, and works remotely with clients across Canada and North America.' }],
-  ]),
-  cta(),
+  sec('mcs-zhero', { image: IMG('office'), label: 'Shopify & ecommerce studio for product businesses across Canada', heading: 'Shopify stores built for complex catalogues', btn_label: 'Start a project', btn_link: P('contact') }),
+  sec('mcs-zintro', { image_a: IMG('laptop'), image_b: IMG('desk'), image_c: IMG('door'), heading: 'Running your store should feel <em>simple,</em> not overwhelming.',
+    body: '<p>There is a lot riding on your online store. Specifications, compatibility, documentation, dealer enquiries and thousands of product records all have to work together. Keeping up with it can get overwhelming <em>fast</em>. That is where M Creative Studio comes in.</p><p>We believe a store should be clear, organised and easy to buy from, for your customers and for your team. No filters that do not match the catalogue. No pages competing with each other in search. No guessing what changed.</p><p>Instead, you get one studio that plans the storefront, the catalogue and the search structure as one system, so every change supports the rest of the store.</p>', btn_label: '', btn_link: '' }),
+  sec('mcs-zchoose', { image_left: IMG('darkoffice'), image_right: IMG('luxe'), label: 'Choose your service' }, SERVICES.map((x) => ['item', { title: x.name, text: x.card, link: P(x.slug) }])),
+  sec('mcs-zmeet', { heading: 'Meet the studio', image_left: IMG('office'), cap_left: 'The developers<br>behind your store', image_main: IMG('keys'), image_right: IMG('desk'), cap_right: 'Structure first,<br>design follows',
+    text_a: '<p>M Creative Studio was founded for product businesses that were losing sales, not because their products were weaker, but because customers could not find, compare or trust them online.</p>',
+    text_b: '<p>Today we design, build and manage Shopify stores for equipment suppliers, manufacturers and specialist brands across Canada. A full-stack development background means custom sections, specification tables and product logic are built straight into your theme, without relying on extra apps.</p>',
+    btn_label: 'Our story', btn_link: P('about') }),
+  sec('mcs-zquote', { quote: '“Structure first. Design follows. Every change is checked.”', name: 'The M Creative Studio approach' }),
+  sec('mcs-zcta', { heading: 'Your next store starts here.', text: 'Whether you need a new Shopify build, a catalogue that finally makes sense or steady monthly support, we will help you plan it clearly and get it done properly.', btn_label: 'Start a project', btn_link: P('contact'), image_a: IMG('laptop'), image_b: IMG('darkoffice'), image_c: IMG('door') }),
 ]);
 
 /* ---------- Services overview ---------- */

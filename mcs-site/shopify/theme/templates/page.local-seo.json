@@ -37,14 +37,14 @@
         "box_quote": "Get found locally, and keep your website working."
       },
       "blocks": {
-        "fact_139": {
+        "fact_126": {
           "type": "fact",
           "settings": {
             "term": "Investment",
             "value": "From $750 / month"
           }
         },
-        "fact_140": {
+        "fact_127": {
           "type": "fact",
           "settings": {
             "term": "Timeline",
@@ -53,8 +53,8 @@
         }
       },
       "block_order": [
-        "fact_139",
-        "fact_140"
+        "fact_126",
+        "fact_127"
       ]
     },
     "boxes_3": {
@@ -67,7 +67,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_141": {
+        "box_128": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -78,7 +78,7 @@
             "link": ""
           }
         },
-        "box_142": {
+        "box_129": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -89,7 +89,7 @@
             "link": ""
           }
         },
-        "box_143": {
+        "box_130": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -100,7 +100,7 @@
             "link": ""
           }
         },
-        "box_144": {
+        "box_131": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -111,7 +111,7 @@
             "link": ""
           }
         },
-        "box_145": {
+        "box_132": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -122,7 +122,7 @@
             "link": ""
           }
         },
-        "box_146": {
+        "box_133": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -135,12 +135,12 @@
         }
       },
       "block_order": [
-        "box_141",
-        "box_142",
-        "box_143",
-        "box_144",
-        "box_145",
-        "box_146"
+        "box_128",
+        "box_129",
+        "box_130",
+        "box_131",
+        "box_132",
+        "box_133"
       ]
     },
     "process_4": {
@@ -152,7 +152,7 @@
         "bg": "white"
       },
       "blocks": {
-        "step_147": {
+        "step_134": {
           "type": "step",
           "settings": {
             "when": "First month",
@@ -160,7 +160,7 @@
             "text": "We set up access and tracking, and record a baseline of rankings, traffic and profile activity."
           }
         },
-        "step_148": {
+        "step_135": {
           "type": "step",
           "settings": {
             "when": "First month",
@@ -168,7 +168,7 @@
             "text": "We identify the pages, searches and listing issues with the most impact on new enquiries."
           }
         },
-        "step_149": {
+        "step_136": {
           "type": "step",
           "settings": {
             "when": "Monthly",
@@ -176,7 +176,7 @@
             "text": "Website edits, SEO changes and Business Profile updates are completed each month."
           }
         },
-        "step_150": {
+        "step_137": {
           "type": "step",
           "settings": {
             "when": "Monthly",
@@ -186,10 +186,10 @@
         }
       },
       "block_order": [
-        "step_147",
-        "step_148",
-        "step_149",
-        "step_150"
+        "step_134",
+        "step_135",
+        "step_136",
+        "step_137"
       ]
     },
     "packages_5": {
@@ -203,7 +203,7 @@
         "link": "/pages/contact?service=local-seo"
       },
       "blocks": {
-        "pkg_151": {
+        "pkg_138": {
           "type": "pkg",
           "settings": {
             "tag": "Monthly plan",
@@ -215,7 +215,7 @@
             "link": ""
           }
         },
-        "pkg_152": {
+        "pkg_139": {
           "type": "pkg",
           "settings": {
             "tag": "Getting started",
@@ -229,8 +229,8 @@
         }
       },
       "block_order": [
-        "pkg_151",
-        "pkg_152"
+        "pkg_138",
+        "pkg_139"
       ]
     },
     "faq_6": {
@@ -242,28 +242,28 @@
         "bg": "white"
       },
       "blocks": {
-        "qa_153": {
+        "qa_140": {
           "type": "qa",
           "settings": {
             "q": "Who is this plan for?",
             "a": "Clinics, studios and service providers whose new clients come mostly from local search."
           }
         },
-        "qa_154": {
+        "qa_141": {
           "type": "qa",
           "settings": {
             "q": "What is not included?",
             "a": "Review and comment replies, social media, blog posts, advertising, new pages and photography."
           }
         },
-        "qa_155": {
+        "qa_142": {
           "type": "qa",
           "settings": {
             "q": "Is there a discount if you built my website?",
             "a": "Yes. Websites built by the studio receive a discounted monthly rate and no onboarding fee."
           }
         },
-        "qa_156": {
+        "qa_143": {
           "type": "qa",
           "settings": {
             "q": "Does my website platform matter?",
@@ -272,10 +272,10 @@
         }
       },
       "block_order": [
-        "qa_153",
-        "qa_154",
-        "qa_155",
-        "qa_156"
+        "qa_140",
+        "qa_141",
+        "qa_142",
+        "qa_143"
       ]
     },
     "boxes_7": {
@@ -288,7 +288,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_157": {
+        "box_144": {
           "type": "box",
           "settings": {
             "icon": "seo-geo",
@@ -299,7 +299,7 @@
             "link": "/pages/seo-geo-search-visibility"
           }
         },
-        "box_158": {
+        "box_145": {
           "type": "box",
           "settings": {
             "icon": "content",
@@ -310,7 +310,7 @@
             "link": "/pages/social-media-management"
           }
         },
-        "box_159": {
+        "box_146": {
           "type": "box",
           "settings": {
             "icon": "shopify-development",
@@ -323,9 +323,9 @@
         }
       },
       "block_order": [
-        "box_157",
-        "box_158",
-        "box_159"
+        "box_144",
+        "box_145",
+        "box_146"
       ]
     },
     "band_8": {

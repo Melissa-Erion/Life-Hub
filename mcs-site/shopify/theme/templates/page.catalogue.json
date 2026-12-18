@@ -37,14 +37,14 @@
         "box_quote": "Product data that holds up as your catalogue grows."
       },
       "blocks": {
-        "fact_51": {
+        "fact_38": {
           "type": "fact",
           "settings": {
             "term": "Investment",
             "value": "From $1,500"
           }
         },
-        "fact_52": {
+        "fact_39": {
           "type": "fact",
           "settings": {
             "term": "Timeline",
@@ -53,8 +53,8 @@
         }
       },
       "block_order": [
-        "fact_51",
-        "fact_52"
+        "fact_38",
+        "fact_39"
       ]
     },
     "boxes_3": {
@@ -67,7 +67,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_53": {
+        "box_40": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -78,7 +78,7 @@
             "link": ""
           }
         },
-        "box_54": {
+        "box_41": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -89,7 +89,7 @@
             "link": ""
           }
         },
-        "box_55": {
+        "box_42": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -100,7 +100,7 @@
             "link": ""
           }
         },
-        "box_56": {
+        "box_43": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -111,7 +111,7 @@
             "link": ""
           }
         },
-        "box_57": {
+        "box_44": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -122,7 +122,7 @@
             "link": ""
           }
         },
-        "box_58": {
+        "box_45": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -135,12 +135,12 @@
         }
       },
       "block_order": [
-        "box_53",
-        "box_54",
-        "box_55",
-        "box_56",
-        "box_57",
-        "box_58"
+        "box_40",
+        "box_41",
+        "box_42",
+        "box_43",
+        "box_44",
+        "box_45"
       ]
     },
     "process_4": {
@@ -152,7 +152,7 @@
         "bg": "white"
       },
       "blocks": {
-        "step_59": {
+        "step_46": {
           "type": "step",
           "settings": {
             "when": "First step",
@@ -160,7 +160,7 @@
             "text": "We review the store, supplier files and existing product structure."
           }
         },
-        "step_60": {
+        "step_47": {
           "type": "step",
           "settings": {
             "when": "Standards",
@@ -168,7 +168,7 @@
             "text": "Taxonomy, field standards, naming rules and product relationships are agreed."
           }
         },
-        "step_61": {
+        "step_48": {
           "type": "step",
           "settings": {
             "when": "Build phase",
@@ -176,7 +176,7 @@
             "text": "Product information is normalized, restructured and implemented."
           }
         },
-        "step_62": {
+        "step_49": {
           "type": "step",
           "settings": {
             "when": "Final step",
@@ -186,10 +186,10 @@
         }
       },
       "block_order": [
-        "step_59",
-        "step_60",
-        "step_61",
-        "step_62"
+        "step_46",
+        "step_47",
+        "step_48",
+        "step_49"
       ]
     },
     "packages_5": {
@@ -203,7 +203,7 @@
         "link": "/pages/contact?service=catalogue"
       },
       "blocks": {
-        "pkg_63": {
+        "pkg_50": {
           "type": "pkg",
           "settings": {
             "tag": "Essential",
@@ -215,7 +215,7 @@
             "link": ""
           }
         },
-        "pkg_64": {
+        "pkg_51": {
           "type": "pkg",
           "settings": {
             "tag": "Most popular",
@@ -227,7 +227,7 @@
             "link": ""
           }
         },
-        "pkg_65": {
+        "pkg_52": {
           "type": "pkg",
           "settings": {
             "tag": "Comprehensive",
@@ -241,9 +241,9 @@
         }
       },
       "block_order": [
-        "pkg_63",
-        "pkg_64",
-        "pkg_65"
+        "pkg_50",
+        "pkg_51",
+        "pkg_52"
       ]
     },
     "faq_6": {
@@ -255,28 +255,28 @@
         "bg": "white"
       },
       "blocks": {
-        "qa_66": {
+        "qa_53": {
           "type": "qa",
           "settings": {
             "q": "Do you rewrite product titles and descriptions?",
             "a": "That is a separate fixed-price package, the Catalogue SEO Project. When a catalogue needs both, the structure work comes first and the two are quoted together."
           }
         },
-        "qa_67": {
+        "qa_54": {
           "type": "qa",
           "settings": {
             "q": "Can you work from our supplier spreadsheets?",
             "a": "Yes. Supplier files are normalized into a consistent structure, and we set intake standards so new supplier data arrives in a usable format."
           }
         },
-        "qa_68": {
+        "qa_55": {
           "type": "qa",
           "settings": {
             "q": "Will the changes affect our live store?",
             "a": "Work is planned to avoid disruption. Larger changes are prepared through import files and checked before they go live."
           }
         },
-        "qa_69": {
+        "qa_56": {
           "type": "qa",
           "settings": {
             "q": "Is this only for Shopify?",
@@ -285,10 +285,10 @@
         }
       },
       "block_order": [
-        "qa_66",
-        "qa_67",
-        "qa_68",
-        "qa_69"
+        "qa_53",
+        "qa_54",
+        "qa_55",
+        "qa_56"
       ]
     },
     "boxes_7": {
@@ -301,7 +301,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_70": {
+        "box_57": {
           "type": "box",
           "settings": {
             "icon": "shopify-development",
@@ -312,7 +312,7 @@
             "link": "/pages/shopify-store-design-development"
           }
         },
-        "box_71": {
+        "box_58": {
           "type": "box",
           "settings": {
             "icon": "seo-geo",
@@ -323,7 +323,7 @@
             "link": "/pages/seo-geo-search-visibility"
           }
         },
-        "box_72": {
+        "box_59": {
           "type": "box",
           "settings": {
             "icon": "store-management",
@@ -336,9 +336,9 @@
         }
       },
       "block_order": [
-        "box_70",
-        "box_71",
-        "box_72"
+        "box_57",
+        "box_58",
+        "box_59"
       ]
     },
     "band_8": {

@@ -1,0 +1,65 @@
+{%- assign s = section.settings -%}
+<section class="zc">
+  {%- if s.image_left != blank -%}<div class="zp zc-img zc-l">{{ s.image_left | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 30vw, 100vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}
+  <div class="zc-panel">
+    {%- if s.label != blank -%}<p class="zl">{{ s.label }}</p>{%- endif -%}
+    <ul class="zc-list">
+      {%- for b in section.blocks -%}
+      <li {{ b.shopify_attributes }}><a href="{{ b.settings.link }}"><span><b class="zd">{{ b.settings.title }}</b><small>{{ b.settings.text }}</small></span><i aria-hidden="true"></i></a></li>
+      {%- endfor -%}
+    </ul>
+  </div>
+  {%- if s.image_right != blank -%}<div class="zp zc-img zc-r">{{ s.image_right | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 30vw, 100vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Choose a service",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image_left",
+      "label": "Photo (left)"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_right",
+      "label": "Photo (right)"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Small heading",
+      "default": "Choose your service"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Link",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Service"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Short description"
+        },
+        {
+          "type": "text",
+          "id": "link",
+          "label": "Link",
+          "default": "/pages/services",
+          "info": "A path such as /pages/contact, or a full web address."
+        }
+      ]
+    }
+  ],
+  "max_blocks": 8
+}
+{% endschema %}

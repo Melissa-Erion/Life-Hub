@@ -1,0 +1,74 @@
+{%- assign s = section.settings -%}
+<section class="zm"><div class="zw">
+  <h2 class="zd zm-h">{{ s.heading }}</h2>
+  <div class="zm-pics">
+    <figure class="zm-side">{%- if s.image_left != blank -%}<div class="zp zm-sm">{{ s.image_left | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 16vw, 40vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}<figcaption class="zl">{{ s.cap_left }}</figcaption></figure>
+    {%- if s.image_main != blank -%}<div class="zp zm-main">{{ s.image_main | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 28vw, 80vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}
+    <figure class="zm-side r">{%- if s.image_right != blank -%}<div class="zp zm-sm">{{ s.image_right | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 16vw, 40vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}<figcaption class="zl">{{ s.cap_right }}</figcaption></figure>
+  </div>
+  <div class="zm-text"><div class="zt">{{ s.text_a }}</div><div class="zt">{{ s.text_b }}</div></div>
+  <div class="zm-btn">{%- if section.settings.btn_label != blank -%}<a class="zb " href="{{ section.settings.btn_link }}">{{ section.settings.btn_label }}</a>{%- endif -%}</div>
+</div></section>
+
+{% schema %}
+{
+  "name": "Meet the studio",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Meet the studio"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_left",
+      "label": "Small photo (left)"
+    },
+    {
+      "type": "text",
+      "id": "cap_left",
+      "label": "Left caption"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_main",
+      "label": "Large photo (centre)"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_right",
+      "label": "Small photo (right)"
+    },
+    {
+      "type": "text",
+      "id": "cap_right",
+      "label": "Right caption"
+    },
+    {
+      "type": "richtext",
+      "id": "text_a",
+      "label": "Left text",
+      "default": "<p>Text</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "text_b",
+      "label": "Right text",
+      "default": "<p>Text</p>"
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Button"
+    },
+    {
+      "type": "text",
+      "id": "btn_link",
+      "label": "Button link",
+      "info": "A path such as /pages/contact, or a full web address."
+    }
+  ]
+}
+{% endschema %}

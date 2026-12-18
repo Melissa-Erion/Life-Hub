@@ -1,327 +1,134 @@
 {
   "sections": {
-    "hero_1": {
-      "type": "mcs-hero",
-      "settings": {
-        "script": "welcome",
-        "btn1_label": "Book a consultation",
-        "btn1_link": "/pages/contact",
-        "btn2_label": "Explore services",
-        "btn2_link": "/pages/services",
-        "tone": "dust",
-        "side": "SHOPIFY  /  CATALOGUE  /  SEARCH  /  CARE",
-        "show_crumbs": false,
-        "crumb_parent": "",
-        "crumb_parent_link": "",
-        "crumb_current": "",
-        "image": "shopify://shop_images/Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg",
-        "label": "Shopify & ecommerce studio",
-        "heading": "SHOPIFY STORES BUILT FOR COMPLEX CATALOGUES",
-        "text": "Store design, product data and search visibility for equipment suppliers, manufacturers and specialist product businesses across Canada."
-      }
-    },
-    "intro_2": {
-      "type": "mcs-intro",
-      "settings": {
-        "image": "shopify://shop_images/IMG_5719.jpg",
-        "script": "hello there",
-        "label": "",
-        "heading": "YOUR PRODUCTS ARE TECHNICAL. YOUR STORE SHOULD MAKE THEM EASY TO BUY.",
-        "lead": "M Creative Studio designs, builds and manages Shopify stores for businesses with detailed products, large catalogues and considered B2B sales cycles.",
-        "body": "<p>Specifications, compatibility, documentation, dealer enquiries and thousands of product records all have to work together. We plan the storefront, the catalogue and the search structure as one system, so every change supports the rest of the store.</p>",
-        "btn_label": "Our story",
-        "btn_link": "/pages/about",
-        "tone": "ocean",
-        "box_icon": "none",
-        "box_label": "Our philosophy",
-        "box_quote": "Structure first. Design follows. Every change is checked."
-      }
-    },
-    "band_3": {
-      "type": "mcs-band",
-      "settings": {
-        "label": "Our approach",
-        "heading": "ONE TEAM ACROSS THE WHOLE STORE",
-        "text": "Most stores are pieced together by separate developers, data contractors and marketers, and it shows: filters that do not match the catalogue, pages that compete in search, and no one accountable for the whole. We work across the storefront, product data, search and day-to-day operation, with the wider store in mind.",
-        "btn_label": "How we work",
-        "btn_link": "/pages/services"
-      }
-    },
-    "thought_4": {
-      "type": "mcs-thought",
+    "zhero_1": {
+      "type": "mcs-zhero",
       "settings": {
         "image": "shopify://shop_images/office.jpg",
-        "heading": "IF YOU’VE EVER THOUGHT…",
-        "items": "Our catalogue has outgrown our store.\nCustomers can’t find the right part, even when we stock it.\nEvery supplier file arrives in a different format.\nCompetitors with smaller ranges rank above us on Google.",
-        "note": "You’re in the right place. These are exactly the problems we solve.",
-        "tone": "dust"
+        "label": "Shopify & ecommerce studio for product businesses across Canada",
+        "heading": "Shopify stores built for complex catalogues",
+        "btn_label": "Start a project",
+        "btn_link": "/pages/contact"
       }
     },
-    "services_5": {
-      "type": "mcs-services",
+    "zintro_2": {
+      "type": "mcs-zintro",
       "settings": {
-        "label": "Services",
-        "heading": "WHAT WE DO",
-        "text": "Six specialist services for building, structuring, managing and promoting Shopify stores. Each stands on its own, and they work even better together.",
-        "btn_label": "View all services",
-        "btn_link": "/pages/services",
-        "columns": "3"
+        "image_a": "shopify://shop_images/IMG_5719.jpg",
+        "image_b": "shopify://shop_images/social_media.png",
+        "image_c": "shopify://shop_images/a-plain-blue-wooden-door.jpg",
+        "heading": "Running your store should feel <em>simple,</em> not overwhelming.",
+        "body": "<p>There is a lot riding on your online store. Specifications, compatibility, documentation, dealer enquiries and thousands of product records all have to work together. Keeping up with it can get overwhelming <em>fast</em>. That is where M Creative Studio comes in.</p><p>We believe a store should be clear, organised and easy to buy from, for your customers and for your team. No filters that do not match the catalogue. No pages competing with each other in search. No guessing what changed.</p><p>Instead, you get one studio that plans the storefront, the catalogue and the search structure as one system, so every change supports the rest of the store.</p>",
+        "btn_label": "",
+        "btn_link": ""
+      }
+    },
+    "zchoose_3": {
+      "type": "mcs-zchoose",
+      "settings": {
+        "image_left": "shopify://shop_images/Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg",
+        "image_right": "shopify://shop_images/elegant-and-luxurious-home-office-photo-modern-design-in-black-gold-brown-gray-beige-with-green-plants-2-ai-art-568.webp",
+        "label": "Choose your service"
       },
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "item_1": {
+          "type": "item",
           "settings": {
-            "icon": "shopify-development",
-            "title": "SHOPIFY DEVELOPMENT",
+            "title": "Shopify Development",
             "text": "Custom Shopify storefronts, from architecture and theme development to catalogue setup and launch.",
-            "price": "From $3,500",
             "link": "/pages/shopify-store-design-development"
           }
         },
-        "card_2": {
-          "type": "card",
+        "item_2": {
+          "type": "item",
           "settings": {
-            "icon": "catalogue",
-            "title": "CATALOGUE DEVELOPMENT",
+            "title": "Catalogue Development",
             "text": "Taxonomy, product data and metafield architecture for large, technical or supplier-driven catalogues.",
-            "price": "From $1,500",
             "link": "/pages/ecommerce-catalog-development-product-data-systems"
           }
         },
-        "card_3": {
-          "type": "card",
+        "item_3": {
+          "type": "item",
           "settings": {
-            "icon": "seo-geo",
             "title": "SEO & GEO",
             "text": "Technical SEO, on-page optimization, ecommerce search and content for Google and AI-assisted search.",
-            "price": "From $900 / month",
             "link": "/pages/seo-geo-search-visibility"
           }
         },
-        "card_4": {
-          "type": "card",
+        "item_4": {
+          "type": "item",
           "settings": {
-            "icon": "store-management",
-            "title": "STORE MANAGEMENT",
+            "title": "Store Management",
             "text": "Retained Shopify support for products, merchandising, promotions, storefront changes and QA.",
-            "price": "From $450 / month",
             "link": "/pages/shopify-store-management"
           }
         },
-        "card_5": {
-          "type": "card",
+        "item_5": {
+          "type": "item",
           "settings": {
-            "icon": "content",
-            "title": "CONTENT",
+            "title": "Content",
             "text": "Monthly planning, copywriting, design, short-form video editing and scheduling across your channels.",
-            "price": "From $950 / month",
             "link": "/pages/social-media-management"
           }
         },
-        "card_6": {
-          "type": "card",
+        "item_6": {
+          "type": "item",
           "settings": {
-            "icon": "local-seo",
-            "title": "LOCAL SEO",
+            "title": "Local SEO",
             "text": "Website care, local SEO, AI search readiness and Google Business Profile management in one plan.",
-            "price": "From $750 / month",
             "link": "/pages/local-seo-website-care"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3",
-        "card_4",
-        "card_5",
-        "card_6"
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6"
       ]
     },
-    "process_6": {
-      "type": "mcs-process",
+    "zmeet_4": {
+      "type": "mcs-zmeet",
       "settings": {
-        "label": "Our process",
-        "heading": "A CLEAR PATH FROM BRIEF TO LAUNCH",
-        "intro": "Every engagement follows the same framework, so you always know what is happening, what comes next and what we need from you.",
-        "bg": "white"
-      },
-      "blocks": {
-        "step_7": {
-          "type": "step",
-          "settings": {
-            "when": "",
-            "title": "SCOPE",
-            "text": "We confirm your catalogue, requirements and goals, then send a written proposal with a fixed scope."
-          }
-        },
-        "step_8": {
-          "type": "step",
-          "settings": {
-            "when": "",
-            "title": "STRUCTURE",
-            "text": "Architecture, product data rules and page plans are agreed before anything is built."
-          }
-        },
-        "step_9": {
-          "type": "step",
-          "settings": {
-            "when": "",
-            "title": "BUILD",
-            "text": "The store, catalogue or search work is implemented, with review points along the way."
-          }
-        },
-        "step_10": {
-          "type": "step",
-          "settings": {
-            "when": "",
-            "title": "CHECK & LAUNCH",
-            "text": "Every change is tested on desktop and mobile before it goes live."
-          }
-        },
-        "step_11": {
-          "type": "step",
-          "settings": {
-            "when": "",
-            "title": "ONGOING CARE",
-            "text": "Monthly plans keep products, pages and search work moving after launch."
-          }
-        }
-      },
-      "block_order": [
-        "step_7",
-        "step_8",
-        "step_9",
-        "step_10",
-        "step_11"
-      ]
-    },
-    "optin_7": {
-      "type": "mcs-optin",
-      "settings": {
-        "pill": "Free resource",
-        "heading": "THE SHOPIFY CATALOGUE CHECKLIST",
-        "intro": "A practical checklist for Shopify stores with large, technical or B2B catalogues. Work through it before a redesign, a migration or a push on Google Shopping.",
-        "checks": "8 sections, from product data to B2B readiness\nFree, 6 pages, printable\nNo sign-up needed",
-        "btn_label": "Get the checklist",
-        "btn_link": "/pages/free-shopify-store-audit-checklist",
-        "tag": "newsletter",
-        "success": "",
-        "anchor": "checklist"
+        "heading": "Meet the studio",
+        "image_left": "shopify://shop_images/office.jpg",
+        "cap_left": "The developers<br>behind your store",
+        "image_main": "shopify://shop_images/businessphoto.png",
+        "image_right": "shopify://shop_images/social_media.png",
+        "cap_right": "Structure first,<br>design follows",
+        "text_a": "<p>M Creative Studio was founded for product businesses that were losing sales, not because their products were weaker, but because customers could not find, compare or trust them online.</p>",
+        "text_b": "<p>Today we design, build and manage Shopify stores for equipment suppliers, manufacturers and specialist brands across Canada. A full-stack development background means custom sections, specification tables and product logic are built straight into your theme, without relying on extra apps.</p>",
+        "btn_label": "Our story",
+        "btn_link": "/pages/about"
       }
     },
-    "columns_8": {
-      "type": "mcs-columns",
-      "settings": {},
-      "blocks": {
-        "col_12": {
-          "type": "col",
-          "settings": {
-            "label": "One-time",
-            "title": "PROJECTS",
-            "text": "A defined scope, a written proposal and a clear launch date. For Shopify builds, migrations and catalogue work.",
-            "price": "From $1,500"
-          }
-        },
-        "col_13": {
-          "type": "col",
-          "settings": {
-            "label": "Ongoing",
-            "title": "MONTHLY PLANS",
-            "text": "Retained work with set hours or deliverables and monthly reporting. For SEO, store management, content and local SEO.",
-            "price": "From $450 / month"
-          }
-        },
-        "col_14": {
-          "type": "col",
-          "settings": {
-            "label": "Combined",
-            "title": "ONE SCOPE",
-            "text": "Where the work overlaps, such as a new build with catalogue structure, services are planned and quoted together.",
-            "price": "One proposal"
-          }
-        }
-      },
-      "block_order": [
-        "col_12",
-        "col_13",
-        "col_14"
-      ]
-    },
-    "faq_9": {
-      "type": "mcs-faq",
+    "zquote_5": {
+      "type": "mcs-zquote",
       "settings": {
-        "label": "FAQ",
-        "heading": "FREQUENTLY ASKED QUESTIONS",
-        "intro": "",
-        "bg": "plain"
-      },
-      "blocks": {
-        "qa_15": {
-          "type": "qa",
-          "settings": {
-            "q": "Do I need to hire you for every service?",
-            "a": "Not at all. Each service stands on its own, and many clients begin with one. When you are ready to expand, the work already done is designed to fit with the rest."
-          }
-        },
-        "qa_16": {
-          "type": "qa",
-          "settings": {
-            "q": "What types of businesses do you work with?",
-            "a": "Product businesses on Shopify, especially equipment distributors, specialist manufacturers, technical suppliers and B2B sellers with large or detailed catalogues. Local SEO & Website Care is also available for clinics, studios and service providers."
-          }
-        },
-        "qa_17": {
-          "type": "qa",
-          "settings": {
-            "q": "What is the typical investment?",
-            "a": "Projects begin at $1,500 and monthly plans at $450 per month. Starting prices are listed on every service page, and you receive a written proposal before any work begins."
-          }
-        },
-        "qa_18": {
-          "type": "qa",
-          "settings": {
-            "q": "Can you work on an existing store?",
-            "a": "Yes. Much of our work is on established Shopify stores: restructuring catalogues, improving search visibility and handling day-to-day updates."
-          }
-        },
-        "qa_19": {
-          "type": "qa",
-          "settings": {
-            "q": "Where are you based?",
-            "a": "M Creative Studio is based in Edmonton, Alberta, and works remotely with clients across Canada and North America."
-          }
-        }
-      },
-      "block_order": [
-        "qa_15",
-        "qa_16",
-        "qa_17",
-        "qa_18",
-        "qa_19"
-      ]
+        "quote": "“Structure first. Design follows. Every change is checked.”",
+        "name": "The M Creative Studio approach"
+      }
     },
-    "band_10": {
-      "type": "mcs-band",
+    "zcta_6": {
+      "type": "mcs-zcta",
       "settings": {
-        "label": "Let’s begin",
-        "heading": "READY TO GET STARTED?",
-        "text": "Tell us about your store and what you need completed. We respond to every inquiry within two business days.",
-        "btn_label": "Book a consultation",
-        "btn_link": "/pages/contact"
+        "heading": "Your next store starts here.",
+        "text": "Whether you need a new Shopify build, a catalogue that finally makes sense or steady monthly support, we will help you plan it clearly and get it done properly.",
+        "btn_label": "Start a project",
+        "btn_link": "/pages/contact",
+        "image_a": "shopify://shop_images/IMG_5719.jpg",
+        "image_b": "shopify://shop_images/Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg",
+        "image_c": "shopify://shop_images/a-plain-blue-wooden-door.jpg"
       }
     }
   },
   "order": [
-    "hero_1",
-    "intro_2",
-    "band_3",
-    "thought_4",
-    "services_5",
-    "process_6",
-    "optin_7",
-    "columns_8",
-    "faq_9",
-    "band_10"
+    "zhero_1",
+    "zintro_2",
+    "zchoose_3",
+    "zmeet_4",
+    "zquote_5",
+    "zcta_6"
   ]
 }

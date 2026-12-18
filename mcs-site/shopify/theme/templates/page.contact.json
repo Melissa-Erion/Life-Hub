@@ -12,21 +12,21 @@
         "success": "Thank you. Your inquiry has been received and we will be in touch within two business days."
       },
       "blocks": {
-        "step_167": {
+        "step_154": {
           "type": "step",
           "settings": {
             "title": "We review your inquiry.",
             "text": "Every submission is read personally, with a response within two business days."
           }
         },
-        "step_168": {
+        "step_155": {
           "type": "step",
           "settings": {
             "title": "Complimentary consultation.",
             "text": "A 30-minute video call to discuss your store, goals and questions."
           }
         },
-        "step_169": {
+        "step_156": {
           "type": "step",
           "settings": {
             "title": "Your written proposal.",
@@ -35,9 +35,9 @@
         }
       },
       "block_order": [
-        "step_167",
-        "step_168",
-        "step_169"
+        "step_154",
+        "step_155",
+        "step_156"
       ]
     }
   },

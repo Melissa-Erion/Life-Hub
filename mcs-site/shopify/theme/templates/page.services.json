@@ -26,7 +26,7 @@
         "show_toggles": true
       },
       "blocks": {
-        "feature_20": {
+        "feature_7": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg",
@@ -42,7 +42,7 @@
             "tone": "dust"
           }
         },
-        "feature_21": {
+        "feature_8": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/office.jpg",
@@ -58,7 +58,7 @@
             "tone": "ocean"
           }
         },
-        "feature_22": {
+        "feature_9": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/elegant-and-luxurious-home-office-photo-modern-design-in-black-gold-brown-gray-beige-with-green-plants-2-ai-art-568.webp",
@@ -74,7 +74,7 @@
             "tone": "night"
           }
         },
-        "feature_23": {
+        "feature_10": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/social_media.png",
@@ -90,7 +90,7 @@
             "tone": "dust"
           }
         },
-        "feature_24": {
+        "feature_11": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/businessphoto.png",
@@ -106,7 +106,7 @@
             "tone": "ocean"
           }
         },
-        "feature_25": {
+        "feature_12": {
           "type": "feature",
           "settings": {
             "image": "shopify://shop_images/office.jpg",
@@ -124,19 +124,19 @@
         }
       },
       "block_order": [
-        "feature_20",
-        "feature_21",
-        "feature_22",
-        "feature_23",
-        "feature_24",
-        "feature_25"
+        "feature_7",
+        "feature_8",
+        "feature_9",
+        "feature_10",
+        "feature_11",
+        "feature_12"
       ]
     },
     "columns_3": {
       "type": "mcs-columns",
       "settings": {},
       "blocks": {
-        "col_26": {
+        "col_13": {
           "type": "col",
           "settings": {
             "label": "One-time",
@@ -145,7 +145,7 @@
             "price": "From $1,500"
           }
         },
-        "col_27": {
+        "col_14": {
           "type": "col",
           "settings": {
             "label": "Ongoing",
@@ -154,7 +154,7 @@
             "price": "From $450 / month"
           }
         },
-        "col_28": {
+        "col_15": {
           "type": "col",
           "settings": {
             "label": "Combined",
@@ -165,9 +165,9 @@
         }
       },
       "block_order": [
-        "col_26",
-        "col_27",
-        "col_28"
+        "col_13",
+        "col_14",
+        "col_15"
       ]
     },
     "band_4": {

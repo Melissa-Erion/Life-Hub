@@ -1,0 +1,55 @@
+{%- assign s = section.settings -%}
+<section class="zx"><div class="zx-grid">
+  {%- if s.image_a != blank -%}<div class="zp zx-a">{{ s.image_a | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 12vw, 40vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}
+  <div class="zx-text"><h2 class="zd">{{ s.heading }}</h2><p>{{ s.text }}</p>{%- if section.settings.btn_label != blank -%}<a class="zb " href="{{ section.settings.btn_link }}">{{ section.settings.btn_label }}</a>{%- endif -%}</div>
+  {%- if s.image_b != blank -%}<div class="zp zx-b">{{ s.image_b | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 26vw, 70vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}
+  {%- if s.image_c != blank -%}<div class="zp zx-c">{{ s.image_c | image_url: width: 1600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 13vw, 40vw', widths: '400, 600, 900, 1200, 1600', alt: '' }}</div>{%- endif -%}
+</div></section>
+
+{% schema %}
+{
+  "name": "Closing call to action",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your next store starts here."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "Button",
+      "default": "Start a project"
+    },
+    {
+      "type": "text",
+      "id": "btn_link",
+      "label": "Button link",
+      "default": "/pages/contact",
+      "info": "A path such as /pages/contact, or a full web address."
+    },
+    {
+      "type": "image_picker",
+      "id": "image_a",
+      "label": "Small photo (left)"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_b",
+      "label": "Large photo"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_c",
+      "label": "Small photo (right edge)"
+    }
+  ]
+}
+{% endschema %}

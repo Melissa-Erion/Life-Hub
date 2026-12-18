@@ -37,14 +37,14 @@
         "box_quote": "Ongoing Shopify care for established stores."
       },
       "blocks": {
-        "fact_95": {
+        "fact_82": {
           "type": "fact",
           "settings": {
             "term": "Investment",
             "value": "From $450 / month"
           }
         },
-        "fact_96": {
+        "fact_83": {
           "type": "fact",
           "settings": {
             "term": "Timeline",
@@ -53,8 +53,8 @@
         }
       },
       "block_order": [
-        "fact_95",
-        "fact_96"
+        "fact_82",
+        "fact_83"
       ]
     },
     "boxes_3": {
@@ -67,7 +67,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_97": {
+        "box_84": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -78,7 +78,7 @@
             "link": ""
           }
         },
-        "box_98": {
+        "box_85": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -89,7 +89,7 @@
             "link": ""
           }
         },
-        "box_99": {
+        "box_86": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -100,7 +100,7 @@
             "link": ""
           }
         },
-        "box_100": {
+        "box_87": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -111,7 +111,7 @@
             "link": ""
           }
         },
-        "box_101": {
+        "box_88": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -122,7 +122,7 @@
             "link": ""
           }
         },
-        "box_102": {
+        "box_89": {
           "type": "box",
           "settings": {
             "icon": "none",
@@ -135,12 +135,12 @@
         }
       },
       "block_order": [
-        "box_97",
-        "box_98",
-        "box_99",
-        "box_100",
-        "box_101",
-        "box_102"
+        "box_84",
+        "box_85",
+        "box_86",
+        "box_87",
+        "box_88",
+        "box_89"
       ]
     },
     "process_4": {
@@ -152,7 +152,7 @@
         "bg": "white"
       },
       "blocks": {
-        "step_103": {
+        "step_90": {
           "type": "step",
           "settings": {
             "when": "Onboarding",
@@ -160,7 +160,7 @@
             "text": "We confirm recurring responsibilities, current store structure and immediate priorities."
           }
         },
-        "step_104": {
+        "step_91": {
           "type": "step",
           "settings": {
             "when": "Monthly",
@@ -168,7 +168,7 @@
             "text": "Requests are organized by timing, importance and available hours."
           }
         },
-        "step_105": {
+        "step_92": {
           "type": "step",
           "settings": {
             "when": "Ongoing",
@@ -176,7 +176,7 @@
             "text": "Approved updates are completed directly in Shopify."
           }
         },
-        "step_106": {
+        "step_93": {
           "type": "step",
           "settings": {
             "when": "Every change",
@@ -186,10 +186,10 @@
         }
       },
       "block_order": [
-        "step_103",
-        "step_104",
-        "step_105",
-        "step_106"
+        "step_90",
+        "step_91",
+        "step_92",
+        "step_93"
       ]
     },
     "packages_5": {
@@ -203,7 +203,7 @@
         "link": "/pages/contact?service=store-management"
       },
       "blocks": {
-        "pkg_107": {
+        "pkg_94": {
           "type": "pkg",
           "settings": {
             "tag": "Essential",
@@ -215,7 +215,7 @@
             "link": ""
           }
         },
-        "pkg_108": {
+        "pkg_95": {
           "type": "pkg",
           "settings": {
             "tag": "Most popular",
@@ -227,7 +227,7 @@
             "link": ""
           }
         },
-        "pkg_109": {
+        "pkg_96": {
           "type": "pkg",
           "settings": {
             "tag": "Comprehensive",
@@ -241,9 +241,9 @@
         }
       },
       "block_order": [
-        "pkg_107",
-        "pkg_108",
-        "pkg_109"
+        "pkg_94",
+        "pkg_95",
+        "pkg_96"
       ]
     },
     "faq_6": {
@@ -255,28 +255,28 @@
         "bg": "white"
       },
       "blocks": {
-        "qa_110": {
+        "qa_97": {
           "type": "qa",
           "settings": {
             "q": "How quickly are requests completed?",
             "a": "Routine requests are completed within two to three business days."
           }
         },
-        "qa_111": {
+        "qa_98": {
           "type": "qa",
           "settings": {
             "q": "Do unused hours roll over?",
             "a": "No. Unused hours do not carry into the next month, and work that would exceed your plan is estimated in writing before it begins."
           }
         },
-        "qa_112": {
+        "qa_99": {
           "type": "qa",
           "settings": {
             "q": "Can I change plans later?",
             "a": "Yes. Plans can move up or down as your workload changes."
           }
         },
-        "qa_113": {
+        "qa_100": {
           "type": "qa",
           "settings": {
             "q": "Does this include new store builds?",
@@ -285,10 +285,10 @@
         }
       },
       "block_order": [
-        "qa_110",
-        "qa_111",
-        "qa_112",
-        "qa_113"
+        "qa_97",
+        "qa_98",
+        "qa_99",
+        "qa_100"
       ]
     },
     "boxes_7": {
@@ -301,7 +301,7 @@
         "columns": "3"
       },
       "blocks": {
-        "box_114": {
+        "box_101": {
           "type": "box",
           "settings": {
             "icon": "shopify-development",
@@ -312,7 +312,7 @@
             "link": "/pages/shopify-store-design-development"
           }
         },
-        "box_115": {
+        "box_102": {
           "type": "box",
           "settings": {
             "icon": "catalogue",
@@ -323,7 +323,7 @@
             "link": "/pages/ecommerce-catalog-development-product-data-systems"
           }
         },
-        "box_116": {
+        "box_103": {
           "type": "box",
           "settings": {
             "icon": "content",
@@ -336,9 +336,9 @@
         }
       },
       "block_order": [
-        "box_114",
-        "box_115",
-        "box_116"
+        "box_101",
+        "box_102",
+        "box_103"
       ]
     },
     "band_8": {

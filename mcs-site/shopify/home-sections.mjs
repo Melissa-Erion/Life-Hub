@@ -182,7 +182,8 @@ export const CHROME = {
     </div>
     <div class="zf-col r"><p class="zl">{{ s.menu_b.title | default: 'Connect' }}</p><div class="zf-links">{% for l in s.menu_b.links %}<a href="{{ l.url }}">{{ l.title }}</a>{% endfor %}{% if s.email != blank %}<a href="mailto:{{ s.email }}">{{ s.email }}</a>{% endif %}</div></div>
   </div>
-  {%- assign files = s.strip | split: ',' -%}
+  {%- assign strip = s.strip | default: 'office.jpg, IMG_5719.jpg, Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg, a-plain-blue-wooden-door.jpg, social_media.png, businessphoto.png, elegant-and-luxurious-home-office-photo-modern-design-in-black-gold-brown-gray-beige-with-green-plants-2-ai-art-568.webp' -%}
+  {%- assign files = strip | split: ',' -%}
   {%- if files.size > 0 -%}
   <div class="zf-strip" aria-hidden="true">{%- for f in files -%}{%- assign fn = f | strip -%}{%- if images[fn] -%}<div>{{ images[fn] | image_url: width: 500 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 15vw, 34vw', widths: '300, 500', alt: '' }}</div>{%- endif -%}{%- endfor -%}</div>
   {%- endif -%}

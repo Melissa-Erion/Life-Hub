@@ -1,0 +1,108 @@
+{%- comment -%} About page (preview redesign). Each image is used once; the hidden source feeds the inner hero. {%- endcomment -%}
+<div class="mcs-ab-src" hidden aria-hidden="true">
+  <div class="rich-text__text"><p>{{ section.settings.intro | strip_html }}</p></div>
+  {%- if section.settings.hero_1 -%}<div class="image-with-text__media"><img src="{{ section.settings.hero_1 | image_url: width: 1100 }}" alt=""></div>{%- endif -%}
+  {%- if section.settings.hero_2 -%}<div class="image-with-text__media"><img src="{{ section.settings.hero_2 | image_url: width: 1100 }}" alt=""></div>{%- endif -%}
+</div>
+<style>
+  .mcs-ab { --g: 188,207,221; color: #1a1a1a; }
+  .mcs-ab__wrap { max-width: 130rem; margin: 0 auto; padding: 0 1.5rem; }
+  @media (min-width: 750px) { .mcs-ab__wrap { padding: 0 5rem; } }
+  .mcs-ab__sec { position: relative; padding: clamp(56px, 8vw, 112px) 0; }
+  .mcs-ab__light { background: linear-gradient(rgba(26,26,26,.035) 1px, transparent 1px) 0 0/48px 48px, linear-gradient(90deg, rgba(26,26,26,.035) 1px, transparent 1px) 0 0/48px 48px, #fffefa; }
+  .mcs-ab__dark { background: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px) 0 0/96px 96px, linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px) 0 0/96px 96px, linear-gradient(180deg,#1d1d1d,#141414); color: #fffefa; box-shadow: inset 0 1px 0 rgba(var(--g),.45), inset 0 -1px 0 rgba(var(--g),.45); }
+  .mcs-ab__label { display: inline-flex; align-items: center; gap: 1.2rem; margin: 0 0 1.8rem; font-size: 1.2rem; letter-spacing: .24em; text-transform: uppercase; font-weight: 600; color: #7d919c; }
+  .mcs-ab__dark .mcs-ab__label { color: rgb(var(--g)); }
+  .mcs-ab__label::before { content: ''; width: 40px; height: 1px; background: currentColor; }
+  .mcs-ab h2 { margin: 0; font-family: var(--font-heading-family); font-weight: 500; font-size: clamp(3rem, 1.8rem + 2.4vw, 5rem); line-height: 1.05; letter-spacing: -.03em; color: inherit; }
+  .mcs-ab h3 { margin: 0 0 1rem; font-family: var(--font-heading-family); font-weight: 500; font-size: 2.2rem; line-height: 1.2; color: inherit; }
+  .mcs-ab p { margin: 0 0 1.4rem; font-size: 1.7rem; line-height: 1.7; color: inherit; opacity: .86; }
+  .mcs-ab__split { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: clamp(32px,6vw,96px); align-items: start; }
+  .mcs-ab__body { border-left: 1px solid rgba(var(--g),.7); padding-left: clamp(20px,3vw,40px); }
+  .mcs-ab__grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 2rem; margin-top: 4rem; }
+  .mcs-ab__card { position: relative; padding: 3rem 2.6rem; border: 1px solid rgba(26,26,26,.12); background: rgba(255,255,255,.72); backdrop-filter: saturate(1.2); border-radius: 10px; box-shadow: 10px 10px 0 -1px #fffefa, 10px 10px 0 0 rgba(var(--g),.55); }
+  .mcs-ab__dark .mcs-ab__card { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.14); box-shadow: 10px 10px 0 -1px #171717, 10px 10px 0 0 rgba(var(--g),.5); }
+  .mcs-ab__num { display: block; margin-bottom: 1.6rem; font-family: var(--font-heading-family); font-size: 1.4rem; letter-spacing: .2em; color: rgb(var(--g)); }
+  .mcs-ab__card p { font-size: 1.55rem; margin: 0; }
+  .mcs-ab__list { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem 3rem; }
+  .mcs-ab__list li { padding: 1.2rem 0; border-top: 1px solid rgba(var(--g),.45); font-size: 1.6rem; }
+  .mcs-ab__work { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.4rem; margin-top: 4rem; }
+  .mcs-ab__w { display: block; text-decoration: none; color: inherit; border-radius: 10px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); background: #222; transition: transform .4s ease; }
+  .mcs-ab__w:hover { transform: translateY(-4px); }
+  .mcs-ab__w--lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); }
+  .mcs-ab__bar { display: flex; gap: 6px; padding: 9px 12px; background: #252525; border-bottom: 1px solid rgba(255,255,255,.06); }
+  .mcs-ab__bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.25); } .mcs-ab__bar i:first-child { background: rgb(var(--g)); }
+  .mcs-ab__w img { display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; object-position: top center; }
+  .mcs-ab__wt { padding: 2rem 2.4rem 2.4rem; }
+  .mcs-ab__w--lead .mcs-ab__wt { display: flex; flex-direction: column; justify-content: center; padding: clamp(24px,3vw,48px); border-left: 1px solid rgba(var(--g),.4); }
+  .mcs-ab__wt small { display: block; margin-bottom: .8rem; font-size: 1.2rem; letter-spacing: .16em; text-transform: uppercase; color: rgb(var(--g)); }
+  .mcs-ab__wt p { font-size: 1.55rem; margin: 1rem 0 0; }
+  .mcs-ab__btns { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-top: 3.2rem; }
+  .mcs-ab__dark .button--secondary { --color-button-text: 255,254,250; color: #fffefa; box-shadow: inset 0 0 0 1px rgba(var(--g),.8); background: transparent; }
+  .mcs-ab__cta { text-align: center; } .mcs-ab__cta p { max-width: 60ch; margin: 2rem auto 0; } .mcs-ab__cta .mcs-ab__btns { justify-content: center; }
+  @media (max-width: 989px) { .mcs-ab__split, .mcs-ab__w--lead { grid-template-columns: 1fr; } .mcs-ab__grid { grid-template-columns: 1fr; } .mcs-ab__w--lead .mcs-ab__wt { border-left: 0; border-top: 1px solid rgba(var(--g),.4); } }
+  @media (max-width: 989px) { .mcs-ab__work { grid-template-columns: 1fr; } }
+  @media (max-width: 749px) { .mcs-ab__list { grid-template-columns: 1fr; } .mcs-ab p { font-size: 1.6rem; } }
+</style>
+<div class="mcs-ab">
+  <section class="mcs-ab__sec mcs-ab__light">
+    <div class="mcs-ab__wrap mcs-ab__split">
+      <div><p class="mcs-ab__label">The studio</p><h2>Built correctly underneath, so the store can perform on top.</h2></div>
+      <div class="mcs-ab__body">
+        <p>M Creative Studio was founded by Melissa, whose background in full-stack development shapes how every project is approached. A website is treated as infrastructure rather than a design exercise: site architecture, product data, technical SEO and analytics are set up properly before anything on the surface is refined.</p>
+        <p>Every project begins with understanding what is actually happening on a store before recommending what should change. Product feeds that fail to sync, metadata that was never written, tracking that reports the wrong numbers and forms that stop delivering are the issues looked for first.</p>
+      </div>
+    </div>
+  </section>
+  <section class="mcs-ab__sec mcs-ab__dark">
+    <div class="mcs-ab__wrap">
+      <p class="mcs-ab__label">Who the studio works with</p>
+      <h2>Large, technical and B2B catalogues.</h2>
+      <div class="mcs-ab__split" style="margin-top:3rem">
+        <p>Most client work is with distributors, manufacturers, contractors and product brands. These stores carry real operational complexity: catalogues with thousands of products, specifications and documentation that must be accurate, inventory that has to stay in sync, and dealer and trade enquiries that need to be captured and followed through.</p>
+        <ul class="mcs-ab__list" style="margin-top:0">
+          <li>Shopify store builds</li><li>Catalogue and product data</li><li>SEO and search visibility</li><li>Ongoing store management</li><li>B2B and wholesale setup</li><li>Spec sheets and documentation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="mcs-ab__sec mcs-ab__light">
+    <div class="mcs-ab__wrap">
+      <p class="mcs-ab__label">How it works</p>
+      <h2>Clear scope from the first conversation.</h2>
+      <div class="mcs-ab__grid">
+        <div class="mcs-ab__card"><span class="mcs-ab__num">01</span><h3>Consultation</h3><p>Every package includes a 60-minute consultation, by video or in person around Edmonton, to review the store and agree on priorities.</p></div>
+        <div class="mcs-ab__card"><span class="mcs-ab__num">02</span><h3>Intake</h3><p>A short intake form collects store access, product details and goals, so the work starts from accurate information.</p></div>
+        <div class="mcs-ab__card"><span class="mcs-ab__num">03</span><h3>Delivery</h3><p>Work is scoped in writing with defined deliverables, timelines and costs. You always know what is being worked on and why.</p></div>
+      </div>
+      <p style="margin-top:3.2rem">Fixed-price packages include B2B Wholesale Setup, Catalogue SEO Project, Shopify Store Management, Google Shopping Setup and Spec Sheets. Larger builds are quoted individually.</p>
+    </div>
+  </section>
+  <section class="mcs-ab__sec mcs-ab__dark">
+    <div class="mcs-ab__wrap">
+      <p class="mcs-ab__label">Selected work</p>
+      <h2>Recent projects.</h2>
+      <div class="mcs-ab__work">
+        {%- for block in section.blocks -%}
+          <a class="mcs-ab__w{% if forloop.first %} mcs-ab__w--lead{% endif %}" href="{{ block.settings.url | default: '/pages/portfolio' }}" {{ block.shopify_attributes }}>
+            <div><div class="mcs-ab__bar"><i></i><i></i><i></i></div>{%- if block.settings.image -%}{{ block.settings.image | image_url: width: 1400 | image_tag: loading: 'eager', widths: '480,800,1100,1400', sizes: '(min-width: 990px) 50vw, 100vw', alt: block.settings.title }}{%- endif -%}</div>
+            <div class="mcs-ab__wt"><small>{{ block.settings.category }}</small><h3>{{ block.settings.title }}</h3>{%- if block.settings.text != blank -%}<p>{{ block.settings.text }}</p>{%- endif -%}</div>
+          </a>
+        {%- endfor -%}
+      </div>
+      <div class="mcs-ab__btns"><a class="button button--secondary" href="/pages/portfolio">View the full portfolio</a></div>
+    </div>
+  </section>
+  <section class="mcs-ab__sec mcs-ab__light mcs-ab__cta">
+    <div class="mcs-ab__wrap">
+      <p class="mcs-ab__label">Work together</p>
+      <h2>Start a project.</h2>
+      <p>Based in Edmonton, working with clients remotely. Choose a package to get started, or send a message about your store. Every package includes a 60-minute consultation.</p>
+      <div class="mcs-ab__btns"><a class="button" href="/collections/shopify-services">View packages</a><a class="button button--secondary" href="/pages/contact#ContactForm">Get in touch</a></div>
+    </div>
+  </section>
+</div>
+{% schema %}
+{"name":"MCS About","settings":[{"type":"textarea","id":"intro","label":"Hero intro"},{"type":"image_picker","id":"hero_1","label":"Hero image 1"},{"type":"image_picker","id":"hero_2","label":"Hero image 2"}],
+"blocks":[{"type":"work","name":"Project","settings":[{"type":"text","id":"title","label":"Title"},{"type":"text","id":"category","label":"Category"},{"type":"textarea","id":"text","label":"Text"},{"type":"url","id":"url","label":"Link"},{"type":"image_picker","id":"image","label":"Image"}]}]}
+{% endschema %}

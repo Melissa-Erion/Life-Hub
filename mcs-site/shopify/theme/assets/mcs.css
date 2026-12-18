@@ -1061,8 +1061,8 @@ main > .shopify-section:last-child .band.grey .band-in::before { content: ''; di
 @media (max-width: 1360px) {
   .hd.zhd .hd-in { gap: 20px; }
   .hd.zhd .nav > a, .hd.zhd .dd > a { letter-spacing: .1em; }
-  .hd.zhd .hd-cta { padding: 14px 18px; letter-spacing: .14em; }
 }
+@media (max-width: 1499px) { .hd.zhd .hd-cta { display: none; } }
 @media (max-width: 1199px) {
   .zhd .hd-in { grid-template-columns: 1fr auto auto; min-height: 76px; gap: 12px; }
   .zhd .nav.r { order: 2; }

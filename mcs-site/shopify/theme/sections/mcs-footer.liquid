@@ -15,7 +15,7 @@
   {%- assign strip = s.strip | default: 'office.jpg, IMG_5719.jpg, Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg, a-plain-blue-wooden-door.jpg, social_media.png, businessphoto.png, elegant-and-luxurious-home-office-photo-modern-design-in-black-gold-brown-gray-beige-with-green-plants-2-ai-art-568.webp' -%}
   {%- assign files = strip | split: ',' -%}
   {%- if files.size > 0 -%}
-  <div class="zf-strip" aria-hidden="true">{%- for f in files -%}{%- assign fn = f | strip -%}{%- if images[fn] -%}<div>{{ images[fn] | image_url: width: 500 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 15vw, 34vw', widths: '300, 500', alt: '' }}</div>{%- endif -%}{%- endfor -%}</div>
+  <div class="zf-strip" aria-hidden="true">{%- for f in files -%}{%- assign fn = f | strip -%}{%- if fn != blank -%}<div><img src="{{ fn | file_img_url: '600x' }}" loading="lazy" alt="" width="600" height="600"></div>{%- endif -%}{%- endfor -%}</div>
   {%- endif -%}
   <div class="zf-base"><span>&copy; {{ 'now' | date: '%Y' }} {{ s.copyright }}</span><span>{%- if s.menu_legal.links.size > 0 -%}{% for l in s.menu_legal.links %}<a href="{{ l.url }}">{{ l.title }}</a>{% endfor %}{%- else -%}<a href="/policies/privacy-policy">Privacy Policy</a><a href="/policies/terms-of-service">Terms</a>{%- endif -%}</span></div>
 </footer>

@@ -1144,7 +1144,7 @@ main > .shopify-section:last-child .band.grey .band-in::before { content: ''; di
 .zf-social { display: flex; justify-content: center; gap: 20px; }
 .zf-social a { color: var(--night); display: grid; }
 .zf-social svg { width: 20px; height: 20px; }
-.zf-strip { display: grid; grid-template-columns: repeat(7, 1fr); margin-top: clamp(56px, 6vw, 80px); }
+.zf-strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin-top: clamp(56px, 6vw, 80px); }
 .zf-strip > div { position: relative; aspect-ratio: 1; overflow: hidden; }
 .zf-strip img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .zf-base { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: var(--ocean); color: #fff; padding: 16px var(--gut); font-family: var(--zb); font-size: 14px; }
@@ -1175,7 +1175,6 @@ main > .shopify-section:last-child .band.grey .band-in::before { content: ''; di
   .zf-mid { order: -1; margin: 0 auto; }
   .zf-col.r { text-align: center; }
   .zf-links, .zf-col.r .zf-links { justify-content: center; }
-  .zf-strip { grid-template-columns: repeat(4, 1fr); }
   .zf-strip > div:nth-child(n + 5) { display: none; }
   .zf-base { flex-direction: column; align-items: center; text-align: center; }
   .zf-base a { margin: 0 12px; }

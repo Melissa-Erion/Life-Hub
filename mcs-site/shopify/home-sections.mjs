@@ -182,7 +182,7 @@ export const CHROME = {
     </div>
     <div class="zf-col r"><p class="zl">{{ s.menu_b.title | default: 'Connect' }}</p><div class="zf-links">{% for l in s.menu_b.links %}<a href="{{ l.url }}">{{ l.title }}</a>{% endfor %}{% if s.email != blank %}<a href="mailto:{{ s.email }}">{{ s.email }}</a>{% endif %}</div></div>
   </div>
-  {%- assign strip = s.strip | default: 'office.jpg, IMG_5719.jpg, Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg, a-plain-blue-wooden-door.jpg, social_media.png, businessphoto.png, elegant-and-luxurious-home-office-photo-modern-design-in-black-gold-brown-gray-beige-with-green-plants-2-ai-art-568.webp' -%}
+  {%- assign strip = s.strip | default: 'office.jpg, IMG_5719.jpg, Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg, a-plain-blue-wooden-door.jpg, social_media.png, businessphoto.png' -%}
   {%- assign files = strip | split: ',' -%}
   {%- if files.size > 0 -%}
   <div class="zf-strip" aria-hidden="true">{%- for f in files -%}{%- assign fn = f | strip -%}{%- if fn != blank -%}<div><img src="{{ fn | file_img_url: '600x' }}" loading="lazy" alt="" width="600" height="600"></div>{%- endif -%}{%- endfor -%}</div>
@@ -197,7 +197,7 @@ export const CHROME = {
         { type: 'link_list', id: 'menu_legal', label: 'Bottom bar links (privacy, terms)' },
         ta('tagline', 'Tagline under logo', 'Shopify development, catalogue architecture and search for product businesses across Canada.'),
         t('email', 'Email address', 'hello@mcreativestudio.ca'),
-        ta('strip', 'Photo strip: file names from Content > Files, separated by commas', 'office.jpg, IMG_5719.jpg, Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg, a-plain-blue-wooden-door.jpg, social_media.png, businessphoto.png, elegant-and-luxurious-home-office-photo-modern-design-in-black-gold-brown-gray-beige-with-green-plants-2-ai-art-568.webp'),
+        ta('strip', 'Photo strip: file names from Content > Files, separated by commas', 'office.jpg, IMG_5719.jpg, Dark-Office-Ideas-for-a-Stylish-Moody-Workspace.jpg, a-plain-blue-wooden-door.jpg, social_media.png, businessphoto.png'),
         t('copyright', 'Copyright name', 'M Creative Studio'),
         { type: 'header', content: 'Older settings (not shown in this layout)' },
         t('news_label', 'Newsletter label'), t('news_heading', 'Newsletter heading'), ta('news_text', 'Newsletter text'), t('news_success', 'Thank-you message'),

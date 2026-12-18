@@ -405,6 +405,8 @@ main > .shopify-section:last-child .band.grey .band-in::before { content: ''; di
   .zm-pics { grid-template-columns: 1fr 1fr; }
   .zm-main { grid-column: 1 / -1; order: -1; width: 80%; justify-self: center; }
   .zm-side, .zm-side.r { width: 100%; margin: 0; }
+  .zm-side figcaption { font-size: 12px; letter-spacing: .16em; }
+  .zm-side figcaption br { display: none; }
   .zm-text { grid-template-columns: 1fr; gap: 0; margin-top: 48px; }
   .zm-text .zt + .zt { margin-top: 18px; }
   .zx-grid { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
